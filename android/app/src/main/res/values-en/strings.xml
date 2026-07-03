@@ -33,6 +33,9 @@
 
     <!-- Top-up -->
     <string name="app_topup_title">Top-up Center</string>
+    <string name="app_topup_balance_low">Balance is running low</string>
+    <string name="app_topup_balance_low_desc">Top up now, don\'t miss your match~</string>
+    <string name="app_topup_pay_now">Top up now</string>
     <string name="app_topup_coin_50">≈5 min call</string>
     <string name="app_topup_coin_100">≈10 min call</string>
     <string name="app_topup_coin_150">≈15 min call</string>

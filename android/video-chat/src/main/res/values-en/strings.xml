@@ -18,6 +18,7 @@
     <string name="videochat_beauty">Beauty</string>
     <string name="videochat_my_gifts">My Gifts</string>
 
+    <string name="videochat_logout_title">Log Out</string>
     <string name="videochat_logout_message">Are you sure you want to log out?</string>
     <string name="videochat_cancel">Cancel</string>
     <string name="videochat_confirm">OK</string>

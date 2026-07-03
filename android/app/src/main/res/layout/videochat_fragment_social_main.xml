@@ -12,7 +12,6 @@
         android:layout_height="0dp"
         android:layout_weight="1" />
 
-    <!-- 自定义底部导航栏 -->
     <LinearLayout
         android:id="@+id/bottom_nav_bar"
         android:layout_width="match_parent"
@@ -22,7 +21,6 @@
         android:gravity="center_vertical"
         android:paddingBottom="4dp">
 
-        <!-- 交友 Tab -->
         <LinearLayout
             android:id="@+id/nav_tab_meet"
             android:layout_width="0dp"
@@ -58,7 +56,6 @@
                 android:layout_marginTop="2dp" />
         </LinearLayout>
 
-        <!-- 消息 Tab -->
         <LinearLayout
             android:id="@+id/nav_tab_message"
             android:layout_width="0dp"
@@ -82,7 +79,6 @@
                     android:layout_height="20dp"
                     android:layout_gravity="center"
                     android:src="@drawable/app_btn_message_unselected" />
-                <!-- 红色角标 -->
                 <TextView
                     android:id="@+id/nav_message_badge"
                     android:layout_width="14dp"
@@ -107,7 +103,6 @@
                 android:layout_marginTop="2dp" />
         </LinearLayout>
 
-        <!-- 我的 Tab -->
         <LinearLayout
             android:id="@+id/nav_tab_mine"
             android:layout_width="0dp"

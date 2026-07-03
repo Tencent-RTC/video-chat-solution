@@ -22,6 +22,8 @@ class CoinOptionAdapter(
     private val onItemSelected: (Int) -> Unit,
 ) : RecyclerView.Adapter<CoinOptionAdapter.ViewHolder>() {
 
+    private val activeHolders = mutableSetOf<ViewHolder>()
+
     companion object {
         // ============================================================
         // ✨ Star animation tunable parameters — adjust all animation behavior here
@@ -75,6 +77,7 @@ class CoinOptionAdapter(
     }
 
     override fun onBindViewHolder(holder: ViewHolder, position: Int) {
+        activeHolders.add(holder)
         val option = options[position]
         holder.tvAmount.text = "${option.amount}"
         holder.tvDesc.text = option.description
@@ -106,6 +109,12 @@ class CoinOptionAdapter(
         super.onViewRecycled(holder)
         holder.sparkleAnimator?.cancel()
         holder.sparkleAnimator = null
+        activeHolders.remove(holder)
+    }
+
+    internal fun cancelAllAnimations() {
+        activeHolders.forEach { it.sparkleAnimator?.cancel(); it.sparkleAnimator = null }
+        activeHolders.clear()
     }
 
     private fun applyGradientText(tv: TextView) {

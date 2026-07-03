@@ -33,6 +33,9 @@
 
     <!-- Top-up -->
     <string name="app_topup_title">充值中心</string>
+    <string name="app_topup_balance_low">余额即将不足</string>
+    <string name="app_topup_balance_low_desc">马上充值别错过缘分～</string>
+    <string name="app_topup_pay_now">立即充值</string>
     <string name="app_topup_coin_50">约5分钟通话</string>
     <string name="app_topup_coin_100">约10分钟通话</string>
     <string name="app_topup_coin_150">约15分钟通话</string>

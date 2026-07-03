@@ -51,9 +51,9 @@ class InviteeInfoView @JvmOverloads constructor(
     }
 
     private suspend fun observeFellowStatus() {
-        val inviteeId = CallStore.shared.observerState.activeCall.value.inviteeIds.first()
+        val remoteUserId = getRemoteUserId()
         UserInfoStore.shared.selfFollowingUsers.collect {
-            updateFollowButtonView(inviteeId)
+            updateFollowButtonView(remoteUserId)
         }
     }
 
