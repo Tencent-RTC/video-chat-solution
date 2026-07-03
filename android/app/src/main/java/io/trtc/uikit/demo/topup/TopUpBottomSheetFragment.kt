@@ -26,6 +26,7 @@ import io.trtc.uikit.demo.R
 class TopUpBottomSheetFragment : BottomSheetDialogFragment() {
 
     private var selectedPosition = 0
+    private var coinAdapter: CoinOptionAdapter? = null
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
         val dialog = super.onCreateDialog(savedInstanceState) as BottomSheetDialog
@@ -67,9 +68,10 @@ class TopUpBottomSheetFragment : BottomSheetDialogFragment() {
         val spanCount = 3
         recyclerView.layoutManager = GridLayoutManager(requireContext(), spanCount)
         recyclerView.addItemDecoration(CoinGridSpacingDecoration(spanCount, dpToPx(10)))
-        recyclerView.adapter = CoinOptionAdapter(coinOptions, selectedPosition) { position ->
+        coinAdapter = CoinOptionAdapter(coinOptions, selectedPosition) { position ->
             selectedPosition = position
         }
+        recyclerView.adapter = coinAdapter
     }
 
     private fun setupPayButton(view: View) {
@@ -77,6 +79,12 @@ class TopUpBottomSheetFragment : BottomSheetDialogFragment() {
         btnPay.setOnClickListener {
             VideoChatToast.show(getString(R.string.app_topup_not_ready))
         }
+    }
+
+    override fun onDestroyView() {
+        coinAdapter?.cancelAllAnimations()
+        coinAdapter = null
+        super.onDestroyView()
     }
 
     private fun dpToPx(dp: Int): Int {

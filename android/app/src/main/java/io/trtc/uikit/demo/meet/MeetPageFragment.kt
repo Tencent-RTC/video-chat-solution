@@ -69,6 +69,7 @@ class MeetPageFragment : Fragment() {
         })
 
         btnToggleLayout?.apply {
+            setImageResource(VideoChatR.drawable.videochat_ic_layout_list)
             setColorFilter(Theme.PINK)
             setOnClickListener {
                 isCardLayout = !isCardLayout
