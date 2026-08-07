@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.tencent.cloud.tuikit.engine.call.TUICallEngine
 import com.tencent.cloud.tuikit.engine.common.TUICommonDefine
 import com.tencent.effect.beautykit.tuiextension.TUIBeautyKit
+import com.tencent.tcmediax.api.TCMediaXBase
 import com.tencent.qcloud.tuicore.TUILogin
 import com.tencent.qcloud.tuicore.interfaces.TUICallback
 import io.trtc.uikit.videochat.common.widget.toast.VideoChatToast
@@ -42,6 +43,15 @@ class LoginActivity : AppCompatActivity() {
     }
 
     private fun initTencentBeauty() {
+        // Gift effect player (TCEffectPlayer) needs its own license report.
+        TCMediaXBase.getInstance().setLicense(
+            this,
+            GenerateTestUserSig.TENCENT_EFFECT_LICENSE_URL,
+            GenerateTestUserSig.TENCENT_EFFECT_LICENSE_KEY
+        ) { code, msg ->
+            Log.i("VideoGift_License", "TCMediaXBase setLicense callback, code: $code msg: $msg")
+        }
+        // Beauty kit license.
         TUIBeautyKit.instance.init(
             this,
             GenerateTestUserSig.TENCENT_EFFECT_LICENSE_URL,

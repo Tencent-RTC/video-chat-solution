@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">videochat</string>
+    <string name="app_user_profile_title">Profile</string>
+    <string name="app_group_profile_title">Group Info</string>
     <string name="app_main_title">Video Chat</string>
     <string name="app_user_id">UserId</string>
     <string name="app_hint_user_id">Enter UserId</string>

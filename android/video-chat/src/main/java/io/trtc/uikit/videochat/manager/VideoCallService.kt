@@ -20,6 +20,9 @@ import com.tencent.qcloud.tuicore.interfaces.TUIExtensionInfo
 import io.trtc.uikit.videochat.R
 import io.trtc.tuikit.atomicxcore.api.call.CallMediaType
 import io.trtc.tuikit.atomicxcore.api.call.CallParams
+import io.trtc.tuikit.atomicx.common.util.NotifyParams
+import io.trtc.tuikit.atomicx.common.util.TUIEventBus
+import io.trtc.tuikit.atomicx.common.util.TUIObserver
 import io.trtc.uikit.videochat.page.call.VideoCallPage
 import java.lang.ref.WeakReference
 
@@ -50,8 +53,37 @@ class VideoCallService : ServiceInitializer(), ITUIService {
         TUICore.registerExtension(TUIConstants.TUIChat.Extension.InputMore.CLASSIC_EXTENSION_ID, tuiExtension)
         TUICore.registerEvent(TUIConstants.TUILogin.EVENT_IMSDK_INIT_STATE_CHANGED, TUIConstants.TUILogin.EVENT_SUB_KEY_START_INIT, tuiNotification)
         registerActivityLifecycleCallbacks(context)
+        subscribeCallEvent()
     }
 
+    /**
+     * Subscribe to the new chat component's call event (TUIEventBus "call.startCall").
+     * The new ChatPageView publishes this event when the user taps the video/audio call button.
+     * We bridge it to [VideoCallStore.shared.calls] to actually initiate the call.
+     */
+    private fun subscribeCallEvent() {
+        TUIEventBus.shared.subscribe(EVENT_START_CALL, null, object : TUIObserver() {
+            override fun onNotify(event: String, key: String?, params: NotifyParams?) {
+                val data = params?.data ?: return
+                @Suppress("UNCHECKED_CAST")
+                val participantIds = (data[KEY_PARTICIPANT_IDS] as? List<String>)?.toMutableList() ?: return
+                val mediaTypeStr = data[KEY_MEDIA_TYPE] as? String ?: return
+                val mediaType = if (mediaTypeStr == MEDIA_TYPE_VIDEO) CallMediaType.Video else CallMediaType.Audio
+                val timeout = (data[KEY_TIMEOUT] as? Int) ?: 30
+                val callParams = CallParams().apply { this.timeout = timeout }
+                VideoCallStore.shared.calls(participantIds, mediaType, callParams, null)
+            }
+        })
+    }
+
+    companion object {
+        private const val TAG = "CallKitService"
+        private const val EVENT_START_CALL = "call.startCall"
+        private const val KEY_PARTICIPANT_IDS = "participantIds"
+        private const val KEY_MEDIA_TYPE = "mediaType"
+        private const val KEY_TIMEOUT = "timeout"
+        private const val MEDIA_TYPE_VIDEO = "video"
+    }
     private fun registerActivityLifecycleCallbacks(context: Context) {
         if (context is Application) {
             context.registerActivityLifecycleCallbacks(object : Application.ActivityLifecycleCallbacks {
@@ -163,9 +195,5 @@ class VideoCallService : ServiceInitializer(), ITUIService {
             return defaultValue
         }
         return defaultValue
-    }
-
-    companion object {
-        private const val TAG = "CallKitService"
     }
 }

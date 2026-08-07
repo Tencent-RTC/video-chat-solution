@@ -1,6 +1,5 @@
 package io.trtc.uikit.demo.message
 
-import android.content.Intent
 import android.graphics.Typeface
 import android.os.Bundle
 import android.util.TypedValue
@@ -13,10 +12,7 @@ import android.widget.TextView
 import androidx.fragment.app.Fragment
 import androidx.viewpager2.adapter.FragmentStateAdapter
 import androidx.viewpager2.widget.ViewPager2
-import com.tencent.qcloud.tuikit.tuicontact.TUIContactConstants
-import com.tencent.qcloud.tuikit.tuicontact.classicui.pages.AddMoreActivity
-import com.tencent.qcloud.tuikit.tuicontact.classicui.pages.TUIContactFragment
-import com.tencent.qcloud.tuikit.tuisearch.classicui.page.SearchMainActivity
+import io.trtc.tuikit.chat.uikit.components.contactlist.ui.ContactFlowLauncher
 import io.trtc.uikit.demo.R
 import io.trtc.uikit.videochat.common.Theme
 import io.trtc.uikit.videochat.page.conversation.ConversationPage
@@ -35,6 +31,8 @@ class MessagePage : Fragment() {
     private lateinit var btnAction: FrameLayout
     private lateinit var iconAction: ImageView
     private lateinit var textAction: TextView
+
+    private var contactsPage: ContactsPage? = null
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?
@@ -68,8 +66,12 @@ class MessagePage : Fragment() {
         viewPager.adapter = object : FragmentStateAdapter(this) {
             override fun getItemCount() = 2
             override fun createFragment(pos: Int) = when (pos) {
-                0 -> ConversationPage()
-                else -> TUIContactFragment()
+                0 -> ConversationPage().apply {
+                    onConversationClick = { conversationID ->
+                        ChatActivity.start(requireContext(), conversationID)
+                    }
+                }
+                else -> ContactsPage().also { contactsPage = it }
             }
         }
         viewPager.registerOnPageChangeCallback(pageChangeCallback())
@@ -128,13 +130,13 @@ class MessagePage : Fragment() {
     }
 
     private fun handleActionClick() {
-        val intent = if (viewPager.currentItem == 0) {
-            Intent(activity, SearchMainActivity::class.java)
+        if (viewPager.currentItem == 0) {
+            // Messages tab: open global search.
+            SearchActivity.start(requireContext())
         } else {
-            Intent(activity, AddMoreActivity::class.java).apply {
-                putExtra(TUIContactConstants.GroupType.GROUP, false)
-            }
+            // Contacts tab: add a new friend.
+            contactsPage?.showAddFriend()
+                ?: ContactFlowLauncher.showAddFriendPage(requireContext())
         }
-        startActivity(intent)
     }
 }

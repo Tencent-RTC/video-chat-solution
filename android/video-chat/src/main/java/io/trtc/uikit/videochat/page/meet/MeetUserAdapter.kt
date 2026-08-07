@@ -105,9 +105,9 @@ internal class MeetUserAdapter : RecyclerView.Adapter<RecyclerView.ViewHolder>()
             bindTags(user)
             bindFollowState(user)
             btnChat.setOnClickListener {
-                TUICore.startActivity("TUIC2CChatActivity", Bundle().apply {
-                    putInt(TUIConstants.TUIChat.CHAT_TYPE, V2TIMConversation.V2TIM_C2C)
-                    putString(TUIConstants.TUIChat.CHAT_ID, user.userID ?: "")
+                // 跳转到 app 模块的新聊天页，传入 safeContext 确保画中画等场景正确
+                TUICore.startActivity(safeContext, "ChatActivity", Bundle().apply {
+                    putString("conversationID", "c2c_${user.userID ?: ""}")
                 })
             }
             itemView.setOnClickListener {
@@ -191,9 +191,9 @@ internal class MeetUserAdapter : RecyclerView.Adapter<RecyclerView.ViewHolder>()
         private fun bindActions(user: V2TIMUserFullInfo) {
             val userId = user.userID ?: ""
             btnChat.setOnClickListener {
-                TUICore.startActivity("TUIC2CChatActivity", Bundle().apply {
-                    putInt(TUIConstants.TUIChat.CHAT_TYPE, V2TIMConversation.V2TIM_C2C)
-                    putString(TUIConstants.TUIChat.CHAT_ID, userId)
+                // 跳转到 app 模块的新聊天页，传入 ctx 确保画中画等场景正确
+                TUICore.startActivity(ctx, "ChatActivity", Bundle().apply {
+                    putString("conversationID", "c2c_$userId")
                 })
             }
             itemView.setOnClickListener {

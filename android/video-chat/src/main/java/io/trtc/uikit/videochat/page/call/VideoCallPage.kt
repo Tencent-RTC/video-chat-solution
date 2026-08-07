@@ -26,12 +26,15 @@ import io.trtc.uikit.videochat.R
 import io.trtc.uikit.videochat.common.utils.PermissionRequest
 import io.trtc.uikit.videochat.common.widget.toast.VideoChatToast
 import io.trtc.uikit.videochat.manager.VideoCallStore
+import io.trtc.uikit.videochat.manager.GiftStore
+import io.trtc.uikit.videochat.page.call.gift.GiftAnimationView
 import io.trtc.uikit.videochat.page.call.hint.InviteeInfoView
 import com.trtc.tuikit.common.FullScreenActivity
+import io.trtc.uikit.videochat.page.beauty.BeautyIntegration
 import io.trtc.uikit.videochat.page.beauty.tebeauty.TEBeautyManager
 import com.trtc.tuikit.common.imageloader.ImageLoader
 import com.trtc.tuikit.common.imageloader.ImageOptions
-import com.trtc.tuikit.common.permission.PermissionCallback
+import com.tencent.qcloud.tuicore.permission.PermissionCallback
 import com.trtc.tuikit.common.permission.PermissionRequester
 import com.trtc.tuikit.common.ui.floatwindow.FloatWindowManager
 import io.trtc.tuikit.atomicxcore.api.call.CallEndReason
@@ -53,6 +56,7 @@ class VideoCallPage : FullScreenActivity() {
     private var callEndHintView: TextView? = null
     private var calleeInfoView: InviteeInfoView? = null
     private var imageFloatButton: ImageView? = null
+    private var giftAnimationView: GiftAnimationView? = null
     private var finishActivityJob: Job? = null
     private var hideFunctionView: Boolean = false
     private val callStatusObserver = object : CallListener() {
@@ -84,12 +88,15 @@ class VideoCallPage : FullScreenActivity() {
     override fun onResume() {
         super.onResume()
         PermissionRequest.requestPermissions(application, CallMediaType.Video, object : PermissionCallback() {
-            override fun onGranted() {
+   override fun onGranted() {
                 val callStatus = CallStore.shared.observerState.selfInfo.value.status
-                if (CallParticipantStatus.None == callStatus) {
-                    finishAndRemoveTask()
-                    return
-                }
+  if (CallParticipantStatus.None == callStatus) {
+      finishAndRemoveTask()
+            return
+         }
+         // Re-open devices after permission granted to ensure DeviceStore status is correct.
+       // On first install, openMediaDevice() in onCreate may silently fail (no permission yet).
+         openMediaDevice()
                 initView()
             }
 
@@ -108,6 +115,7 @@ class VideoCallPage : FullScreenActivity() {
         finishActivityJob?.cancel()
         CallStore.shared.removeListener(callStatusObserver)
         VideoCallStore.shared.stopForegroundService()
+        TEBeautyManager.clearBeautyParams()
         TEBeautyManager.clearBeautyView()
         Log.i(TAG, "onDestroy")
     }
@@ -172,12 +180,33 @@ class VideoCallPage : FullScreenActivity() {
         showCallStartedHint(getString(R.string.videochat_call_started_cost_hint))
         setBackground()
         addVideoCallView()
+        addGiftAnimationView()
+    }
+
+    private fun addGiftAnimationView() {
+        if (giftAnimationView != null) return
+        val rootContainer = findViewById<android.view.ViewGroup>(R.id.root_container) ?: return
+        val animationView = GiftAnimationView(this)
+        giftAnimationView = animationView
+        rootContainer.addView(
+            animationView,
+            android.view.ViewGroup.LayoutParams(
+                android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+                android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+            )
+        )
+        lifecycleScope.launch {
+            GiftStore.shared.receivedGift.collect { giftMessage ->
+                giftAnimationView?.showGift(giftMessage)
+            }
+        }
     }
 
     private fun openMediaDevice() {
         DeviceStore.shared().openLocalCamera(true, null)
         DeviceStore.shared().openLocalMicrophone(null)
         DeviceStore.shared().setAudioRoute(AudioRoute.SPEAKERPHONE)
+        BeautyIntegration.setupVideoProcessor()
     }
 
     private fun addVideoCallView() {

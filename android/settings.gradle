@@ -18,17 +18,11 @@ include ':video-chat'
 include ':tebeautykit'
 project(':tebeautykit').projectDir = file("./tuikit/tebeautykit")
 
-include ':timcommon'
-project(':timcommon').projectDir = file("./tuikit/timcommon")
-
-include ':tuiconversation'
-project(':tuiconversation').projectDir = file("./tuikit/tuiconversation")
+include ':tceffectplayerkit'
+project(':tceffectplayerkit').projectDir = file("./tuikit/tceffectplayerkit")
 
 include ':tuichat'
-project(':tuichat').projectDir = file("./tuikit/tuichat")
+project(':tuichat').projectDir = file("./tuikit/chat")
 
-include ':tuicontact'
-project(':tuicontact').projectDir = file("./tuikit/tuicontact")
-
-include ':tuisearch'
-project(':tuisearch').projectDir = file("./tuikit/tuisearch")
+include(":atomic_x")
+project(":atomic_x").projectDir = file("./tuikit/atomic_x")

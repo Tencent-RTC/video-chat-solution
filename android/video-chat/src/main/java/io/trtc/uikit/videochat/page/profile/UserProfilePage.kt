@@ -89,9 +89,9 @@ class UserProfilePage : AppCompatActivity() {
     }
 
     private fun startChatActivity() {
-        TUICore.startActivity("TUIC2CChatActivity", Bundle().apply {
-            putInt(TUIConstants.TUIChat.CHAT_TYPE, V2TIMConversation.V2TIM_C2C)
-            putString(TUIConstants.TUIChat.CHAT_ID, userId)
+        // 跳转到 app 模块的新聊天页，传入 Activity Context 确保画中画等场景正确
+        TUICore.startActivity(this@UserProfilePage, "ChatActivity", Bundle().apply {
+            putString("conversationID", "c2c_$userId")
         })
     }
 

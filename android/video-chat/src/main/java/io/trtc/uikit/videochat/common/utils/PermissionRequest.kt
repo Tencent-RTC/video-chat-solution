@@ -8,9 +8,10 @@ import android.os.Build
 import com.tencent.qcloud.tuicore.TUIConfig
 import com.tencent.qcloud.tuicore.TUIConstants
 import com.tencent.qcloud.tuicore.TUICore
+import com.tencent.qcloud.tuicore.permission.PermissionCallback
+import com.tencent.qcloud.tuicore.permission.PermissionRequester
 import com.tencent.qcloud.tuicore.util.TUIBuild
-import com.trtc.tuikit.common.permission.PermissionCallback
-import com.trtc.tuikit.common.permission.PermissionRequester
+
 import io.trtc.uikit.videochat.R
 import io.trtc.tuikit.atomicxcore.api.call.CallMediaType
 
@@ -38,11 +39,10 @@ object PermissionRequest {
 
         val permissionCallback: PermissionCallback = object : PermissionCallback() {
             override fun onGranted() {
-                requestBluetoothPermission(context, object : PermissionCallback() {
-                    override fun onGranted() {
-                        callback?.onGranted()
-                    }
-                })
+                // Bluetooth permission is requested on demand (first audio-route switch),
+                // not here — requesting it back-to-back with mic/camera can push the
+                // ongoing call page into picture-in-picture on first app launch.
+                callback?.onGranted()
             }
 
             override fun onDenied() {
@@ -61,8 +61,11 @@ object PermissionRequest {
     /**
      * Android S(31) need apply for Nearby devices(Bluetooth) permission to support bluetooth headsets.
      * Please refer to: https://developer.android.com/guide/topics/connectivity/bluetooth/permissions
+     *
+     * Public: requested on demand (e.g. the first time the user switches audio output device).
+     * Silently calls [PermissionCallback.onGranted] when already granted or below Android S.
      */
-    private fun requestBluetoothPermission(context: Context, callback: PermissionCallback) {
+    fun requestBluetoothPermission(context: Context, callback: PermissionCallback) {
         if (TUIBuild.getVersionInt() < Build.VERSION_CODES.S) {
             callback.onGranted()
             return
