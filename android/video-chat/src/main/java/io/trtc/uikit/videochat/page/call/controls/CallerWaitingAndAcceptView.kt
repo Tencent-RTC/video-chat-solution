@@ -11,8 +11,9 @@ import io.trtc.uikit.videochat.common.utils.PermissionRequest
 import io.trtc.uikit.videochat.common.widget.button.ControlButton
 import io.trtc.uikit.videochat.common.widget.toast.VideoChatToast
 import io.trtc.uikit.videochat.page.beauty.BeautyIntegration
+import io.trtc.uikit.videochat.page.call.gift.GiftPanelDialog
 import com.trtc.tuikit.common.imageloader.ImageLoader
-import com.trtc.tuikit.common.permission.PermissionCallback
+import com.tencent.qcloud.tuicore.permission.PermissionCallback
 import io.trtc.tuikit.atomicxcore.api.call.CallMediaType
 import io.trtc.tuikit.atomicxcore.api.call.CallStore
 import io.trtc.tuikit.atomicxcore.api.device.AudioRoute
@@ -34,6 +35,7 @@ class CallerWaitingAndAcceptView(context: Context) : RelativeLayout(context) {
 
     private lateinit var buttonBeauty: ControlButton
     private lateinit var buttonGift: ControlButton
+    private lateinit var buttonVoiceChange: ControlButton
 
     override fun onAttachedToWindow() {
         super.onAttachedToWindow()
@@ -105,6 +107,7 @@ class CallerWaitingAndAcceptView(context: Context) : RelativeLayout(context) {
         buttonAudioRoute = findViewById(R.id.cb_audio_route)
         buttonMicrophone = findViewById(R.id.cb_microphone)
         buttonGift = findViewById(R.id.cb_gift)
+        buttonVoiceChange = findViewById(R.id.cb_voice_change)
         buttonBeauty = findViewById(R.id.cb_beauty)
         updateMicrophoneButton(DeviceStore.shared().deviceState.microphoneStatus.value)
         updateCameraButton(DeviceStore.shared().deviceState.cameraStatus.value)
@@ -135,6 +138,9 @@ class CallerWaitingAndAcceptView(context: Context) : RelativeLayout(context) {
             toggleCamera()
         }
         buttonGift.setOnClickListener {
+            GiftPanelDialog(context).show()
+        }
+        buttonVoiceChange.setOnClickListener {
             VideoChatToast.show(context.getString(R.string.videochat_wip_toast))
         }
         buttonBeauty.setOnClickListener {
@@ -155,6 +161,7 @@ class CallerWaitingAndAcceptView(context: Context) : RelativeLayout(context) {
         disableButton(buttonAudioRoute)
         disableButton(buttonMicrophone)
         disableButton(buttonGift)
+        disableButton(buttonVoiceChange)
         disableButton(buttonBeauty)
         CallStore.shared.hangup(null)
     }
@@ -169,6 +176,17 @@ class CallerWaitingAndAcceptView(context: Context) : RelativeLayout(context) {
     }
 
     private fun toggleAudioRoute() {
+        // Request Bluetooth permission on demand at the first audio-route switch
+        // (silently passes if already granted). This avoids prompting it during call setup,
+        // which could push the call page into picture-in-picture on first launch.
+        PermissionRequest.requestBluetoothPermission(context, object : PermissionCallback() {
+            override fun onGranted() {
+                switchAudioRoute()
+            }
+        })
+    }
+
+    private fun switchAudioRoute() {
         val currentAudioRoute = DeviceStore.shared().deviceState.currentAudioRoute.value
         if (currentAudioRoute == AudioRoute.SPEAKERPHONE) {
             DeviceStore.shared().setAudioRoute(AudioRoute.EARPIECE)

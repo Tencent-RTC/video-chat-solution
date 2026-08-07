@@ -18,18 +18,6 @@
         app:layout_constraintGuide_percent="0.5" />
 
     <io.trtc.uikit.videochat.common.widget.button.ControlButton
-        android:id="@+id/cb_hangup"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        app:cbIcon="@drawable/videochat_bg_hangup"
-        app:cbText="@string/videochat_text_hangup"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/guideline" />
-
-    <io.trtc.uikit.videochat.common.widget.button.ControlButton
         android:id="@+id/cb_gift"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -39,8 +27,25 @@
         app:cbIconPadding="10dp"
         app:cbIconSize="50dp"
         app:cbText="@string/videochat_text_gift"
-        app:layout_constraintEnd_toEndOf="@+id/cb_audio_route"
-        app:layout_constraintStart_toStartOf="@+id/cb_audio_route"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/cb_voice_change"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guideline" />
+
+    <io.trtc.uikit.videochat.common.widget.button.ControlButton
+        android:id="@+id/cb_voice_change"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:cbIcon="@drawable/videochat_btn_voice_changer"
+        app:cbIconBackground="@drawable/videochat_bg_gift_icon"
+        app:cbIconPadding="10dp"
+        app:cbIconSize="50dp"
+        app:cbText="@string/videochat_text_voice_change"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/cb_beauty"
+        app:layout_constraintStart_toEndOf="@+id/cb_gift"
         app:layout_constraintTop_toTopOf="@+id/guideline" />
 
     <io.trtc.uikit.videochat.common.widget.button.ControlButton
@@ -53,8 +58,21 @@
         app:cbIconPadding="10dp"
         app:cbIconSize="50dp"
         app:cbText="@string/videochat_text_beauty"
-        app:layout_constraintEnd_toEndOf="@+id/cb_camera"
-        app:layout_constraintStart_toStartOf="@+id/cb_camera"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/cb_hangup"
+        app:layout_constraintStart_toEndOf="@+id/cb_voice_change"
+        app:layout_constraintTop_toTopOf="@+id/guideline" />
+
+    <io.trtc.uikit.videochat.common.widget.button.ControlButton
+        android:id="@+id/cb_hangup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:cbIcon="@drawable/videochat_bg_hangup"
+        app:cbText="@string/videochat_text_hangup"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/cb_beauty"
         app:layout_constraintTop_toTopOf="@+id/guideline" />
 
     <io.trtc.uikit.videochat.common.widget.button.ControlButton

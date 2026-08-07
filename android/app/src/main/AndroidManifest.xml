@@ -4,6 +4,7 @@
 
     <application
         android:allowBackup="true"
+        android:name="io.trtc.uikit.demo.App"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
@@ -27,6 +28,27 @@
             android:name="io.trtc.uikit.demo.SocialMainActivity"
             android:exported="false"
             android:label="@string/app_name"
+            android:theme="@style/Theme.Videochat" />
+
+        <activity
+            android:name="io.trtc.uikit.demo.message.SearchActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Videochat"
+            android:windowSoftInputMode="adjustResize|stateVisible" />
+
+        <activity
+            android:name="io.trtc.uikit.demo.message.ChatActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+
+        <activity
+            android:name="io.trtc.uikit.demo.message.UserProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Videochat" />
+
+        <activity
+            android:name="io.trtc.uikit.demo.message.GroupProfileActivity"
+            android:exported="false"
             android:theme="@style/Theme.Videochat" />
 
     </application>

@@ -13,7 +13,7 @@ import io.trtc.uikit.videochat.page.call.VideoCallPage
 import io.trtc.uikit.videochat.common.widget.toast.VideoChatToast
 import com.trtc.tuikit.common.foregroundservice.AudioForegroundService
 import com.trtc.tuikit.common.foregroundservice.VideoForegroundService
-import com.trtc.tuikit.common.permission.PermissionCallback
+import com.tencent.qcloud.tuicore.permission.PermissionCallback
 import io.trtc.tuikit.atomicxcore.api.CompletionHandler
 import io.trtc.tuikit.atomicxcore.api.call.CallListener
 import io.trtc.tuikit.atomicxcore.api.call.CallMediaType

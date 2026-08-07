@@ -11,7 +11,7 @@ import io.trtc.uikit.videochat.common.utils.PermissionRequest
 import io.trtc.uikit.videochat.page.beauty.tebeauty.TEBeautyManager
 import com.tencent.rtmp.ui.TXCloudVideoView
 import com.tencent.trtc.TRTCCloud
-import com.trtc.tuikit.common.permission.PermissionCallback
+import com.tencent.qcloud.tuicore.permission.PermissionCallback
 import io.trtc.tuikit.atomicxcore.api.call.CallMediaType
 import io.trtc.uikit.videochat.common.utils.VideoChatDataReporter
 

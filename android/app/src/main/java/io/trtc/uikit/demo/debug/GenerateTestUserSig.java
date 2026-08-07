@@ -17,7 +17,7 @@ public class GenerateTestUserSig {
 
     public static final int SDKAPPID = 0;
 
-    private static final int EXPIRETIME = 604800;
+    private static final int EXPIRETIME = 0;
 
     private static final String SECRETKEY = "";
 

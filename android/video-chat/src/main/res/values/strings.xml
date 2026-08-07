@@ -74,6 +74,13 @@
     <string name="videochat_text_speaker">扬声器</string>
     <string name="videochat_text_earpiece">听筒</string>
     <string name="videochat_text_gift">礼物</string>
+    <string name="videochat_gift_balance">余额 %1$s</string>
+    <string name="videochat_gift_recharge">充值</string>
+    <string name="videochat_gift_send">赠送</string>
+    <string name="videochat_gift_banner_title">送出 %1$s</string>
+    <string name="videochat_gift_banner_subtitle">为 TA 点亮心动时刻</string>
+    <string name="videochat_gift_recharge_wip">充值系统还需您的协助</string>
+    <string name="videochat_text_voice_change">变声</string>
     <string name="videochat_text_beauty">美颜</string>
     <string name="videochat_text_mic">麦克风</string>
     <string name="videochat_text_enable_mute">麦克风已关</string>
