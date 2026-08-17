@@ -1,0 +1,49 @@
+/* 
+   Localizable.strings (zh-Hans)
+   App
+
+*/
+
+/* 登录 */
+"app_main_title" = "Video Chat";
+"app_login_subtitle" = "1v1 社交视频通话";
+"app_hint_user_id" = "输入 UserId";
+"app_btn_login" = "登录";
+"app_userid_empty" = "UserId 不能为空";
+"app_login_failed" = "登录失败";
+"app_usersig_failed" = "生成 UserSig 失败";
+"app_engine_init_failed" = "通话引擎初始化失败";
+"app_call_failed" = "呼叫失败";
+
+/* 注册 */
+"app_register_title" = "完善资料";
+"app_register_subtitle" = "选个头像和昵称，开始你的旅程";
+"app_register_hint_nickname" = "输入昵称";
+"app_register_shuffle_avatar" = "换一个头像";
+"app_register_btn" = "注册";
+"app_register_failed" = "注册失败";
+
+/* 子页签 */
+"app_page_nearby" = "附近";
+"app_page_follow" = "我的关注";
+
+/* 底部导航 */
+"app_nav_meet" = "交友";
+"app_nav_message" = "消息";
+"app_nav_mine" = "我的";
+
+/* 消息页页签 */
+"app_tab_messages" = "消息";
+"app_tab_contacts" = "联系人";
+
+/* 充值 */
+"app_topup_balance_low" = "余额即将不足";
+"app_topup_balance_low_desc" = "马上充值别错过缘分～";
+"app_topup_pay_now" = "立即充值";
+"app_topup_coin_50" = "约5分钟通话";
+"app_topup_coin_100" = "约10分钟通话";
+"app_topup_coin_150" = "约15分钟通话";
+"app_topup_coin_300" = "约30分钟通话";
+"app_topup_coin_400" = "约40分钟通话";
+"app_topup_coin_600" = "约60分钟通话";
+"app_topup_not_ready" = "充值系统还需您的协助～";

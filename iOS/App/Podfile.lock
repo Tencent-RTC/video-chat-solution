@@ -1,0 +1,421 @@
+PODS:
+  - AlbumPicker (1.0.8):
+    - AlbumPickerCore (= 1.0.8)
+  - AlbumPickerCore (1.0.8):
+    - TXIMSDK_Plus_iOS_XCFramework
+  - AtomicX (4.2.0):
+    - AtomicXCore
+    - Kingfisher
+    - RTCRoomEngine/Professional
+    - SnapKit
+    - TUICore
+    - TXIMSDK_Plus_iOS_XCFramework (>= 8.8.7357)
+    - TXLiteAVSDK_Professional (>= 13.0.20278)
+  - AtomicXCore (4.3.3):
+    - RTCRoomEngine/Professional (>= 4.3.3)
+    - TXIMSDK_Plus_iOS_XCFramework (>= 9.0.7661)
+    - TXLiteAVSDK_Professional (>= 13.0.20278)
+  - Kingfisher (8.11.0)
+  - Masonry (1.1.0)
+  - RTCRoomEngine/Professional (4.3.3):
+    - TXIMSDK_Plus_iOS_XCFramework (>= 8.4.6676)
+    - TXLiteAVSDK_Professional (>= 12.8.0.19666)
+  - SDWebImage (5.21.7):
+    - SDWebImage/Core (= 5.21.7)
+  - SDWebImage/Core (5.21.7)
+  - SnapKit (5.7.1)
+  - SSZipArchive (2.4.3)
+  - TCEffectPlayer (3.3.256):
+    - TCMediaX
+  - TCEffectPlayerKit/Beauty (3.0.0):
+    - TCEffectPlayer
+    - TCMediaX
+    - TUICore
+  - TCMediaX (3.3.256)
+  - TEBeautyKit (4.2.0.21):
+    - Masonry
+    - SSZipArchive
+    - TEBeautyKit/S1-07 (= 4.2.0.21)
+  - TEBeautyKit/S1-07 (4.2.0.21):
+    - Masonry
+    - SSZipArchive
+    - TencentEffect_S1-07
+  - TEBeautyKitWrapper (1.0.0):
+    - SnapKit
+    - TEBeautyKitWrapper/Package (= 1.0.0)
+    - TUICore
+  - TEBeautyKitWrapper/Package (1.0.0):
+    - SnapKit
+    - TEBeautyKit
+    - TUICore
+  - TencentEffect_S1-07 (4.3.0.11):
+    - TencentEffect_S1-07/Default (= 4.3.0.11)
+  - TencentEffect_S1-07/Default (4.3.0.11)
+  - TIMCommon_Swift (9.0.7660):
+    - TIMCommon_Swift/BaseCell (= 9.0.7660)
+    - TIMCommon_Swift/BaseCellData (= 9.0.7660)
+    - TIMCommon_Swift/CommonModel (= 9.0.7660)
+    - TIMCommon_Swift/UI_Classic (= 9.0.7660)
+    - TIMCommon_Swift/UI_Minimalist (= 9.0.7660)
+  - TIMCommon_Swift/BaseCell (9.0.7660):
+    - TIMCommon_Swift/BaseCellData
+  - TIMCommon_Swift/BaseCellData (9.0.7660):
+    - TIMCommon_Swift/CommonModel
+  - TIMCommon_Swift/CommonModel (9.0.7660):
+    - SDWebImage
+    - SnapKit
+    - TUICore
+    - TXIMSDK_Plus_iOS_XCFramework
+  - TIMCommon_Swift/UI_Classic (9.0.7660):
+    - TIMCommon_Swift/BaseCell
+  - TIMCommon_Swift/UI_Minimalist (9.0.7660):
+    - TIMCommon_Swift/BaseCell
+  - TUIChat_Swift (9.0.7660):
+    - TUIChat_Swift/ALL (= 9.0.7660)
+  - TUIChat_Swift/ALL (9.0.7660):
+    - TUIChat_Swift/UI_Classic
+    - TUIChat_Swift/UI_Minimalist
+  - TUIChat_Swift/BaseCell (9.0.7660):
+    - TUIChat_Swift/BaseCellData
+  - TUIChat_Swift/BaseCellData (9.0.7660):
+    - TUIChat_Swift/BaseCellData/Base (= 9.0.7660)
+    - TUIChat_Swift/BaseCellData/Chat (= 9.0.7660)
+    - TUIChat_Swift/BaseCellData/Custom (= 9.0.7660)
+    - TUIChat_Swift/BaseCellData/Reply (= 9.0.7660)
+  - TUIChat_Swift/BaseCellData/Base (9.0.7660):
+    - TUIChat_Swift/CommonModel
+  - TUIChat_Swift/BaseCellData/Chat (9.0.7660):
+    - TUIChat_Swift/BaseCellData/Base
+  - TUIChat_Swift/BaseCellData/Custom (9.0.7660):
+    - TUIChat_Swift/BaseCellData/Chat
+  - TUIChat_Swift/BaseCellData/Reply (9.0.7660):
+    - TUIChat_Swift/BaseCellData/Custom
+  - TUIChat_Swift/BaseDataProvider (9.0.7660):
+    - TUIChat_Swift/BaseDataProvider/Base (= 9.0.7660)
+    - TUIChat_Swift/BaseDataProvider/Impl (= 9.0.7660)
+  - TUIChat_Swift/BaseDataProvider/Base (9.0.7660):
+    - TUIChat_Swift/BaseCellData
+  - TUIChat_Swift/BaseDataProvider/Impl (9.0.7660):
+    - TUIChat_Swift/BaseCellData
+    - TUIChat_Swift/BaseDataProvider/Base
+  - TUIChat_Swift/CommonModel (9.0.7660):
+    - AlbumPicker (~> 1.0)
+    - SDWebImage
+    - SnapKit
+    - TIMCommon_Swift (~> 9.0.7660)
+    - TUICore
+    - TXIMSDK_Plus_iOS_XCFramework
+  - TUIChat_Swift/CommonUI (9.0.7660):
+    - TUIChat_Swift/CommonUI/Camera (= 9.0.7660)
+    - TUIChat_Swift/CommonUI/Pendency (= 9.0.7660)
+    - TUIChat_Swift/CommonUI/Pop (= 9.0.7660)
+  - TUIChat_Swift/CommonUI/Camera (9.0.7660):
+    - TUIChat_Swift/BaseCell
+    - TUIChat_Swift/BaseDataProvider
+  - TUIChat_Swift/CommonUI/Pendency (9.0.7660):
+    - TUIChat_Swift/BaseCell
+    - TUIChat_Swift/BaseDataProvider
+  - TUIChat_Swift/CommonUI/Pop (9.0.7660):
+    - TUIChat_Swift/BaseCell
+    - TUIChat_Swift/BaseDataProvider
+  - TUIChat_Swift/UI_Classic (9.0.7660):
+    - TUIChat_Swift/UI_Classic/Cell (= 9.0.7660)
+    - TUIChat_Swift/UI_Classic/Chat (= 9.0.7660)
+    - TUIChat_Swift/UI_Classic/Config (= 9.0.7660)
+    - TUIChat_Swift/UI_Classic/Input (= 9.0.7660)
+    - TUIChat_Swift/UI_Classic/Service (= 9.0.7660)
+  - TUIChat_Swift/UI_Classic/Cell (9.0.7660):
+    - TUIChat_Swift/UI_Classic/Cell/Base (= 9.0.7660)
+    - TUIChat_Swift/UI_Classic/Cell/Chat (= 9.0.7660)
+    - TUIChat_Swift/UI_Classic/Cell/Custom (= 9.0.7660)
+    - TUIChat_Swift/UI_Classic/Cell/Reply (= 9.0.7660)
+  - TUIChat_Swift/UI_Classic/Cell/Base (9.0.7660):
+    - TUIChat_Swift/CommonUI
+  - TUIChat_Swift/UI_Classic/Cell/Chat (9.0.7660):
+    - TUIChat_Swift/UI_Classic/Cell/Base
+  - TUIChat_Swift/UI_Classic/Cell/Custom (9.0.7660):
+    - TUIChat_Swift/UI_Classic/Cell/Chat
+  - TUIChat_Swift/UI_Classic/Cell/Reply (9.0.7660):
+    - TUIChat_Swift/UI_Classic/Cell/Custom
+  - TUIChat_Swift/UI_Classic/Chat (9.0.7660):
+    - TUIChat_Swift/UI_Classic/Input
+  - TUIChat_Swift/UI_Classic/Config (9.0.7660):
+    - TUIChat_Swift/UI_Classic/Chat
+  - TUIChat_Swift/UI_Classic/Input (9.0.7660):
+    - TUIChat_Swift/UI_Classic/Cell
+  - TUIChat_Swift/UI_Classic/Service (9.0.7660):
+    - TUIChat_Swift/UI_Classic/Chat
+  - TUIChat_Swift/UI_Minimalist (9.0.7660):
+    - TUIChat_Swift/UI_Minimalist/Cell (= 9.0.7660)
+    - TUIChat_Swift/UI_Minimalist/Chat (= 9.0.7660)
+    - TUIChat_Swift/UI_Minimalist/Config (= 9.0.7660)
+    - TUIChat_Swift/UI_Minimalist/Input (= 9.0.7660)
+    - TUIChat_Swift/UI_Minimalist/Service (= 9.0.7660)
+  - TUIChat_Swift/UI_Minimalist/Cell (9.0.7660):
+    - TUIChat_Swift/UI_Minimalist/Cell/Base (= 9.0.7660)
+    - TUIChat_Swift/UI_Minimalist/Cell/Chat (= 9.0.7660)
+    - TUIChat_Swift/UI_Minimalist/Cell/Custom (= 9.0.7660)
+    - TUIChat_Swift/UI_Minimalist/Cell/Reply (= 9.0.7660)
+  - TUIChat_Swift/UI_Minimalist/Cell/Base (9.0.7660):
+    - TUIChat_Swift/CommonUI
+  - TUIChat_Swift/UI_Minimalist/Cell/Chat (9.0.7660):
+    - TUIChat_Swift/UI_Minimalist/Cell/Base
+  - TUIChat_Swift/UI_Minimalist/Cell/Custom (9.0.7660):
+    - TUIChat_Swift/UI_Minimalist/Cell/Chat
+  - TUIChat_Swift/UI_Minimalist/Cell/Reply (9.0.7660):
+    - TUIChat_Swift/UI_Minimalist/Cell/Custom
+  - TUIChat_Swift/UI_Minimalist/Chat (9.0.7660):
+    - TUIChat_Swift/UI_Minimalist/Input
+  - TUIChat_Swift/UI_Minimalist/Config (9.0.7660):
+    - TUIChat_Swift/UI_Minimalist/Chat
+  - TUIChat_Swift/UI_Minimalist/Input (9.0.7660):
+    - TUIChat_Swift/UI_Minimalist/Cell
+  - TUIChat_Swift/UI_Minimalist/Service (9.0.7660):
+    - TUIChat_Swift/UI_Minimalist/Chat
+  - TUIContact_Swift (9.0.7660):
+    - TUIContact_Swift/ALL (= 9.0.7660)
+  - TUIContact_Swift/ALL (9.0.7660):
+    - TUIContact_Swift/UI_Classic
+    - TUIContact_Swift/UI_Minimalist
+  - TUIContact_Swift/BaseCell (9.0.7660):
+    - TUIContact_Swift/BaseCell/CellData (= 9.0.7660)
+    - TUIContact_Swift/BaseCell/CellUI (= 9.0.7660)
+  - TUIContact_Swift/BaseCell/CellData (9.0.7660):
+    - TUIContact_Swift/CommonModel
+  - TUIContact_Swift/BaseCell/CellUI (9.0.7660):
+    - TUIContact_Swift/BaseCell/CellData
+  - TUIContact_Swift/BaseDataProvider (9.0.7660):
+    - TUIContact_Swift/BaseCell
+  - TUIContact_Swift/CommonModel (9.0.7660):
+    - SnapKit
+    - TIMCommon_Swift (~> 9.0.7660)
+    - TUICore
+    - TXIMSDK_Plus_iOS_XCFramework
+  - TUIContact_Swift/CommonUI (9.0.7660):
+    - TUIContact_Swift/BaseDataProvider
+  - TUIContact_Swift/UI_Classic (9.0.7660):
+    - TUIContact_Swift/UI_Classic/Header (= 9.0.7660)
+    - TUIContact_Swift/UI_Classic/Service (= 9.0.7660)
+    - TUIContact_Swift/UI_Classic/UI (= 9.0.7660)
+  - TUIContact_Swift/UI_Classic/Header (9.0.7660):
+    - TUIContact_Swift/UI_Classic/Service
+  - TUIContact_Swift/UI_Classic/Service (9.0.7660):
+    - TUIContact_Swift/UI_Classic/UI
+  - TUIContact_Swift/UI_Classic/UI (9.0.7660):
+    - TUIContact_Swift/CommonUI
+  - TUIContact_Swift/UI_Minimalist (9.0.7660):
+    - TUIContact_Swift/UI_Minimalist/Cell (= 9.0.7660)
+    - TUIContact_Swift/UI_Minimalist/DataProvider (= 9.0.7660)
+    - TUIContact_Swift/UI_Minimalist/Header (= 9.0.7660)
+    - TUIContact_Swift/UI_Minimalist/Service (= 9.0.7660)
+    - TUIContact_Swift/UI_Minimalist/UI (= 9.0.7660)
+  - TUIContact_Swift/UI_Minimalist/Cell (9.0.7660):
+    - TUIContact_Swift/UI_Minimalist/Cell/CellData (= 9.0.7660)
+    - TUIContact_Swift/UI_Minimalist/Cell/CellUI (= 9.0.7660)
+  - TUIContact_Swift/UI_Minimalist/Cell/CellData (9.0.7660):
+    - TUIContact_Swift/CommonUI
+  - TUIContact_Swift/UI_Minimalist/Cell/CellUI (9.0.7660):
+    - TUIContact_Swift/UI_Minimalist/Cell/CellData
+  - TUIContact_Swift/UI_Minimalist/DataProvider (9.0.7660):
+    - TUIContact_Swift/UI_Minimalist/Cell
+  - TUIContact_Swift/UI_Minimalist/Header (9.0.7660):
+    - TUIContact_Swift/UI_Minimalist/Service
+  - TUIContact_Swift/UI_Minimalist/Service (9.0.7660):
+    - TUIContact_Swift/UI_Minimalist/UI
+  - TUIContact_Swift/UI_Minimalist/UI (9.0.7660):
+    - TUIContact_Swift/UI_Minimalist/DataProvider
+  - TUIConversation_Swift (9.0.7660):
+    - TUIConversation_Swift/ALL (= 9.0.7660)
+  - TUIConversation_Swift/ALL (9.0.7660):
+    - TUIConversation_Swift/UI_Classic
+    - TUIConversation_Swift/UI_Minimalist
+  - TUIConversation_Swift/BaseCell (9.0.7660):
+    - TUIConversation_Swift/BaseCell/CellData (= 9.0.7660)
+    - TUIConversation_Swift/BaseCell/CellUI (= 9.0.7660)
+  - TUIConversation_Swift/BaseCell/CellData (9.0.7660):
+    - TUIConversation_Swift/CommonModel
+  - TUIConversation_Swift/BaseCell/CellUI (9.0.7660):
+    - TUIConversation_Swift/BaseCell/CellData
+  - TUIConversation_Swift/BaseDataProvider (9.0.7660):
+    - TUIConversation_Swift/BaseCell
+  - TUIConversation_Swift/CommonModel (9.0.7660):
+    - SnapKit
+    - TIMCommon_Swift (~> 9.0.7660)
+    - TUICore
+    - TXIMSDK_Plus_iOS_XCFramework
+  - TUIConversation_Swift/UI_Classic (9.0.7660):
+    - TUIConversation_Swift/UI_Classic/DataProvider (= 9.0.7660)
+    - TUIConversation_Swift/UI_Classic/Header (= 9.0.7660)
+    - TUIConversation_Swift/UI_Classic/Service (= 9.0.7660)
+    - TUIConversation_Swift/UI_Classic/UI (= 9.0.7660)
+  - TUIConversation_Swift/UI_Classic/DataProvider (9.0.7660):
+    - TUIConversation_Swift/BaseDataProvider
+  - TUIConversation_Swift/UI_Classic/Header (9.0.7660):
+    - TUIConversation_Swift/UI_Classic/Service
+  - TUIConversation_Swift/UI_Classic/Service (9.0.7660):
+    - TUIConversation_Swift/UI_Classic/UI
+  - TUIConversation_Swift/UI_Classic/UI (9.0.7660):
+    - TUIConversation_Swift/UI_Classic/DataProvider
+  - TUIConversation_Swift/UI_Minimalist (9.0.7660):
+    - TUIConversation_Swift/UI_Minimalist/Cell (= 9.0.7660)
+    - TUIConversation_Swift/UI_Minimalist/DataProvider (= 9.0.7660)
+    - TUIConversation_Swift/UI_Minimalist/Header (= 9.0.7660)
+    - TUIConversation_Swift/UI_Minimalist/Service (= 9.0.7660)
+    - TUIConversation_Swift/UI_Minimalist/UI (= 9.0.7660)
+  - TUIConversation_Swift/UI_Minimalist/Cell (9.0.7660):
+    - TUIConversation_Swift/UI_Minimalist/Cell/CellData (= 9.0.7660)
+    - TUIConversation_Swift/UI_Minimalist/Cell/CellUI (= 9.0.7660)
+  - TUIConversation_Swift/UI_Minimalist/Cell/CellData (9.0.7660):
+    - TUIConversation_Swift/BaseDataProvider
+  - TUIConversation_Swift/UI_Minimalist/Cell/CellUI (9.0.7660):
+    - TUIConversation_Swift/UI_Minimalist/Cell/CellData
+  - TUIConversation_Swift/UI_Minimalist/DataProvider (9.0.7660):
+    - TUIConversation_Swift/UI_Minimalist/Cell
+  - TUIConversation_Swift/UI_Minimalist/Header (9.0.7660):
+    - TUIConversation_Swift/UI_Minimalist/Service
+  - TUIConversation_Swift/UI_Minimalist/Service (9.0.7660):
+    - TUIConversation_Swift/UI_Minimalist/UI
+  - TUIConversation_Swift/UI_Minimalist/UI (9.0.7660):
+    - TUIConversation_Swift/UI_Minimalist/DataProvider
+  - TUICore (9.0.7660):
+    - SDWebImage
+    - TUICore/ImSDK_Plus (= 9.0.7660)
+  - TUICore/Base (9.0.7660):
+    - SDWebImage
+  - TUICore/ImSDK_Plus (9.0.7660):
+    - SDWebImage
+    - TUICore/Base
+    - TXIMSDK_Plus_iOS_XCFramework
+  - TUISearch_Swift (9.0.7660):
+    - TUISearch_Swift/ALL (= 9.0.7660)
+  - TUISearch_Swift/ALL (9.0.7660):
+    - TUISearch_Swift/UI_Classic
+    - TUISearch_Swift/UI_Minimalist
+  - TUISearch_Swift/BaseCell (9.0.7660):
+    - TUISearch_Swift/BaseCell/CellData (= 9.0.7660)
+    - TUISearch_Swift/BaseCell/CellUI (= 9.0.7660)
+  - TUISearch_Swift/BaseCell/CellData (9.0.7660):
+    - TIMCommon_Swift (~> 9.0.7660)
+    - TUICore
+    - TXIMSDK_Plus_iOS_XCFramework
+  - TUISearch_Swift/BaseCell/CellUI (9.0.7660):
+    - TUISearch_Swift/BaseCell/CellData
+  - TUISearch_Swift/BaseDataProvider (9.0.7660):
+    - TUISearch_Swift/BaseCell
+  - TUISearch_Swift/UI_Classic (9.0.7660):
+    - TUISearch_Swift/UI_Classic/Service (= 9.0.7660)
+    - TUISearch_Swift/UI_Classic/UI (= 9.0.7660)
+  - TUISearch_Swift/UI_Classic/Service (9.0.7660):
+    - TUISearch_Swift/UI_Classic/UI
+  - TUISearch_Swift/UI_Classic/UI (9.0.7660):
+    - TUISearch_Swift/BaseDataProvider
+  - TUISearch_Swift/UI_Minimalist (9.0.7660):
+    - TUISearch_Swift/UI_Minimalist/Cell (= 9.0.7660)
+    - TUISearch_Swift/UI_Minimalist/Service (= 9.0.7660)
+    - TUISearch_Swift/UI_Minimalist/UI (= 9.0.7660)
+  - TUISearch_Swift/UI_Minimalist/Cell (9.0.7660):
+    - TUISearch_Swift/UI_Minimalist/Cell/CellUI (= 9.0.7660)
+  - TUISearch_Swift/UI_Minimalist/Cell/CellUI (9.0.7660):
+    - TUISearch_Swift/BaseDataProvider
+  - TUISearch_Swift/UI_Minimalist/Service (9.0.7660):
+    - TUISearch_Swift/UI_Minimalist/UI
+  - TUISearch_Swift/UI_Minimalist/UI (9.0.7660):
+    - TUISearch_Swift/UI_Minimalist/Cell
+  - TXIMSDK_Plus_iOS_XCFramework (9.0.7665)
+  - TXLiteAVSDK_Professional (13.4.21067):
+    - TXLiteAVSDK_Professional/Professional (= 13.4.21067)
+  - TXLiteAVSDK_Professional/Professional (13.4.21067)
+  - VideoChat (1.0.0):
+    - AtomicX
+    - AtomicXCore
+    - Kingfisher
+    - SnapKit
+    - TIMCommon_Swift
+    - TUIChat_Swift
+    - TUIConversation_Swift
+    - TUICore
+
+DEPENDENCIES:
+  - AtomicX (~> 4.2.0)
+  - AtomicXCore (~> 4.3.3)
+  - Kingfisher
+  - SnapKit
+  - TCEffectPlayer (from `https://mediacloud-76607.gzc.vod.tencent-cloud.com/MediaX/iOS/podspec/release/3.3/3.3.256/TCEffectPlayer.podspec`)
+  - TCEffectPlayerKit/Beauty (from `../Tuikit/TCEffectPlayerKit`)
+  - TCMediaX (from `https://mediacloud-76607.gzc.vod.tencent-cloud.com/MediaX/iOS/podspec/release/3.3/3.3.256/TCMediaX.podspec`)
+  - TEBeautyKit/S1-07 (from `https://mediacloud-76607.gzc.vod.tencent-cloud.com/TencentEffect/iOS/TEBeautyKit/4.2.0.21/TEBeautyKit.podspec`)
+  - TEBeautyKitWrapper (from `../Tuikit/TEBeautyKit`)
+  - TIMCommon_Swift
+  - TUIChat_Swift
+  - TUIContact_Swift
+  - TUIConversation_Swift
+  - TUICore
+  - TUISearch_Swift
+  - VideoChat (from `../VideoChat/VideoChat.podspec`)
+
+SPEC REPOS:
+  trunk:
+    - AlbumPicker
+    - AlbumPickerCore
+    - AtomicX
+    - AtomicXCore
+    - Kingfisher
+    - Masonry
+    - RTCRoomEngine
+    - SDWebImage
+    - SnapKit
+    - SSZipArchive
+    - TencentEffect_S1-07
+    - TIMCommon_Swift
+    - TUIChat_Swift
+    - TUIContact_Swift
+    - TUIConversation_Swift
+    - TUICore
+    - TUISearch_Swift
+    - TXIMSDK_Plus_iOS_XCFramework
+    - TXLiteAVSDK_Professional
+
+EXTERNAL SOURCES:
+  TCEffectPlayer:
+    :podspec: https://mediacloud-76607.gzc.vod.tencent-cloud.com/MediaX/iOS/podspec/release/3.3/3.3.256/TCEffectPlayer.podspec
+  TCEffectPlayerKit:
+    :path: "../Tuikit/TCEffectPlayerKit"
+  TCMediaX:
+    :podspec: https://mediacloud-76607.gzc.vod.tencent-cloud.com/MediaX/iOS/podspec/release/3.3/3.3.256/TCMediaX.podspec
+  TEBeautyKit:
+    :podspec: https://mediacloud-76607.gzc.vod.tencent-cloud.com/TencentEffect/iOS/TEBeautyKit/4.2.0.21/TEBeautyKit.podspec
+  TEBeautyKitWrapper:
+    :path: "../Tuikit/TEBeautyKit"
+  VideoChat:
+    :path: "../VideoChat/VideoChat.podspec"
+
+SPEC CHECKSUMS:
+  AlbumPicker: 812fc5e6aeba0c0877bbc125e030ca1efbfdf109
+  AlbumPickerCore: 6b2819051b1b30e0764c271924f22181226cec14
+  AtomicX: d14d2fbf3d7f5acfff64dc3110dfd71245f53c4b
+  AtomicXCore: 85bd03b6eaf9e40b021a877c246844ed5ba5ff0b
+  Kingfisher: ee4ff4936d5b399164b6d01a0dfc0388583287b6
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  RTCRoomEngine: 3d12785092a9259b6820e315a819317af92b2385
+  SDWebImage: e9fc87c1aab89a8ab1bbd74eba378c6f53be8abf
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+  SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
+  TCEffectPlayer: 82ff257693c69184c6f047430d80da35ef2a1df2
+  TCEffectPlayerKit: c15bdc734b2379bce6a6d021f725e3aaed6e2486
+  TCMediaX: c47980265070cee414668267918ca8e1894813c8
+  TEBeautyKit: 97b354867cd76c2a09d43228427520dcd8322337
+  TEBeautyKitWrapper: 1bfef49dc34c9fb51eef11d5b8d345e0cd046445
+  TencentEffect_S1-07: 14bb8c0b40e6bbd6cb5b61296846136796c85f27
+  TIMCommon_Swift: 38435378c379c7c9833a2b98a79fc238990048b8
+  TUIChat_Swift: 93cdc033734edad6d7bb1790a426ac2c9097c850
+  TUIContact_Swift: 6dc78c41f77cf0bf0320d02e4cf2ecb59379d40a
+  TUIConversation_Swift: 5020edd2e39fa1e142f0821bbed723b62482d647
+  TUICore: f23efd42114613206437cfd1cd6934c30d232d3f
+  TUISearch_Swift: 71ad0a918d71ffd9ec5f3b2b08f9644e90e56978
+  TXIMSDK_Plus_iOS_XCFramework: 7da3ca874485d1c94d9d8b128d4055146d3d931d
+  TXLiteAVSDK_Professional: 73d77e84c5a8b6c73bc06445662e3871f247e7a5
+  VideoChat: af52a17e33635a222cf32b61fceb5d3dd0d4c6b7
+
+PODFILE CHECKSUM: afbe0db71397cfb601116634c8d47688c98416c8
+
+COCOAPODS: 1.16.2
