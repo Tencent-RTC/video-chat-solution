@@ -1,0 +1,49 @@
+/* 
+   Localizable.strings (en)
+   App
+
+*/
+
+/* Login */
+"app_main_title" = "Video Chat";
+"app_login_subtitle" = "1v1 Social Video Chat";
+"app_hint_user_id" = "Enter UserId";
+"app_btn_login" = "Login";
+"app_userid_empty" = "UserId cannot be empty";
+"app_login_failed" = "Login failed";
+"app_usersig_failed" = "Failed to generate UserSig";
+"app_engine_init_failed" = "Call engine init failed";
+"app_call_failed" = "Call failed";
+
+/* Register */
+"app_register_title" = "Complete Profile";
+"app_register_subtitle" = "Pick an avatar and a nickname to get started";
+"app_register_hint_nickname" = "Enter nickname";
+"app_register_shuffle_avatar" = "Shuffle avatar";
+"app_register_btn" = "Register";
+"app_register_failed" = "Registration failed";
+
+/* Sub tabs */
+"app_page_nearby" = "Nearby";
+"app_page_follow" = "Following";
+
+/* Bottom navigation */
+"app_nav_meet" = "Meet";
+"app_nav_message" = "Messages";
+"app_nav_mine" = "Me";
+
+/* Message page tabs */
+"app_tab_messages" = "Messages";
+"app_tab_contacts" = "Contacts";
+
+/* Top-up */
+"app_topup_balance_low" = "Balance is running low";
+"app_topup_balance_low_desc" = "Top up now, don't miss your match~";
+"app_topup_pay_now" = "Top up now";
+"app_topup_coin_50" = "≈5 min call";
+"app_topup_coin_100" = "≈10 min call";
+"app_topup_coin_150" = "≈15 min call";
+"app_topup_coin_300" = "≈30 min call";
+"app_topup_coin_400" = "≈40 min call";
+"app_topup_coin_600" = "≈60 min call";
+"app_topup_not_ready" = "Top-up system needs your assistance~";

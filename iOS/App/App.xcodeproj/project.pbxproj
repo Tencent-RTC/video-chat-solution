@@ -1,0 +1,1644 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		016DAC91595AE8364CF984F3 /* beauty_thin_face2.png in Resources */ = {isa = PBXBuildFile; fileRef = ACBB405FFFEB200BC667058B /* beauty_thin_face2.png */; };
+		01E9D76B1469880B0006532C /* eyes_makeup_eyeball_7.png in Resources */ = {isa = PBXBuildFile; fileRef = 86FCEE3014A1619D7523528B /* eyes_makeup_eyeball_7.png */; };
+		02CCF51FE35E704B057A9578 /* beauty_mouth.png in Resources */ = {isa = PBXBuildFile; fileRef = BFB13B0E38E4665E33FBD480 /* beauty_mouth.png */; };
+		0558D737774C3FB15913B04D /* eyes_makeup_eyeball_1.png in Resources */ = {isa = PBXBuildFile; fileRef = C5F30B40EE276ABB62EA2079 /* eyes_makeup_eyeball_1.png */; };
+		072A12E6F876AD3F8E96A972 /* beauty_thin_face1.png in Resources */ = {isa = PBXBuildFile; fileRef = 0E4475EC28D611480B71B11C /* beauty_thin_face1.png */; };
+		086AB1C51DF78DAD274EEE07 /* body_slim_head_strength.png in Resources */ = {isa = PBXBuildFile; fileRef = 11FDC02E25B85D15445A3825 /* body_slim_head_strength.png */; };
+		08950A17E87F0770E9330FBC /* beauty_thin_nose.png in Resources */ = {isa = PBXBuildFile; fileRef = 28B8032165C9A5F0B7B0AE73 /* beauty_thin_nose.png */; };
+		08DFB4B9CD860D97AE467FDF /* beauty.json in Resources */ = {isa = PBXBuildFile; fileRef = 82A72F7617D97411A74AB028 /* beauty.json */; };
+		0AC383D76C818523A5DC3A75 /* video_segmentation_blur_75.png in Resources */ = {isa = PBXBuildFile; fileRef = 64D67D1FAC31BDB045F3F4C0 /* video_segmentation_blur_75.png */; };
+		0ADC1A3A4A2263232D81C3D4 /* video_segmentation_blur_45.png in Resources */ = {isa = PBXBuildFile; fileRef = D52BAAAE816666D27B121333 /* video_segmentation_blur_45.png */; };
+		0B23EAF9E196B3B6DB583351 /* eyes_makeup_eye_shadow_3.png in Resources */ = {isa = PBXBuildFile; fileRef = 919B5A935EE71E089DE5045B /* eyes_makeup_eye_shadow_3.png */; };
+		0C8A67974CBC2418616077B0 /* eyes_makeup_eyeball_9.png in Resources */ = {isa = PBXBuildFile; fileRef = D994486657B2A7AD34AD4B13 /* eyes_makeup_eyeball_9.png */; };
+		0EEA76BAE6ACAF094AB9659A /* light_danyan.png in Resources */ = {isa = PBXBuildFile; fileRef = B7547CDA55080A7C9C7ACAC0 /* light_danyan.png */; };
+		10E1C21282A316013800202D /* moren_lf.png in Resources */ = {isa = PBXBuildFile; fileRef = E57C72A6537AD69A166BEBFE /* moren_lf.png */; };
+		10F241BD10E891A3A2510FCC /* 2dMotionRes.bundle in Resources */ = {isa = PBXBuildFile; fileRef = BDFD82B982F6D70892F109B4 /* 2dMotionRes.bundle */; };
+		11C283114EA3607F0F88E325 /* eyes_makeup_eye_shadow_2-flamingo.png in Resources */ = {isa = PBXBuildFile; fileRef = 5ECCCA0D691A57778A97E67D /* eyes_makeup_eye_shadow_2-flamingo.png */; };
+		11F8B4393BFE52549C73FE54 /* beauty_nose_wing.png in Resources */ = {isa = PBXBuildFile; fileRef = 861E7F81CE6EF6037D717F13 /* beauty_nose_wing.png */; };
+		12EC1D5BF0F4A32DB2D06011 /* eyes_makeup_eye_shadow_5-owl.png in Resources */ = {isa = PBXBuildFile; fileRef = 69453BF15119E4F509674D5F /* eyes_makeup_eye_shadow_5-owl.png */; };
+		135E1FF05844BABA49BD52C0 /* body_slim_leg_strength.png in Resources */ = {isa = PBXBuildFile; fileRef = B9F77A181F4BAEC4873E85DE /* body_slim_leg_strength.png */; };
+		146B0C9DCF5593D1A8D35B76 /* body_autohtin_body_strength.png in Resources */ = {isa = PBXBuildFile; fileRef = 3C0037711400B150678E6147 /* body_autohtin_body_strength.png */; };
+		15324E4FAF36764850F53F90 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0685884E0D470F38AEB2454F /* RegisterView.swift */; };
+		157EA0F2E5F57EAF4B78A7E4 /* body_leg_stretch.png in Resources */ = {isa = PBXBuildFile; fileRef = CCA8575299B3479B2B51B4D1 /* body_leg_stretch.png */; };
+		17D343CD7CB57D63D8260F92 /* xindong_lf.png in Resources */ = {isa = PBXBuildFile; fileRef = FF597AACE5DFFE50975A139F /* xindong_lf.png */; };
+		17FCB82C3A3681F7C48D6139 /* nose_bridge_width.png in Resources */ = {isa = PBXBuildFile; fileRef = E348222A86F7CC8254288606 /* nose_bridge_width.png */; };
+		1849B9BDD2D05FAF1C61EA3B /* saihong_caomei.png in Resources */ = {isa = PBXBuildFile; fileRef = 18DCF03F59AA3CD50073EDAE /* saihong_caomei.png */; };
+		1862B829F67F8A4F89951680 /* video_boys.png in Resources */ = {isa = PBXBuildFile; fileRef = 0049F21BE556AE2D8E193DCD /* video_boys.png */; };
+		19C2728DDCF690379FB35179 /* eyes_makeup_eye_shadow_9-swan.png in Resources */ = {isa = PBXBuildFile; fileRef = E8CC49A31CE0492CF4619B16 /* eyes_makeup_eye_shadow_9-swan.png */; };
+		1AC04B37D57E7BA7CC85A3D6 /* video_zhixingmeigui.png in Resources */ = {isa = PBXBuildFile; fileRef = 482F098404ABCBC3CAACD45E /* video_zhixingmeigui.png */; };
+		1D07C30F2D9DF44CAE74A269 /* hair_color_red.png in Resources */ = {isa = PBXBuildFile; fileRef = 4D6A72810D0FA0764D85BD05 /* hair_color_red.png */; };
+		1D298CA57A4584B9FDD06D41 /* beauty_smooth.png in Resources */ = {isa = PBXBuildFile; fileRef = 8B8686F0534C4AEED9483ACB /* beauty_smooth.png */; };
+		1FBB3141E5EA84026F465602 /* beauty_template.json in Resources */ = {isa = PBXBuildFile; fileRef = 13BBCD5D80E3B7240B4E290E /* beauty_template.json */; };
+		1FD4FF55737122180A863394 /* eyes_makeup_eye_shadow_11.png in Resources */ = {isa = PBXBuildFile; fileRef = E7B37FDE777DEBB75595BADA /* eyes_makeup_eye_shadow_11.png */; };
+		20BB1B9BD3D837A96C276BD9 /* eyes_makeup_eye_shadow_3-hawk.png in Resources */ = {isa = PBXBuildFile; fileRef = FBB8C0B4DD39B8E961FA08B3 /* eyes_makeup_eye_shadow_3-hawk.png */; };
+		21548B263671D823167E8987 /* segmentation.json in Resources */ = {isa = PBXBuildFile; fileRef = F83A3D5411EFE8A5E0E5121A /* segmentation.json */; };
+		2360948C3022FDA848701260 /* wenrufen.png in Resources */ = {isa = PBXBuildFile; fileRef = 1C0EE7FE8F534CE15B906895 /* wenrufen.png */; };
+		256B95B4774C6E102C17C054 /* eyes_makeup_eye_sequins_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 7C38C155DC174B0C4EE78235 /* eyes_makeup_eye_sequins_2.png */; };
+		25775B52A01B456C5C06CE15 /* SocialMainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CA4F3896F6E6BF7386C6ADA /* SocialMainViewController.swift */; };
+		25A6812EE19F87E814E36389 /* eyes_makeup_eyeball_5.png in Resources */ = {isa = PBXBuildFile; fileRef = 0238A7FAE7B46CC9342EC085 /* eyes_makeup_eyeball_5.png */; };
+		25AA5C07735E78BF79ABF8E3 /* beauty_image_saturation.png in Resources */ = {isa = PBXBuildFile; fileRef = 15541FC659BCE43007A790A4 /* beauty_image_saturation.png */; };
+		27C307E21180AFB83CBDBB09 /* eyes_makeup_eye_shadow_7.png in Resources */ = {isa = PBXBuildFile; fileRef = 687D4290FD606A16E6A98D96 /* eyes_makeup_eye_shadow_7.png */; };
+		286548E4A93D5264E7F33B3A /* eyes_makeup_eye_shadow_2.png in Resources */ = {isa = PBXBuildFile; fileRef = C2AA6313D2C36384B3EB39C9 /* eyes_makeup_eye_shadow_2.png */; };
+		286B5D5C994CABFCC3858CFD /* eyes_makeup_eye_liner_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 55ECAFD6EE12D1A3E5B8A06F /* eyes_makeup_eye_liner_0.png */; };
+		28C5329184F2CACA8C71B6D9 /* beauty_mouth_smile.png in Resources */ = {isa = PBXBuildFile; fileRef = B294DEA9CA89806830B11F77 /* beauty_mouth_smile.png */; };
+		2BDD7B8B8960C60BEB54C143 /* eye_liner.png in Resources */ = {isa = PBXBuildFile; fileRef = D7C2A34D8758ABB95036F649 /* eye_liner.png */; };
+		2C013BD14AD6776EDF7797F7 /* beauty_smooth_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E17C0CC0718A6B6933C1022 /* beauty_smooth_1.png */; };
+		2C35F4202897C4E8373ED090 /* greenscreen_smooth.png in Resources */ = {isa = PBXBuildFile; fileRef = BC1EABD1E577A817D590433E /* greenscreen_smooth.png */; };
+		2C7CA265ABE835F9F1B38534 /* video_keaituya.png in Resources */ = {isa = PBXBuildFile; fileRef = D8351405706D8BA8BFC5C968 /* video_keaituya.png */; };
+		2D1F0F2FA75057D45BA555D1 /* TopUpSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 584665F0E93812120A9B7B2F /* TopUpSheetView.swift */; };
+		2E314DF56E74AC05D9BFACC8 /* eyes_makeup_eyelash_5.png in Resources */ = {isa = PBXBuildFile; fileRef = FE6268CBD2859188FB90B545 /* eyes_makeup_eyelash_5.png */; };
+		2E83A4FAA0417BC89E6823E0 /* hair_color_green.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F10871566C72E1E292C8727 /* hair_color_green.png */; };
+		2FC953665F49F2B0489B60C8 /* beauty_wrinkle_smooth.png in Resources */ = {isa = PBXBuildFile; fileRef = F4983FF0A349F5E3F4C581DE /* beauty_wrinkle_smooth.png */; };
+		2FF3FDCB4A5823538C2425F3 /* MeetPageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1ABB7709DD52F7CF2C48000 /* MeetPageViewController.swift */; };
+		315EFCC2940379E9E184B476 /* beauty_whiten_nature.png in Resources */ = {isa = PBXBuildFile; fileRef = 6A8AF726F55A2696BE252FFC /* beauty_whiten_nature.png */; };
+		3242701BDF17B582A987B55F /* eyes_makeup_eyelids_xinyue_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F9499F0C703D1E1CC170885 /* eyes_makeup_eyelids_xinyue_icon.png */; };
+		33533A943290B86DD9C93022 /* light_makeup.json in Resources */ = {isa = PBXBuildFile; fileRef = 6E98E248DF971A948171F955 /* light_makeup.json */; };
+		34A6B4C833801474A15E9A15 /* beauty_thin_face3.png in Resources */ = {isa = PBXBuildFile; fileRef = AF47FE6618C9C0EE3B4036C6 /* beauty_thin_face3.png */; };
+		36C9FFE2610F3B0230C05044 /* nasion.png in Resources */ = {isa = PBXBuildFile; fileRef = 5B4E706D49B85CDFDC0FC621 /* nasion.png */; };
+		37F6D3A70A6C041F833D8154 /* nature.png in Resources */ = {isa = PBXBuildFile; fileRef = FBA7737D5061BBEEA762CB9B /* nature.png */; };
+		3817AEE7693C0DD54AF6224B /* beauty_chin.png in Resources */ = {isa = PBXBuildFile; fileRef = AE807300DF9DB526A3D0EBE1 /* beauty_chin.png */; };
+		3B12CBFF38AF62A244545BC9 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5732E2C2FCC68E7CFF2092C7 /* LoginViewController.swift */; };
+		3C0DC9BB0EC5B02B61123A97 /* SocialManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36D4DF2A02CECFC487414792 /* SocialManager.swift */; };
+		4319E316307AB5E37165A3ED /* beauty_eyebrow.png in Resources */ = {isa = PBXBuildFile; fileRef = B7F2441BE97D3F46F5B7EDA4 /* beauty_eyebrow.png */; };
+		4534A5829C1EED71CE38CACB /* beauty_enlarge_eye.png in Resources */ = {isa = PBXBuildFile; fileRef = BEEF0CBDDF26675C58983BDC /* beauty_enlarge_eye.png */; };
+		46018972AD0AEB2AEA02ECA5 /* beauty_image.json in Resources */ = {isa = PBXBuildFile; fileRef = 1ADD45FECC92979CF6EE05D8 /* beauty_image.json */; };
+		4874DA94E5196CE25B03DBBE /* eyes_makeup_eyeball_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 60C1131AC4A487ED9C97D942 /* eyes_makeup_eyeball_2.png */; };
+		4A6449056E4BC28274F6CECF /* shanhuju.png in Resources */ = {isa = PBXBuildFile; fileRef = 71096F3BD56A27FF8044378B /* shanhuju.png */; };
+		4CAB5F277EE8682430CAF985 /* video_segmentation_transparent_bg.png in Resources */ = {isa = PBXBuildFile; fileRef = 558996ED098C7171A165AF15 /* video_segmentation_transparent_bg.png */; };
+		4D5B67FF612F56CF25FC7CDD /* eyes_makeup_eye_sequins_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 266B47077F2BFBDAC781FC5D /* eyes_makeup_eye_sequins_1.png */; };
+		4E9A867C83EDD82243588013 /* beauty_whiten_cool.png in Resources */ = {isa = PBXBuildFile; fileRef = E038BD78F44160A9F9F92EC7 /* beauty_whiten_cool.png */; };
+		4F2FD27E3032F1CD0094405A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4F2FD27D3032F1CD0094405A /* LaunchScreen.storyboard */; };
+		4F2FD2813032F6880094405A /* LaunchImage@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F2FD2803032F6880094405A /* LaunchImage@3x.png */; };
+		4F2FD2823032F6880094405A /* LaunchImage@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4F2FD27F3032F6880094405A /* LaunchImage@2x.png */; };
+		5052FBC83354A14353616BC0 /* beauty_eye_angle.png in Resources */ = {isa = PBXBuildFile; fileRef = 54F9974AC521BF604D476818 /* beauty_eye_angle.png */; };
+		513ABD2B9C28823BCE52D568 /* eyes_makeup_eye_shadow_12-raised.png in Resources */ = {isa = PBXBuildFile; fileRef = 43E85399B92C07F25EA34D45 /* eyes_makeup_eye_shadow_12-raised.png */; };
+		527CFE8EEA1F5645E426CA5F /* eyes_makeup_eyelash_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 59B8A2B65D3B53A9B163C227 /* eyes_makeup_eyelash_0.png */; };
+		5294DA6B6CC6AA4048050442 /* eyes_makeup_eye_shadow_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 2354FB2FD05FDF80496F83B2 /* eyes_makeup_eye_shadow_1.png */; };
+		53AF47C388260421BE849141 /* beauty_shape.json in Resources */ = {isa = PBXBuildFile; fileRef = E4AFD79882B7CFD7C4AE96AD /* beauty_shape.json */; };
+		54BB419ADD020CDFD9C6E7BE /* eyes_makeup_eyebrow_0.png in Resources */ = {isa = PBXBuildFile; fileRef = BE663887F5F6A7AECFACDFCE /* eyes_makeup_eyebrow_0.png */; };
+		55107D0AA65A0ED0BC9E0F46 /* lightMakeupRes.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 991D3D5558EC93C06E1C7AAE /* lightMakeupRes.bundle */; };
+		5568946AF178806E7B6A4653 /* beauty_whiten.png in Resources */ = {isa = PBXBuildFile; fileRef = A2141040B449C1F045CCEC81 /* beauty_whiten.png */; };
+		5660BEAE00F8D5BEBF8220D0 /* beauty_v_face.png in Resources */ = {isa = PBXBuildFile; fileRef = 83F36265F8DB5AF59871C6FD /* beauty_v_face.png */; };
+		57741E6134487EB2D3C66510 /* liti_junlang.png in Resources */ = {isa = PBXBuildFile; fileRef = 43E2793858408D3113DBB868 /* liti_junlang.png */; };
+		589ACB42638F11B7A0C101D6 /* liti_ziran.png in Resources */ = {isa = PBXBuildFile; fileRef = 5F0C02456C98CE3010DB1DD4 /* liti_ziran.png */; };
+		58E1C9B9BEB6135681E7CB3E /* motion_gesture.json in Resources */ = {isa = PBXBuildFile; fileRef = F1E23239FC79581D438DC17C /* motion_gesture.json */; };
+		59211D296A486711B64FFF02 /* eyes_makeup_eye_shadow_14-smudging.png in Resources */ = {isa = PBXBuildFile; fileRef = 770FD6362E0A33B352BD20E0 /* eyes_makeup_eye_shadow_14-smudging.png */; };
+		5A73D31638C2F4E3DA87C16E /* eyes_makeup_eye_shadow_0-albatross.png in Resources */ = {isa = PBXBuildFile; fileRef = C3A18C940167A7E487449B64 /* eyes_makeup_eye_shadow_0-albatross.png */; };
+		5B198B27B74B2BD8EFE68ACA /* beauty_eye_position.png in Resources */ = {isa = PBXBuildFile; fileRef = 2D2DD997BF6C92EB049EA95F /* beauty_eye_position.png */; };
+		5D12DAA6574A2FDFCD574A45 /* beauty_mouth_position.png in Resources */ = {isa = PBXBuildFile; fileRef = 2C80DE19092F5A0C8E42DBA4 /* beauty_mouth_position.png */; };
+		5DC2858DC7E20AF5CDE0F51F /* beauty_remove_eye_pouch.png in Resources */ = {isa = PBXBuildFile; fileRef = 2A6543D49D404140A254E1D7 /* beauty_remove_eye_pouch.png */; };
+		5DCC6B382C22ADFF791C1FC2 /* beauty_eyebrow_distance.png in Resources */ = {isa = PBXBuildFile; fileRef = A9206184B2F88313313E8477 /* beauty_eyebrow_distance.png */; };
+		5EDDC52EB9949C26B8E5CFF1 /* beauty_general_shape.json in Resources */ = {isa = PBXBuildFile; fileRef = 876982D4B31805E4F6082718 /* beauty_general_shape.json */; };
+		5FA2F2AE12943C950F7CB29C /* eyes_makeup_eyelids_kaishan_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = C2AA9F0F6A21C539BFEE7754 /* eyes_makeup_eyelids_kaishan_icon.png */; };
+		6089C1E2C4D3E5F3B9B3F1AF /* CoinOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE0DB6AA6D6128A3215D093B /* CoinOption.swift */; };
+		621CDF1CAC49B8B0A07BAB63 /* mitaose.png in Resources */ = {isa = PBXBuildFile; fileRef = 87E331E27C19EBCE20053D6D /* mitaose.png */; };
+		62B415C47BB1C00F7673B8A5 /* eyes_makeup_eye_shadow_0.png in Resources */ = {isa = PBXBuildFile; fileRef = D8927C32B7F9FB7130D2A94B /* eyes_makeup_eye_shadow_0.png */; };
+		63113C3E0C7D95D4DF07B0A0 /* eyes_makeup_eye_shadow_6.png in Resources */ = {isa = PBXBuildFile; fileRef = E8532AE26C0AB7C8D7FC93D0 /* eyes_makeup_eye_shadow_6.png */; };
+		64676822F6BBB707091DC6E8 /* eyelash.png in Resources */ = {isa = PBXBuildFile; fileRef = C0A7A099F2B758E519162A3C /* eyelash.png */; };
+		664AB2110C2EAD1AA0E7D2BC /* beauty_mouth_height.png in Resources */ = {isa = PBXBuildFile; fileRef = EFB44E0380121A61A15C6A25 /* beauty_mouth_height.png */; };
+		666C95C5DC28FB9F21267904 /* beauty_thin_cheek.png in Resources */ = {isa = PBXBuildFile; fileRef = 28A56C96DDA12B60C8EBE797 /* beauty_thin_cheek.png */; };
+		6674FAD422BF558DFA9CF340 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2E8DF767916AE2AFA4B5FD7D /* Assets.xcassets */; };
+		66C07D2FF375940EF0F00B4A /* beauty_eyebrow_position.png in Resources */ = {isa = PBXBuildFile; fileRef = D9B7D5734DCC99467805A077 /* beauty_eyebrow_position.png */; };
+		66FD2F3C01E7F348DAE8714F /* eyes_makeup_eyelash_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 41583A171C5FF19989135D21 /* eyes_makeup_eyelash_2.png */; };
+		67C20563BBD50184B5833616 /* motion_3d.json in Resources */ = {isa = PBXBuildFile; fileRef = 6A81EB7BB7AE06F6C1AEF948 /* motion_3d.json */; };
+		6ACAA3F62AE5204F5AD6FF55 /* video_xuanmeizhuang.png in Resources */ = {isa = PBXBuildFile; fileRef = 3096EAE17C52F4ED416B8DD3 /* video_xuanmeizhuang.png */; };
+		6B7D69151A0C99CAECAB0AFC /* wocan.png in Resources */ = {isa = PBXBuildFile; fileRef = 310CE2886AB74969775C0DDD /* wocan.png */; };
+		6C2F0A1D599840CF6DB84610 /* energetic.png in Resources */ = {isa = PBXBuildFile; fileRef = 469A75612FA7FCAA5B9D2247 /* energetic.png */; };
+		6C54F01FABF06FF12403D0A4 /* beauty_lips.png in Resources */ = {isa = PBXBuildFile; fileRef = A0E7BE85645E0732A8393C58 /* beauty_lips.png */; };
+		6CA2185B197A918F0574BBDF /* makeupMotionRes.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 9128589C54405AE158C6756B /* makeupMotionRes.bundle */; };
+		6D5D37DD4AF23A54CCE113A4 /* video_makeup_xuemei.png in Resources */ = {isa = PBXBuildFile; fileRef = 5B4567108520A4AE6F047EB6 /* video_makeup_xuemei.png */; };
+		6E5C6ECCA4F4C95F70E9CE81 /* eyes_makeup_eye_sequins_0.png in Resources */ = {isa = PBXBuildFile; fileRef = CA128D3375D83D2FB401DB57 /* eyes_makeup_eye_sequins_0.png */; };
+		6EA368314D53D1E0D84BA437 /* eyes_makeup_eye_wocan_keai_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 8BB10843CEDB4F8B6D5A44A1 /* eyes_makeup_eye_wocan_keai_icon.png */; };
+		6F31416DD794CB37DC68EB3B /* eyes_makeup_eye_shadow_10-grapes.png in Resources */ = {isa = PBXBuildFile; fileRef = 303D69EC7A98819F97CA7182 /* eyes_makeup_eye_shadow_10-grapes.png */; };
+		6F8DC7E1F7D97FBDC305FAE5 /* body_beauty_chest.png in Resources */ = {isa = PBXBuildFile; fileRef = 06B261A470A3B675CC27B728 /* body_beauty_chest.png */; };
+		6FD012AA8DD8022C30C923AE /* beauty_eye_out_angle.png in Resources */ = {isa = PBXBuildFile; fileRef = 70B7ADE5208B0A61E3FCB08F /* beauty_eye_out_angle.png */; };
+		7038D4A1BD94D0D810B56B03 /* beauty_basic_face.png in Resources */ = {isa = PBXBuildFile; fileRef = D7FD35B036FC80A514261F29 /* beauty_basic_face.png */; };
+		74048D9375534FDDF029801C /* segmentMotionRes.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 03849B00D05D2F3A982CE3E9 /* segmentMotionRes.bundle */; };
+		754CD433D7A8170C6A6A36F4 /* beauty_image_contrast.png in Resources */ = {isa = PBXBuildFile; fileRef = 5C94FA684A571445539710AD /* beauty_image_contrast.png */; };
+		755C474F047F8AB54157DE32 /* eyes_makeup_eye_wocan_ziran_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 3887DA6533AA9897FC3CFEA7 /* eyes_makeup_eye_wocan_ziran_icon.png */; };
+		772C8C9C00FEFD0FF2DA80B3 /* body_thin_shoulder_strength.png in Resources */ = {isa = PBXBuildFile; fileRef = 107CBEE6BA59FB97D4119397 /* body_thin_shoulder_strength.png */; };
+		77E750E7B582F9FC04CAD5D0 /* eyes_makeup_eyelash_7.png in Resources */ = {isa = PBXBuildFile; fileRef = D59159C73888F97CA129551C /* eyes_makeup_eyelash_7.png */; };
+		783B0223CF72A285DDC004F8 /* beauty_forehead.png in Resources */ = {isa = PBXBuildFile; fileRef = 1604B0FA272A25952CEACF36 /* beauty_forehead.png */; };
+		785D3297E7EF7E3D23B31D00 /* eyes_makeup_eye_shadow_15-tipsy.png in Resources */ = {isa = PBXBuildFile; fileRef = 32C3D56CC79877BDD00B9B06 /* eyes_makeup_eye_shadow_15-tipsy.png */; };
+		79F1EA4383F44581CA5B98CC /* beauty_eyebrow_ridge.png in Resources */ = {isa = PBXBuildFile; fileRef = 0FF8258BA1D5FB7FDF7ACB47 /* beauty_eyebrow_ridge.png */; };
+		7B1C16D3A5F0BA635F146D1E /* eyes_makeup_eye_shadow_13-sunset.png in Resources */ = {isa = PBXBuildFile; fileRef = B8F8DC79D1DF70E78D89B6E5 /* eyes_makeup_eye_shadow_13-sunset.png */; };
+		7D938D5ACBBF769F7209595C /* beauty_tooth_beauty.png in Resources */ = {isa = PBXBuildFile; fileRef = E74C833923C218CF5E0AAA3E /* beauty_tooth_beauty.png */; };
+		7DADBB3432A2B703652BB93F /* eyes_makeup_eye_shadow_9.png in Resources */ = {isa = PBXBuildFile; fileRef = 7A9C685FC74C9B74FDB57787 /* eyes_makeup_eye_shadow_9.png */; };
+		7FECF1E79F87E4048ED71C23 /* beauty_image_warmth.png in Resources */ = {isa = PBXBuildFile; fileRef = 3FF888B57ECD5CE01F2415CE /* beauty_image_warmth.png */; };
+		80BE640EA2E6E14DEDA5DAF5 /* huolicheng.png in Resources */ = {isa = PBXBuildFile; fileRef = 2B360D53B0EA3CE4765BB15F /* huolicheng.png */; };
+		80E0F1ED98E13E98042D2563 /* saihong_queban.png in Resources */ = {isa = PBXBuildFile; fileRef = 11E5FE6B095DDBFDDB890A1D /* saihong_queban.png */; };
+		8241DFCACB075376DEBC712A /* lut.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 431C260DABCBDBEFD69CF478 /* lut.bundle */; };
+		83408A1D36C06D3D7DB99843 /* eyes_makeup_eye_shadow_1-falcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 25186B0B48CF6798F22A9F87 /* eyes_makeup_eye_shadow_1-falcon.png */; };
+		859AAD731A5C50FDBB1F75F5 /* eyes_makeup_eye_shadow_11-blossom.png in Resources */ = {isa = PBXBuildFile; fileRef = FA86AF6E1D91B762A3E78C32 /* eyes_makeup_eye_shadow_11-blossom.png */; };
+		86A4C0BA8D7FD0B66F77B466 /* body_slim_arm_strength.png in Resources */ = {isa = PBXBuildFile; fileRef = C77B17C9D7B41A6C77979D10 /* body_slim_arm_strength.png */; };
+		86DFEB99A18EFBDA43D2C048 /* beauty_image_brightness.png in Resources */ = {isa = PBXBuildFile; fileRef = C217976599B03524FDDC216D /* beauty_image_brightness.png */; };
+		87B0CF1B3942CAA2DC8C1CA4 /* beauty_makeup.json in Resources */ = {isa = PBXBuildFile; fileRef = C77F5FDF08C6C718771B61B0 /* beauty_makeup.json */; };
+		87EBC48ED191AB296E222072 /* eyes_makeup_eye_shadow_5.png in Resources */ = {isa = PBXBuildFile; fileRef = 249DA0473528988493AE1EFE /* eyes_makeup_eye_shadow_5.png */; };
+		890C77A21ED4F4917B0DA454 /* beauty_eye.png in Resources */ = {isa = PBXBuildFile; fileRef = 056F46BD41712891D59FFBFE /* beauty_eye.png */; };
+		8B6B5D1A331AC7DEC2708A32 /* eyes_makeup_eyeball_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 8A4E1518E2BC21BDA993DD13 /* eyes_makeup_eyeball_4.png */; };
+		8CA50A5766EBC15E99B49D51 /* hair_color.png in Resources */ = {isa = PBXBuildFile; fileRef = 0AD1277576A29EDFCEA98647 /* hair_color.png */; };
+		8D9FA8DBC21CD67181DAA3CD /* eyes_makeup_eye_wocan_suyan_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = E271FDBBB6128D24A62356D8 /* eyes_makeup_eye_wocan_suyan_icon.png */; };
+		909EC56B8E559B4F7F59B6A3 /* makeup.json in Resources */ = {isa = PBXBuildFile; fileRef = 03EA07723FE372305E4EDA03 /* makeup.json */; };
+		919837DA4EFC95F3B7790773 /* beauty_eyebrow_angle.png in Resources */ = {isa = PBXBuildFile; fileRef = FDBEC281045D45500049949F /* beauty_eyebrow_angle.png */; };
+		93C72094C539155F337A7F58 /* none.png in Resources */ = {isa = PBXBuildFile; fileRef = BC10F933943598AD565CE5E5 /* none.png */; };
+		944790E1AC3DA317CEFDDFF1 /* beauty_contrast.png in Resources */ = {isa = PBXBuildFile; fileRef = 8E8A9E811993447FD5A18DC1 /* beauty_contrast.png */; };
+		949DF57C7C41860066689E64 /* beauty_ruddy.png in Resources */ = {isa = PBXBuildFile; fileRef = 5A0D2B99B6490BF0AD402CE4 /* beauty_ruddy.png */; };
+		94CB2D772B26962F29BD118C /* beauty_body.json in Resources */ = {isa = PBXBuildFile; fileRef = 9DF68970928054A13C450ADF /* beauty_body.json */; };
+		9542B9EF70C0266D3F16DDAD /* beauty_short_face.png in Resources */ = {isa = PBXBuildFile; fileRef = 413713159251D3D8EFE99694 /* beauty_short_face.png */; };
+		96A4D80EE50078D53BF2D375 /* eyelids.png in Resources */ = {isa = PBXBuildFile; fileRef = 1A076F083CF3505BDEB19D63 /* eyelids.png */; };
+		9855CE69B174B95C21333897 /* lut.json in Resources */ = {isa = PBXBuildFile; fileRef = E4A03E725ADE690006187484 /* lut.json */; };
+		99712048142D01573CD52C64 /* eyes_makeup_eye_shadow_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 9261C829C45E1CFBF56E97FF /* eyes_makeup_eye_shadow_4.png */; };
+		99B171A94BF46A0942BB6A8B /* beauty_narrow_face.png in Resources */ = {isa = PBXBuildFile; fileRef = 240BC2A4C227F0698F1B4E6C /* beauty_narrow_face.png */; };
+		9AED52FFC6A3A42A02AE35D1 /* beauty_whiten_pink.png in Resources */ = {isa = PBXBuildFile; fileRef = DC055A6C8BCDED71C717E5D9 /* beauty_whiten_pink.png */; };
+		9B52AFE2907596170A11F218 /* fuguhong.png in Resources */ = {isa = PBXBuildFile; fileRef = F8A0E8A6D020A585C44A691F /* fuguhong.png */; };
+		9B6365583AFE725F4DC8C4ED /* eyes_makeup_eye_liner_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 6910DFBF563AC5F5D62F38F6 /* eyes_makeup_eye_liner_1.png */; };
+		9BBEE6FAD1019BE54CF0504F /* beauty_eyebrow_length.png in Resources */ = {isa = PBXBuildFile; fileRef = A3E789D2A77B84BAC768B164 /* beauty_eyebrow_length.png */; };
+		9E883522B9980F268AC50A5A /* eyes_makeup_eyelash_10.png in Resources */ = {isa = PBXBuildFile; fileRef = B61AB568FCAE960D0265F3AB /* eyes_makeup_eyelash_10.png */; };
+		9F0AAE5B5D1A2685FB262E3E /* beauty_saturation.png in Resources */ = {isa = PBXBuildFile; fileRef = 27BEFE0C1BEB060941D00217 /* beauty_saturation.png */; };
+		9F60AF6A688A033CF9C3C99E /* beauty_whiten_liangbai.png in Resources */ = {isa = PBXBuildFile; fileRef = F6A167158C12786F8EFC6517 /* beauty_whiten_liangbai.png */; };
+		A191235B8C3B52CDAC533797 /* hair_color_purple.png in Resources */ = {isa = PBXBuildFile; fileRef = 0C3A452B7C929AB2F81CB864 /* hair_color_purple.png */; };
+		A24A614687E86B58261010ED /* saihong_haixiu.png in Resources */ = {isa = PBXBuildFile; fileRef = 36C35CC4E3B0A4008E245477 /* saihong_haixiu.png */; };
+		A2A69C0AD894841A2D9D32C8 /* beauty_black_01.png in Resources */ = {isa = PBXBuildFile; fileRef = CDA3EDBE4EAE91519513FC12 /* beauty_black_01.png */; };
+		A35B09DE206E3BC256046BDB /* beauty_eyeball.png in Resources */ = {isa = PBXBuildFile; fileRef = 8F53F70A24214AD5871DDAFD /* beauty_eyeball.png */; };
+		A679843B8AEB8527BEE9FB31 /* beauty_eyebrow_thickness.png in Resources */ = {isa = PBXBuildFile; fileRef = C388B9A71E16C3955A9924C6 /* beauty_eyebrow_thickness.png */; };
+		A72A1396D70323B54E27D587 /* liti_qingxin.png in Resources */ = {isa = PBXBuildFile; fileRef = 69551A96C9147F350AFEC6BE /* liti_qingxin.png */; };
+		A7CC1A1D6A0175655BC41BC7 /* ziran_lf.png in Resources */ = {isa = PBXBuildFile; fileRef = D1B9046C2AD2E6BA4F9E46B1 /* ziran_lf.png */; };
+		A81E35C207552BD20F25370D /* beauty_black.png in Resources */ = {isa = PBXBuildFile; fileRef = 072CE0BA08BA1E5BB220EE7A /* beauty_black.png */; };
+		A9292285EECEF4D96B3CF1F5 /* body_waish_strength.png in Resources */ = {isa = PBXBuildFile; fileRef = 79F71BA6536D0482A85CC27F /* body_waish_strength.png */; };
+		A947B425124B802F75370DFB /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0C8B97470DAA0B4D507337 /* LoginView.swift */; };
+		A954FC3C17E5EF83567E3043 /* liti_guangmang.png in Resources */ = {isa = PBXBuildFile; fileRef = 55CD3F70179C7A996ECAE475 /* liti_guangmang.png */; };
+		AA4F8F8214081D8DAD353E7E /* saihong_mitao.png in Resources */ = {isa = PBXBuildFile; fileRef = 353A19917CF9AA32BDBDDA23 /* saihong_mitao.png */; };
+		ABF8181731AD4EA89A038DCB /* beauty_smooth_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 92630875B44023A7743857C8 /* beauty_smooth_4.png */; };
+		AC22FFA92B408F4BB317CD51 /* beauty_liti.png in Resources */ = {isa = PBXBuildFile; fileRef = BF5529DA7CA8A8D65AA33FB7 /* beauty_liti.png */; };
+		AEF7566EB2173B38F70AD61A /* beauty_nose_position.png in Resources */ = {isa = PBXBuildFile; fileRef = 2A73620BB9A9A8B549B6C9BE /* beauty_nose_position.png */; };
+		B003D3B24BA55A9C535D218E /* beauty_smooth_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 5E1A97D79DC23893DEE45758 /* beauty_smooth_2.png */; };
+		B122C3E01E5A0B4279973747 /* 3dMotionRes.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 6FA8C744198C33DE4C727AA7 /* 3dMotionRes.bundle */; };
+		B2F948492894AAB3A58C0C8E /* beauty_skin_highlight.png in Resources */ = {isa = PBXBuildFile; fileRef = DB230E43BFE946048F26340F /* beauty_skin_highlight.png */; };
+		B4E68DFF4B32F2059D3EFB59 /* eyes_makeup_eye_shadow_7-peacock.png in Resources */ = {isa = PBXBuildFile; fileRef = E65E4F6BA5C7EDE535E5A1E9 /* eyes_makeup_eye_shadow_7-peacock.png */; };
+		B60FD3A8782DFDBC809571DD /* eyes_makeup_eyeball_3.png in Resources */ = {isa = PBXBuildFile; fileRef = 678AB9E49933615A9CAC8A97 /* eyes_makeup_eyeball_3.png */; };
+		B6255129E99054AC072320FF /* video_sakuragirl.png in Resources */ = {isa = PBXBuildFile; fileRef = 9FA1D167188A5D70EAAB695E /* video_sakuragirl.png */; };
+		B72A958918812004891F3043 /* eyes_makeup_eye_shadow_6-parrot.png in Resources */ = {isa = PBXBuildFile; fileRef = 4B9CF8393AEB7FB841313011 /* eyes_makeup_eye_shadow_6-parrot.png */; };
+		B73A313479CDAC72A44DD8FB /* eyes_makeup_eyelash_6.png in Resources */ = {isa = PBXBuildFile; fileRef = A2A2CB753D50A1ADA6EA3BF1 /* eyes_makeup_eyelash_6.png */; };
+		B782BD8F5AB1B266A487BB81 /* beauty_smooth_gan.png in Resources */ = {isa = PBXBuildFile; fileRef = BFFAFE343FCD3AD7BE10F18D /* beauty_smooth_gan.png */; };
+		B8CC299C4A53E94D464E510F /* greenscreen_deshadow.png in Resources */ = {isa = PBXBuildFile; fileRef = 82EF0D7DCCF6B9F8AFEF972F /* greenscreen_deshadow.png */; };
+		B9C0B9A2F1D101A00A3958A9 /* video_guifeiface.png in Resources */ = {isa = PBXBuildFile; fileRef = D17499D8FCF0355B7D71E4F1 /* video_guifeiface.png */; };
+		BA3BBEED4E054D29BFCB42DA /* dongjing_lf.png in Resources */ = {isa = PBXBuildFile; fileRef = 20AF985590727253FAAFC9EA /* dongjing_lf.png */; };
+		BB2EE69679D33D29E916E1FF /* eyes_makeup_eyelids_pingshan_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = D6FEB4753FFFC4A2DC1D8189 /* eyes_makeup_eyelids_pingshan_icon.png */; };
+		BB3A17387380E967BAED5093 /* GenerateTestUserSig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5E9456C994002A2021AF5F /* GenerateTestUserSig.swift */; };
+		BB8990BB3A0A65ABD504CD99 /* beauty_base_shape.json in Resources */ = {isa = PBXBuildFile; fileRef = CF803AF9FE0D1D6B5B9A4D1C /* beauty_base_shape.json */; };
+		BC41486EE350AD424B7F5C6E /* beauty_mouth_width.png in Resources */ = {isa = PBXBuildFile; fileRef = 2AD2AE7E6DE4A9068EE90446 /* beauty_mouth_width.png */; };
+		BCE8426954DE4B90F8474CB1 /* eyes_makeup_eyelash_4.png in Resources */ = {isa = PBXBuildFile; fileRef = CB3D918B2BDDD73CA8F6FBDD /* eyes_makeup_eyelash_4.png */; };
+		BD9C5945797F54143CAFCDE6 /* eyes_makeup_eyelids_oushi_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = C8674A6451753EF32E008BDE /* eyes_makeup_eyelids_oushi_icon.png */; };
+		BDF1B78B74F259FAF13DFDBD /* eyes_makeup_eyeball_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 940C2D522DB10A52B8BB623F /* eyes_makeup_eyeball_0.png */; };
+		BFD8D9C90D4B039A6071946F /* beauty_sharpen.png in Resources */ = {isa = PBXBuildFile; fileRef = 31D279EDF43A30CBC3FAC845 /* beauty_sharpen.png */; };
+		C0430F1FB512302C3230F7C9 /* beauty_thin_face.png in Resources */ = {isa = PBXBuildFile; fileRef = 5F4881D2CDBC3A95710DCB47 /* beauty_thin_face.png */; };
+		C1C93267E31CB5EDD9512E6F /* eyes_makeup_eye_shadow_8.png in Resources */ = {isa = PBXBuildFile; fileRef = B92AD35AB209FBE9196B3BEB /* eyes_makeup_eye_shadow_8.png */; };
+		C39EEBFBA0AFC236BC8A88E8 /* eyes_makeup_eye_shadow_12.png in Resources */ = {isa = PBXBuildFile; fileRef = DC816CFD4324BC5967478153 /* eyes_makeup_eye_shadow_12.png */; };
+		C49E386789984EA40633296B /* add.png in Resources */ = {isa = PBXBuildFile; fileRef = 3D03E6E45A58AB2EEAC45D19 /* add.png */; };
+		C50E8486DCE0489451EB56E7 /* handsome.png in Resources */ = {isa = PBXBuildFile; fileRef = 96AC99B3942FA84EC9490A8A /* handsome.png */; };
+		C6E54D47F7A00B73A4A733FF /* eyes_makeup_eyelash_8.png in Resources */ = {isa = PBXBuildFile; fileRef = C206757FC967D33247487249 /* eyes_makeup_eyelash_8.png */; };
+		C7ED5DAA762EA2DABFF8F0B2 /* eyes_makeup_eyebrow_2.png in Resources */ = {isa = PBXBuildFile; fileRef = CEBCD183BB77E4D5491EE107 /* eyes_makeup_eyebrow_2.png */; };
+		C84E07943253CCE2F3C059D4 /* RootNavigationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CB7AB29875CE40B6437BE05 /* RootNavigationController.swift */; };
+		C8B950A653AEAA8D608005F2 /* hair_color_yellow.png in Resources */ = {isa = PBXBuildFile; fileRef = C40F2307141423D57F192840 /* hair_color_yellow.png */; };
+		C97A9736F96314C9BCABAF46 /* eyes_makeup_eye_shadow_8-robin.png in Resources */ = {isa = PBXBuildFile; fileRef = B55C8F96AE9CEB144A2019C4 /* eyes_makeup_eye_shadow_8-robin.png */; };
+		CA78A462F15319AC0A6C214B /* eyes_makeup_eyebrow_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 33635ADB8576655BD4C3E326 /* eyes_makeup_eyebrow_1.png */; };
+		CB91B98B66385B8AEC7ECC53 /* eyes_makeup_eyelash_9.png in Resources */ = {isa = PBXBuildFile; fileRef = 45E50E2B645F7976415E974F /* eyes_makeup_eyelash_9.png */; };
+		CC2F23EB9692DB07C210CB5B /* hair_color_blue.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C8CBABD537BE7F541D21BC7 /* hair_color_blue.png */; };
+		CC3F44B75BFDF7392317979B /* eyes_makeup_eye_liner_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 2EC875C0332A755600270E7B /* eyes_makeup_eye_liner_2.png */; };
+		D144A8003E28B8D7971AE885 /* beauty_black_wheat.png in Resources */ = {isa = PBXBuildFile; fileRef = F2256DA54B39CD6661AE8C4E /* beauty_black_wheat.png */; };
+		D1B9FCEE664CA8993616519C /* light_baixi.png in Resources */ = {isa = PBXBuildFile; fileRef = E81B0CA6C041A9D2EC20EEDA /* light_baixi.png */; };
+		D247DCDC345C327FDB4ED69D /* beauty_smooth_3.png in Resources */ = {isa = PBXBuildFile; fileRef = 75F7615CF8E7FFAA611D2EDA /* beauty_smooth_3.png */; };
+		D335504D7AE8E0781B923B64 /* beauty_mouth_size.png in Resources */ = {isa = PBXBuildFile; fileRef = 4BC47368DA9226FFAA8F231A /* beauty_mouth_size.png */; };
+		D4521BC75B605F0AEEC69754 /* saihong_shengxia.png in Resources */ = {isa = PBXBuildFile; fileRef = 535B2F1790BA6F6B04CFE729 /* saihong_shengxia.png */; };
+		D55374B7EA8856152833FEC6 /* beauty_eye_distance.png in Resources */ = {isa = PBXBuildFile; fileRef = D56D8A6311044B36658F78C8 /* beauty_eye_distance.png */; };
+		D5A31343EB39C3EE837D81FD /* gloddess.png in Resources */ = {isa = PBXBuildFile; fileRef = F3291436B845AD9A4A54D351 /* gloddess.png */; };
+		D790F2E1FD5F31D28413344D /* beauty_template_ios.json in Resources */ = {isa = PBXBuildFile; fileRef = E4E07D64B8FDD3C49B729758 /* beauty_template_ios.json */; };
+		D8C8C3D0183AF0BF8A35273E /* baixi_lf.png in Resources */ = {isa = PBXBuildFile; fileRef = E174DEA0ADE038C6237B3BE6 /* baixi_lf.png */; };
+		D90EFB27F783D3B30503FAD8 /* greenscreen.png in Resources */ = {isa = PBXBuildFile; fileRef = 3FF5AFA3AFF73E6061BD06EF /* greenscreen.png */; };
+		D98B15E5334410606FAC274B /* saihong_judiao.png in Resources */ = {isa = PBXBuildFile; fileRef = 6C9033F21F1C14309DBD9445 /* saihong_judiao.png */; };
+		DC39207C08CE11C7CDE8A10B /* beauty_remove_pounch.png in Resources */ = {isa = PBXBuildFile; fileRef = 8C3463C6EC20EB9E26C0A091 /* beauty_remove_pounch.png */; };
+		E139CF06D376388723C52A03 /* eyes_makeup_eyeball_8.png in Resources */ = {isa = PBXBuildFile; fileRef = DB15A77F44DE8E0FE6AD4D2B /* eyes_makeup_eyeball_8.png */; };
+		E19B24252B97BFA2414DE943 /* saihong_chengshu.png in Resources */ = {isa = PBXBuildFile; fileRef = 9ADA5F0D8AD212509444174D /* saihong_chengshu.png */; };
+		E22971BBC61644F8230F2191 /* CoinOptionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F76DB689C32533F3CA503A9 /* CoinOptionCell.swift */; };
+		E4041E683E65BFA1DFFA677C /* beauty_image_tint.png in Resources */ = {isa = PBXBuildFile; fileRef = B1D76847F52D5DB82CC06A63 /* beauty_image_tint.png */; };
+		E4C3E65731CE8557EC51B92B /* hair_color_gray.png in Resources */ = {isa = PBXBuildFile; fileRef = B0E5B732669AB14FA2C78A55 /* hair_color_gray.png */; };
+		E4C81CC9D24EA4BD0ACA0328 /* beauty_redcheeks.png in Resources */ = {isa = PBXBuildFile; fileRef = AB159AE603C07B8A87EBF273 /* beauty_redcheeks.png */; };
+		E6B4DA6843C95168386A8197 /* motion_2d.json in Resources */ = {isa = PBXBuildFile; fileRef = C861888C854ED2F2D935F846 /* motion_2d.json */; };
+		E6C247044B1A6AD3F461257E /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1953BF5F88F1CC718FF8A771 /* Localizable.strings */; };
+		E7849BD8CF51AAF950E3EF56 /* RegisterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF5CFFE8463E9404DEA24BB9 /* RegisterViewController.swift */; };
+		E82D75F1F00E197A87AD412B /* eye_sequins.png in Resources */ = {isa = PBXBuildFile; fileRef = 8ED5CBEE3DB3676B9A91B127 /* eye_sequins.png */; };
+		E888FF42DD4A476FE20E6C10 /* AppLocalized.swift in Sources */ = {isa = PBXBuildFile; fileRef = E204635B5906FC1223496744 /* AppLocalized.swift */; };
+		E89F90A2E4D4DF708441C1EC /* eyes_makeup_eyeball_6.png in Resources */ = {isa = PBXBuildFile; fileRef = 71AF8232997EE242447694BB /* eyes_makeup_eyeball_6.png */; };
+		E8E03F4FB1BE61A377693A7C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9420949282AB92AA28A975D3 /* AppDelegate.swift */; };
+		E9D31A4FAD980E311CF48FE8 /* saihong_tianmei.png in Resources */ = {isa = PBXBuildFile; fileRef = 8C600DC5DA3CD76A42AA1D54 /* saihong_tianmei.png */; };
+		EA2C59066E5675CB0F811D76 /* Pods_App.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6C4C515597EB3A627E55EA70 /* Pods_App.framework */; };
+		EA80261B92F454D87801EBF8 /* eye_shadow.png in Resources */ = {isa = PBXBuildFile; fileRef = DFCE67F28CDF3F36F061A240 /* eye_shadow.png */; };
+		EAF0BDE760FEA3AE22CF1F0F /* eyes_makeup_eyelash_1.png in Resources */ = {isa = PBXBuildFile; fileRef = A7056295BF20170E7EE159DA /* eyes_makeup_eyelash_1.png */; };
+		EBD0C953711DCC0F60A00FD2 /* MessageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4423433A0470CBC85A86FD85 /* MessageViewController.swift */; };
+		EBD96DB165ABE043A301117A /* saihong_jianyue.png in Resources */ = {isa = PBXBuildFile; fileRef = 8527310CC6D85360040A50B8 /* saihong_jianyue.png */; };
+		EC0A5581F8A314B110DC28D0 /* eyes_makeup_eye_shadow_4-kingfisher.png in Resources */ = {isa = PBXBuildFile; fileRef = 7E9FA59EB8B7851969BCF312 /* eyes_makeup_eye_shadow_4-kingfisher.png */; };
+		ED38A9E3768414407951FACC /* beauty_image_sharpen.png in Resources */ = {isa = PBXBuildFile; fileRef = 3271606880C1762290C1F6E2 /* beauty_image_sharpen.png */; };
+		EDEEC081A878538F3E21769D /* video_kaixueqianhou.png in Resources */ = {isa = PBXBuildFile; fileRef = 1DC6067985149E5CCDAD55D6 /* video_kaixueqianhou.png */; };
+		EE31268157A7E8AB47646D31 /* beauty_face_jaw.png in Resources */ = {isa = PBXBuildFile; fileRef = 4BD8711FF48A652588DE92C1 /* beauty_face_jaw.png */; };
+		EF6DA6B9106025451A99B449 /* beauty_eye_lighten.png in Resources */ = {isa = PBXBuildFile; fileRef = EAF4F01BDA5C3C33B440269F /* beauty_eye_lighten.png */; };
+		F112D8EA3961B77208425ECC /* eyes_makeup_eye_shadow_10.png in Resources */ = {isa = PBXBuildFile; fileRef = B2E430C7024D0DD7BD6A45FF /* eyes_makeup_eye_shadow_10.png */; };
+		F157719754820DDF42EA1BE5 /* eyes_makeup_eye_wocan_tiansang_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = E9B0615DC09C90DC94F4FA56 /* eyes_makeup_eye_wocan_tiansang_icon.png */; };
+		F158B7218C0656D4454F89C9 /* greenscreen_despill.png in Resources */ = {isa = PBXBuildFile; fileRef = 495C08B7F21EB0ABC367FC30 /* greenscreen_despill.png */; };
+		F1FA4D5F7233597B86796A3E /* beauty_eye_height.png in Resources */ = {isa = PBXBuildFile; fileRef = 0E8E9B46FEE2C42AA6296229 /* beauty_eye_height.png */; };
+		F2460AB35EC536873B32E9B4 /* beauty_eye_width.png in Resources */ = {isa = PBXBuildFile; fileRef = 3E16F7E30E72CFF4FA7B757C /* beauty_eye_width.png */; };
+		F3C7D0F941D6011B5584BB4B /* beauty_nose.png in Resources */ = {isa = PBXBuildFile; fileRef = 41515CF682B5CA68CBE01016 /* beauty_nose.png */; };
+		F6A8A44ADE77FD8F20AEFFFD /* beauty_denoise.png in Resources */ = {isa = PBXBuildFile; fileRef = 338CBED2C46AD7A38D1009CE /* beauty_denoise.png */; };
+		F725CA8BC41DCBA0783043E2 /* saihong_naiju.png in Resources */ = {isa = PBXBuildFile; fileRef = 4E30FF36BE8F4F9DD7234CB9 /* saihong_naiju.png */; };
+		F97C6DEBED08A2F621FB50FB /* eyes_makeup_eyelash_3.png in Resources */ = {isa = PBXBuildFile; fileRef = 7535BC50A8606EF0F878F091 /* eyes_makeup_eyelash_3.png */; };
+		F9C63DB2C6B6DEDA8C4107EA /* saihong_xingzi.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E7D019E8CAA0F9956D1BA31 /* saihong_xingzi.png */; };
+		FADC3667659F6C350A24CB8B /* eyes_makeup_eyebrow_3.png in Resources */ = {isa = PBXBuildFile; fileRef = E1C350B0C801AEF3B4E6B5B4 /* eyes_makeup_eyebrow_3.png */; };
+		FB57E3ECCEFB312E69509DAC /* saihong_meigui.png in Resources */ = {isa = PBXBuildFile; fileRef = 39E997DF4BFD69DA2A7C9742 /* saihong_meigui.png */; };
+		FC7FECE49B87296C7153490F /* greenscreen_similarity.png in Resources */ = {isa = PBXBuildFile; fileRef = F42C02B61F1ECEE08305CC4C /* greenscreen_similarity.png */; };
+		FD004D4BAF7BFBBA899CE92A /* greenscreen_corrosion.png in Resources */ = {isa = PBXBuildFile; fileRef = 73D91AA0490822206A922E44 /* greenscreen_corrosion.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0049F21BE556AE2D8E193DCD /* video_boys.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_boys.png; sourceTree = "<group>"; };
+		00BF83CCF0C611F0679054D0 /* Pods-App.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.debug.xcconfig"; path = "Target Support Files/Pods-App/Pods-App.debug.xcconfig"; sourceTree = "<group>"; };
+		0238A7FAE7B46CC9342EC085 /* eyes_makeup_eyeball_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_5.png; sourceTree = "<group>"; };
+		03849B00D05D2F3A982CE3E9 /* segmentMotionRes.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = segmentMotionRes.bundle; sourceTree = "<group>"; };
+		03EA07723FE372305E4EDA03 /* makeup.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = makeup.json; sourceTree = "<group>"; };
+		056F46BD41712891D59FFBFE /* beauty_eye.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eye.png; sourceTree = "<group>"; };
+		0685884E0D470F38AEB2454F /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		06B261A470A3B675CC27B728 /* body_beauty_chest.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_beauty_chest.png; sourceTree = "<group>"; };
+		072CE0BA08BA1E5BB220EE7A /* beauty_black.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_black.png; sourceTree = "<group>"; };
+		0AD1277576A29EDFCEA98647 /* hair_color.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hair_color.png; sourceTree = "<group>"; };
+		0C3A452B7C929AB2F81CB864 /* hair_color_purple.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hair_color_purple.png; sourceTree = "<group>"; };
+		0E4475EC28D611480B71B11C /* beauty_thin_face1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_thin_face1.png; sourceTree = "<group>"; };
+		0E8E9B46FEE2C42AA6296229 /* beauty_eye_height.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eye_height.png; sourceTree = "<group>"; };
+		0F76DB689C32533F3CA503A9 /* CoinOptionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinOptionCell.swift; sourceTree = "<group>"; };
+		0FF8258BA1D5FB7FDF7ACB47 /* beauty_eyebrow_ridge.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eyebrow_ridge.png; sourceTree = "<group>"; };
+		107CBEE6BA59FB97D4119397 /* body_thin_shoulder_strength.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_thin_shoulder_strength.png; sourceTree = "<group>"; };
+		11E5FE6B095DDBFDDB890A1D /* saihong_queban.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_queban.png; sourceTree = "<group>"; };
+		11FDC02E25B85D15445A3825 /* body_slim_head_strength.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_slim_head_strength.png; sourceTree = "<group>"; };
+		13BBCD5D80E3B7240B4E290E /* beauty_template.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = beauty_template.json; sourceTree = "<group>"; };
+		15541FC659BCE43007A790A4 /* beauty_image_saturation.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_image_saturation.png; sourceTree = "<group>"; };
+		1604B0FA272A25952CEACF36 /* beauty_forehead.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_forehead.png; sourceTree = "<group>"; };
+		18DCF03F59AA3CD50073EDAE /* saihong_caomei.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_caomei.png; sourceTree = "<group>"; };
+		1A076F083CF3505BDEB19D63 /* eyelids.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyelids.png; sourceTree = "<group>"; };
+		1ADD45FECC92979CF6EE05D8 /* beauty_image.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = beauty_image.json; sourceTree = "<group>"; };
+		1C0EE7FE8F534CE15B906895 /* wenrufen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wenrufen.png; sourceTree = "<group>"; };
+		1DC6067985149E5CCDAD55D6 /* video_kaixueqianhou.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_kaixueqianhou.png; sourceTree = "<group>"; };
+		20AF985590727253FAAFC9EA /* dongjing_lf.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = dongjing_lf.png; sourceTree = "<group>"; };
+		2354FB2FD05FDF80496F83B2 /* eyes_makeup_eye_shadow_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_1.png; sourceTree = "<group>"; };
+		240BC2A4C227F0698F1B4E6C /* beauty_narrow_face.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_narrow_face.png; sourceTree = "<group>"; };
+		249DA0473528988493AE1EFE /* eyes_makeup_eye_shadow_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_5.png; sourceTree = "<group>"; };
+		25186B0B48CF6798F22A9F87 /* eyes_makeup_eye_shadow_1-falcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_1-falcon.png"; sourceTree = "<group>"; };
+		266B47077F2BFBDAC781FC5D /* eyes_makeup_eye_sequins_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_sequins_1.png; sourceTree = "<group>"; };
+		27BEFE0C1BEB060941D00217 /* beauty_saturation.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_saturation.png; sourceTree = "<group>"; };
+		28A56C96DDA12B60C8EBE797 /* beauty_thin_cheek.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_thin_cheek.png; sourceTree = "<group>"; };
+		28B8032165C9A5F0B7B0AE73 /* beauty_thin_nose.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_thin_nose.png; sourceTree = "<group>"; };
+		2A6543D49D404140A254E1D7 /* beauty_remove_eye_pouch.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_remove_eye_pouch.png; sourceTree = "<group>"; };
+		2A73620BB9A9A8B549B6C9BE /* beauty_nose_position.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_nose_position.png; sourceTree = "<group>"; };
+		2AD2AE7E6DE4A9068EE90446 /* beauty_mouth_width.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_mouth_width.png; sourceTree = "<group>"; };
+		2B360D53B0EA3CE4765BB15F /* huolicheng.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = huolicheng.png; sourceTree = "<group>"; };
+		2C80DE19092F5A0C8E42DBA4 /* beauty_mouth_position.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_mouth_position.png; sourceTree = "<group>"; };
+		2D2DD997BF6C92EB049EA95F /* beauty_eye_position.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eye_position.png; sourceTree = "<group>"; };
+		2E72F4BB45D0211FEE7563EA /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		2E8DF767916AE2AFA4B5FD7D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2EC875C0332A755600270E7B /* eyes_makeup_eye_liner_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_liner_2.png; sourceTree = "<group>"; };
+		2F10871566C72E1E292C8727 /* hair_color_green.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hair_color_green.png; sourceTree = "<group>"; };
+		2F9499F0C703D1E1CC170885 /* eyes_makeup_eyelids_xinyue_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelids_xinyue_icon.png; sourceTree = "<group>"; };
+		303D69EC7A98819F97CA7182 /* eyes_makeup_eye_shadow_10-grapes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_10-grapes.png"; sourceTree = "<group>"; };
+		3096EAE17C52F4ED416B8DD3 /* video_xuanmeizhuang.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_xuanmeizhuang.png; sourceTree = "<group>"; };
+		310CE2886AB74969775C0DDD /* wocan.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wocan.png; sourceTree = "<group>"; };
+		31D279EDF43A30CBC3FAC845 /* beauty_sharpen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_sharpen.png; sourceTree = "<group>"; };
+		3271606880C1762290C1F6E2 /* beauty_image_sharpen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_image_sharpen.png; sourceTree = "<group>"; };
+		32C3D56CC79877BDD00B9B06 /* eyes_makeup_eye_shadow_15-tipsy.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_15-tipsy.png"; sourceTree = "<group>"; };
+		33635ADB8576655BD4C3E326 /* eyes_makeup_eyebrow_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyebrow_1.png; sourceTree = "<group>"; };
+		338CBED2C46AD7A38D1009CE /* beauty_denoise.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_denoise.png; sourceTree = "<group>"; };
+		353A19917CF9AA32BDBDDA23 /* saihong_mitao.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_mitao.png; sourceTree = "<group>"; };
+		36C35CC4E3B0A4008E245477 /* saihong_haixiu.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_haixiu.png; sourceTree = "<group>"; };
+		36D4DF2A02CECFC487414792 /* SocialManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialManager.swift; sourceTree = "<group>"; };
+		3887DA6533AA9897FC3CFEA7 /* eyes_makeup_eye_wocan_ziran_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_wocan_ziran_icon.png; sourceTree = "<group>"; };
+		39E997DF4BFD69DA2A7C9742 /* saihong_meigui.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_meigui.png; sourceTree = "<group>"; };
+		3C0037711400B150678E6147 /* body_autohtin_body_strength.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_autohtin_body_strength.png; sourceTree = "<group>"; };
+		3D03E6E45A58AB2EEAC45D19 /* add.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = add.png; sourceTree = "<group>"; };
+		3E16F7E30E72CFF4FA7B757C /* beauty_eye_width.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eye_width.png; sourceTree = "<group>"; };
+		3FF5AFA3AFF73E6061BD06EF /* greenscreen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = greenscreen.png; sourceTree = "<group>"; };
+		3FF888B57ECD5CE01F2415CE /* beauty_image_warmth.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_image_warmth.png; sourceTree = "<group>"; };
+		413713159251D3D8EFE99694 /* beauty_short_face.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_short_face.png; sourceTree = "<group>"; };
+		41515CF682B5CA68CBE01016 /* beauty_nose.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_nose.png; sourceTree = "<group>"; };
+		41583A171C5FF19989135D21 /* eyes_makeup_eyelash_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_2.png; sourceTree = "<group>"; };
+		431C260DABCBDBEFD69CF478 /* lut.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = lut.bundle; sourceTree = "<group>"; };
+		43E2793858408D3113DBB868 /* liti_junlang.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = liti_junlang.png; sourceTree = "<group>"; };
+		43E85399B92C07F25EA34D45 /* eyes_makeup_eye_shadow_12-raised.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_12-raised.png"; sourceTree = "<group>"; };
+		4423433A0470CBC85A86FD85 /* MessageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageViewController.swift; sourceTree = "<group>"; };
+		45E50E2B645F7976415E974F /* eyes_makeup_eyelash_9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_9.png; sourceTree = "<group>"; };
+		469A75612FA7FCAA5B9D2247 /* energetic.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = energetic.png; sourceTree = "<group>"; };
+		482F098404ABCBC3CAACD45E /* video_zhixingmeigui.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_zhixingmeigui.png; sourceTree = "<group>"; };
+		495C08B7F21EB0ABC367FC30 /* greenscreen_despill.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = greenscreen_despill.png; sourceTree = "<group>"; };
+		49D88A349FD70A9153DD2C03 /* VideoChatDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VideoChatDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A0C8B97470DAA0B4D507337 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		4B9CF8393AEB7FB841313011 /* eyes_makeup_eye_shadow_6-parrot.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_6-parrot.png"; sourceTree = "<group>"; };
+		4BC47368DA9226FFAA8F231A /* beauty_mouth_size.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_mouth_size.png; sourceTree = "<group>"; };
+		4BD8711FF48A652588DE92C1 /* beauty_face_jaw.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_face_jaw.png; sourceTree = "<group>"; };
+		4D6A72810D0FA0764D85BD05 /* hair_color_red.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hair_color_red.png; sourceTree = "<group>"; };
+		4E30FF36BE8F4F9DD7234CB9 /* saihong_naiju.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_naiju.png; sourceTree = "<group>"; };
+		4F2FD27D3032F1CD0094405A /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		4F2FD27F3032F6880094405A /* LaunchImage@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "LaunchImage@2x.png"; sourceTree = "<group>"; };
+		4F2FD2803032F6880094405A /* LaunchImage@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "LaunchImage@3x.png"; sourceTree = "<group>"; };
+		535B2F1790BA6F6B04CFE729 /* saihong_shengxia.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_shengxia.png; sourceTree = "<group>"; };
+		54F9974AC521BF604D476818 /* beauty_eye_angle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eye_angle.png; sourceTree = "<group>"; };
+		558996ED098C7171A165AF15 /* video_segmentation_transparent_bg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_segmentation_transparent_bg.png; sourceTree = "<group>"; };
+		55CD3F70179C7A996ECAE475 /* liti_guangmang.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = liti_guangmang.png; sourceTree = "<group>"; };
+		55ECAFD6EE12D1A3E5B8A06F /* eyes_makeup_eye_liner_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_liner_0.png; sourceTree = "<group>"; };
+		5732E2C2FCC68E7CFF2092C7 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		584665F0E93812120A9B7B2F /* TopUpSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopUpSheetView.swift; sourceTree = "<group>"; };
+		59B8A2B65D3B53A9B163C227 /* eyes_makeup_eyelash_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_0.png; sourceTree = "<group>"; };
+		5A0D2B99B6490BF0AD402CE4 /* beauty_ruddy.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_ruddy.png; sourceTree = "<group>"; };
+		5A5E9456C994002A2021AF5F /* GenerateTestUserSig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerateTestUserSig.swift; sourceTree = "<group>"; };
+		5B4567108520A4AE6F047EB6 /* video_makeup_xuemei.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_makeup_xuemei.png; sourceTree = "<group>"; };
+		5B4E706D49B85CDFDC0FC621 /* nasion.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = nasion.png; sourceTree = "<group>"; };
+		5C94FA684A571445539710AD /* beauty_image_contrast.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_image_contrast.png; sourceTree = "<group>"; };
+		5CB7AB29875CE40B6437BE05 /* RootNavigationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootNavigationController.swift; sourceTree = "<group>"; };
+		5E1A97D79DC23893DEE45758 /* beauty_smooth_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_smooth_2.png; sourceTree = "<group>"; };
+		5ECCCA0D691A57778A97E67D /* eyes_makeup_eye_shadow_2-flamingo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_2-flamingo.png"; sourceTree = "<group>"; };
+		5F0C02456C98CE3010DB1DD4 /* liti_ziran.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = liti_ziran.png; sourceTree = "<group>"; };
+		5F4881D2CDBC3A95710DCB47 /* beauty_thin_face.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_thin_face.png; sourceTree = "<group>"; };
+		60C1131AC4A487ED9C97D942 /* eyes_makeup_eyeball_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_2.png; sourceTree = "<group>"; };
+		64D67D1FAC31BDB045F3F4C0 /* video_segmentation_blur_75.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_segmentation_blur_75.png; sourceTree = "<group>"; };
+		678AB9E49933615A9CAC8A97 /* eyes_makeup_eyeball_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_3.png; sourceTree = "<group>"; };
+		687D4290FD606A16E6A98D96 /* eyes_makeup_eye_shadow_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_7.png; sourceTree = "<group>"; };
+		6910DFBF563AC5F5D62F38F6 /* eyes_makeup_eye_liner_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_liner_1.png; sourceTree = "<group>"; };
+		69453BF15119E4F509674D5F /* eyes_makeup_eye_shadow_5-owl.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_5-owl.png"; sourceTree = "<group>"; };
+		69551A96C9147F350AFEC6BE /* liti_qingxin.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = liti_qingxin.png; sourceTree = "<group>"; };
+		6A81EB7BB7AE06F6C1AEF948 /* motion_3d.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = motion_3d.json; sourceTree = "<group>"; };
+		6A8AF726F55A2696BE252FFC /* beauty_whiten_nature.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_whiten_nature.png; sourceTree = "<group>"; };
+		6C4C515597EB3A627E55EA70 /* Pods_App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6C9033F21F1C14309DBD9445 /* saihong_judiao.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_judiao.png; sourceTree = "<group>"; };
+		6CA4F3896F6E6BF7386C6ADA /* SocialMainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialMainViewController.swift; sourceTree = "<group>"; };
+		6E17C0CC0718A6B6933C1022 /* beauty_smooth_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_smooth_1.png; sourceTree = "<group>"; };
+		6E7D019E8CAA0F9956D1BA31 /* saihong_xingzi.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_xingzi.png; sourceTree = "<group>"; };
+		6E98E248DF971A948171F955 /* light_makeup.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = light_makeup.json; sourceTree = "<group>"; };
+		6FA8C744198C33DE4C727AA7 /* 3dMotionRes.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = 3dMotionRes.bundle; sourceTree = "<group>"; };
+		70B7ADE5208B0A61E3FCB08F /* beauty_eye_out_angle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eye_out_angle.png; sourceTree = "<group>"; };
+		71096F3BD56A27FF8044378B /* shanhuju.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = shanhuju.png; sourceTree = "<group>"; };
+		71AF8232997EE242447694BB /* eyes_makeup_eyeball_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_6.png; sourceTree = "<group>"; };
+		73D91AA0490822206A922E44 /* greenscreen_corrosion.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = greenscreen_corrosion.png; sourceTree = "<group>"; };
+		7535BC50A8606EF0F878F091 /* eyes_makeup_eyelash_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_3.png; sourceTree = "<group>"; };
+		75F7615CF8E7FFAA611D2EDA /* beauty_smooth_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_smooth_3.png; sourceTree = "<group>"; };
+		770FD6362E0A33B352BD20E0 /* eyes_makeup_eye_shadow_14-smudging.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_14-smudging.png"; sourceTree = "<group>"; };
+		79F71BA6536D0482A85CC27F /* body_waish_strength.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_waish_strength.png; sourceTree = "<group>"; };
+		7A9C685FC74C9B74FDB57787 /* eyes_makeup_eye_shadow_9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_9.png; sourceTree = "<group>"; };
+		7C38C155DC174B0C4EE78235 /* eyes_makeup_eye_sequins_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_sequins_2.png; sourceTree = "<group>"; };
+		7E9FA59EB8B7851969BCF312 /* eyes_makeup_eye_shadow_4-kingfisher.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_4-kingfisher.png"; sourceTree = "<group>"; };
+		82A72F7617D97411A74AB028 /* beauty.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = beauty.json; sourceTree = "<group>"; };
+		82EF0D7DCCF6B9F8AFEF972F /* greenscreen_deshadow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = greenscreen_deshadow.png; sourceTree = "<group>"; };
+		83F36265F8DB5AF59871C6FD /* beauty_v_face.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_v_face.png; sourceTree = "<group>"; };
+		8527310CC6D85360040A50B8 /* saihong_jianyue.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_jianyue.png; sourceTree = "<group>"; };
+		861E7F81CE6EF6037D717F13 /* beauty_nose_wing.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_nose_wing.png; sourceTree = "<group>"; };
+		86FCEE3014A1619D7523528B /* eyes_makeup_eyeball_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_7.png; sourceTree = "<group>"; };
+		876982D4B31805E4F6082718 /* beauty_general_shape.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = beauty_general_shape.json; sourceTree = "<group>"; };
+		87E331E27C19EBCE20053D6D /* mitaose.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = mitaose.png; sourceTree = "<group>"; };
+		8A4E1518E2BC21BDA993DD13 /* eyes_makeup_eyeball_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_4.png; sourceTree = "<group>"; };
+		8B8686F0534C4AEED9483ACB /* beauty_smooth.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_smooth.png; sourceTree = "<group>"; };
+		8BB10843CEDB4F8B6D5A44A1 /* eyes_makeup_eye_wocan_keai_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_wocan_keai_icon.png; sourceTree = "<group>"; };
+		8C3463C6EC20EB9E26C0A091 /* beauty_remove_pounch.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_remove_pounch.png; sourceTree = "<group>"; };
+		8C600DC5DA3CD76A42AA1D54 /* saihong_tianmei.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_tianmei.png; sourceTree = "<group>"; };
+		8E8A9E811993447FD5A18DC1 /* beauty_contrast.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_contrast.png; sourceTree = "<group>"; };
+		8ED5CBEE3DB3676B9A91B127 /* eye_sequins.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eye_sequins.png; sourceTree = "<group>"; };
+		8F53F70A24214AD5871DDAFD /* beauty_eyeball.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eyeball.png; sourceTree = "<group>"; };
+		9128589C54405AE158C6756B /* makeupMotionRes.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = makeupMotionRes.bundle; sourceTree = "<group>"; };
+		919B5A935EE71E089DE5045B /* eyes_makeup_eye_shadow_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_3.png; sourceTree = "<group>"; };
+		9261C829C45E1CFBF56E97FF /* eyes_makeup_eye_shadow_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_4.png; sourceTree = "<group>"; };
+		92630875B44023A7743857C8 /* beauty_smooth_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_smooth_4.png; sourceTree = "<group>"; };
+		940C2D522DB10A52B8BB623F /* eyes_makeup_eyeball_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_0.png; sourceTree = "<group>"; };
+		9420949282AB92AA28A975D3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		96AC99B3942FA84EC9490A8A /* handsome.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = handsome.png; sourceTree = "<group>"; };
+		991D3D5558EC93C06E1C7AAE /* lightMakeupRes.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = lightMakeupRes.bundle; sourceTree = "<group>"; };
+		9ADA5F0D8AD212509444174D /* saihong_chengshu.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = saihong_chengshu.png; sourceTree = "<group>"; };
+		9C8CBABD537BE7F541D21BC7 /* hair_color_blue.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hair_color_blue.png; sourceTree = "<group>"; };
+		9DF68970928054A13C450ADF /* beauty_body.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = beauty_body.json; sourceTree = "<group>"; };
+		9FA1D167188A5D70EAAB695E /* video_sakuragirl.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_sakuragirl.png; sourceTree = "<group>"; };
+		A0E7BE85645E0732A8393C58 /* beauty_lips.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_lips.png; sourceTree = "<group>"; };
+		A2141040B449C1F045CCEC81 /* beauty_whiten.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_whiten.png; sourceTree = "<group>"; };
+		A2A2CB753D50A1ADA6EA3BF1 /* eyes_makeup_eyelash_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_6.png; sourceTree = "<group>"; };
+		A3E789D2A77B84BAC768B164 /* beauty_eyebrow_length.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eyebrow_length.png; sourceTree = "<group>"; };
+		A7056295BF20170E7EE159DA /* eyes_makeup_eyelash_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_1.png; sourceTree = "<group>"; };
+		A9206184B2F88313313E8477 /* beauty_eyebrow_distance.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eyebrow_distance.png; sourceTree = "<group>"; };
+		AB159AE603C07B8A87EBF273 /* beauty_redcheeks.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_redcheeks.png; sourceTree = "<group>"; };
+		ACBB405FFFEB200BC667058B /* beauty_thin_face2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_thin_face2.png; sourceTree = "<group>"; };
+		AE807300DF9DB526A3D0EBE1 /* beauty_chin.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_chin.png; sourceTree = "<group>"; };
+		AF47FE6618C9C0EE3B4036C6 /* beauty_thin_face3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_thin_face3.png; sourceTree = "<group>"; };
+		B0E5B732669AB14FA2C78A55 /* hair_color_gray.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hair_color_gray.png; sourceTree = "<group>"; };
+		B1D76847F52D5DB82CC06A63 /* beauty_image_tint.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_image_tint.png; sourceTree = "<group>"; };
+		B294DEA9CA89806830B11F77 /* beauty_mouth_smile.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_mouth_smile.png; sourceTree = "<group>"; };
+		B2E430C7024D0DD7BD6A45FF /* eyes_makeup_eye_shadow_10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_10.png; sourceTree = "<group>"; };
+		B55C8F96AE9CEB144A2019C4 /* eyes_makeup_eye_shadow_8-robin.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_8-robin.png"; sourceTree = "<group>"; };
+		B61AB568FCAE960D0265F3AB /* eyes_makeup_eyelash_10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_10.png; sourceTree = "<group>"; };
+		B7547CDA55080A7C9C7ACAC0 /* light_danyan.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = light_danyan.png; sourceTree = "<group>"; };
+		B7F2441BE97D3F46F5B7EDA4 /* beauty_eyebrow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eyebrow.png; sourceTree = "<group>"; };
+		B8F8DC79D1DF70E78D89B6E5 /* eyes_makeup_eye_shadow_13-sunset.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_13-sunset.png"; sourceTree = "<group>"; };
+		B92AD35AB209FBE9196B3BEB /* eyes_makeup_eye_shadow_8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_8.png; sourceTree = "<group>"; };
+		B9F77A181F4BAEC4873E85DE /* body_slim_leg_strength.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_slim_leg_strength.png; sourceTree = "<group>"; };
+		BC10F933943598AD565CE5E5 /* none.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = none.png; sourceTree = "<group>"; };
+		BC1EABD1E577A817D590433E /* greenscreen_smooth.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = greenscreen_smooth.png; sourceTree = "<group>"; };
+		BDFD82B982F6D70892F109B4 /* 2dMotionRes.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = 2dMotionRes.bundle; sourceTree = "<group>"; };
+		BE663887F5F6A7AECFACDFCE /* eyes_makeup_eyebrow_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyebrow_0.png; sourceTree = "<group>"; };
+		BEEF0CBDDF26675C58983BDC /* beauty_enlarge_eye.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_enlarge_eye.png; sourceTree = "<group>"; };
+		BF5529DA7CA8A8D65AA33FB7 /* beauty_liti.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_liti.png; sourceTree = "<group>"; };
+		BFB13B0E38E4665E33FBD480 /* beauty_mouth.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_mouth.png; sourceTree = "<group>"; };
+		BFFAFE343FCD3AD7BE10F18D /* beauty_smooth_gan.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_smooth_gan.png; sourceTree = "<group>"; };
+		C0A7A099F2B758E519162A3C /* eyelash.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyelash.png; sourceTree = "<group>"; };
+		C0EE9B3C1EFA0B07D0C4A262 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		C206757FC967D33247487249 /* eyes_makeup_eyelash_8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_8.png; sourceTree = "<group>"; };
+		C217976599B03524FDDC216D /* beauty_image_brightness.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_image_brightness.png; sourceTree = "<group>"; };
+		C2AA6313D2C36384B3EB39C9 /* eyes_makeup_eye_shadow_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_2.png; sourceTree = "<group>"; };
+		C2AA9F0F6A21C539BFEE7754 /* eyes_makeup_eyelids_kaishan_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelids_kaishan_icon.png; sourceTree = "<group>"; };
+		C388B9A71E16C3955A9924C6 /* beauty_eyebrow_thickness.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eyebrow_thickness.png; sourceTree = "<group>"; };
+		C3A18C940167A7E487449B64 /* eyes_makeup_eye_shadow_0-albatross.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_0-albatross.png"; sourceTree = "<group>"; };
+		C40F2307141423D57F192840 /* hair_color_yellow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hair_color_yellow.png; sourceTree = "<group>"; };
+		C567C1F4145F080A2406D102 /* Pods-App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.release.xcconfig"; path = "Target Support Files/Pods-App/Pods-App.release.xcconfig"; sourceTree = "<group>"; };
+		C5F30B40EE276ABB62EA2079 /* eyes_makeup_eyeball_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_1.png; sourceTree = "<group>"; };
+		C77B17C9D7B41A6C77979D10 /* body_slim_arm_strength.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_slim_arm_strength.png; sourceTree = "<group>"; };
+		C77F5FDF08C6C718771B61B0 /* beauty_makeup.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = beauty_makeup.json; sourceTree = "<group>"; };
+		C861888C854ED2F2D935F846 /* motion_2d.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = motion_2d.json; sourceTree = "<group>"; };
+		C8674A6451753EF32E008BDE /* eyes_makeup_eyelids_oushi_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelids_oushi_icon.png; sourceTree = "<group>"; };
+		CA128D3375D83D2FB401DB57 /* eyes_makeup_eye_sequins_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_sequins_0.png; sourceTree = "<group>"; };
+		CB3D918B2BDDD73CA8F6FBDD /* eyes_makeup_eyelash_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_4.png; sourceTree = "<group>"; };
+		CCA8575299B3479B2B51B4D1 /* body_leg_stretch.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = body_leg_stretch.png; sourceTree = "<group>"; };
+		CDA3EDBE4EAE91519513FC12 /* beauty_black_01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_black_01.png; sourceTree = "<group>"; };
+		CE0DB6AA6D6128A3215D093B /* CoinOption.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinOption.swift; sourceTree = "<group>"; };
+		CEBCD183BB77E4D5491EE107 /* eyes_makeup_eyebrow_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyebrow_2.png; sourceTree = "<group>"; };
+		CF803AF9FE0D1D6B5B9A4D1C /* beauty_base_shape.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = beauty_base_shape.json; sourceTree = "<group>"; };
+		D17499D8FCF0355B7D71E4F1 /* video_guifeiface.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_guifeiface.png; sourceTree = "<group>"; };
+		D1B9046C2AD2E6BA4F9E46B1 /* ziran_lf.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ziran_lf.png; sourceTree = "<group>"; };
+		D52BAAAE816666D27B121333 /* video_segmentation_blur_45.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_segmentation_blur_45.png; sourceTree = "<group>"; };
+		D56D8A6311044B36658F78C8 /* beauty_eye_distance.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eye_distance.png; sourceTree = "<group>"; };
+		D59159C73888F97CA129551C /* eyes_makeup_eyelash_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_7.png; sourceTree = "<group>"; };
+		D6FEB4753FFFC4A2DC1D8189 /* eyes_makeup_eyelids_pingshan_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelids_pingshan_icon.png; sourceTree = "<group>"; };
+		D7C2A34D8758ABB95036F649 /* eye_liner.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eye_liner.png; sourceTree = "<group>"; };
+		D7FD35B036FC80A514261F29 /* beauty_basic_face.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_basic_face.png; sourceTree = "<group>"; };
+		D8351405706D8BA8BFC5C968 /* video_keaituya.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = video_keaituya.png; sourceTree = "<group>"; };
+		D8927C32B7F9FB7130D2A94B /* eyes_makeup_eye_shadow_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_0.png; sourceTree = "<group>"; };
+		D994486657B2A7AD34AD4B13 /* eyes_makeup_eyeball_9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_9.png; sourceTree = "<group>"; };
+		D9B7D5734DCC99467805A077 /* beauty_eyebrow_position.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eyebrow_position.png; sourceTree = "<group>"; };
+		DB15A77F44DE8E0FE6AD4D2B /* eyes_makeup_eyeball_8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyeball_8.png; sourceTree = "<group>"; };
+		DB230E43BFE946048F26340F /* beauty_skin_highlight.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_skin_highlight.png; sourceTree = "<group>"; };
+		DC055A6C8BCDED71C717E5D9 /* beauty_whiten_pink.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_whiten_pink.png; sourceTree = "<group>"; };
+		DC816CFD4324BC5967478153 /* eyes_makeup_eye_shadow_12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_12.png; sourceTree = "<group>"; };
+		DFCE67F28CDF3F36F061A240 /* eye_shadow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eye_shadow.png; sourceTree = "<group>"; };
+		E038BD78F44160A9F9F92EC7 /* beauty_whiten_cool.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_whiten_cool.png; sourceTree = "<group>"; };
+		E174DEA0ADE038C6237B3BE6 /* baixi_lf.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = baixi_lf.png; sourceTree = "<group>"; };
+		E1C350B0C801AEF3B4E6B5B4 /* eyes_makeup_eyebrow_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyebrow_3.png; sourceTree = "<group>"; };
+		E204635B5906FC1223496744 /* AppLocalized.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLocalized.swift; sourceTree = "<group>"; };
+		E271FDBBB6128D24A62356D8 /* eyes_makeup_eye_wocan_suyan_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_wocan_suyan_icon.png; sourceTree = "<group>"; };
+		E348222A86F7CC8254288606 /* nose_bridge_width.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = nose_bridge_width.png; sourceTree = "<group>"; };
+		E4A03E725ADE690006187484 /* lut.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lut.json; sourceTree = "<group>"; };
+		E4AFD79882B7CFD7C4AE96AD /* beauty_shape.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = beauty_shape.json; sourceTree = "<group>"; };
+		E4E07D64B8FDD3C49B729758 /* beauty_template_ios.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = beauty_template_ios.json; sourceTree = "<group>"; };
+		E57C72A6537AD69A166BEBFE /* moren_lf.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = moren_lf.png; sourceTree = "<group>"; };
+		E65E4F6BA5C7EDE535E5A1E9 /* eyes_makeup_eye_shadow_7-peacock.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_7-peacock.png"; sourceTree = "<group>"; };
+		E74C833923C218CF5E0AAA3E /* beauty_tooth_beauty.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_tooth_beauty.png; sourceTree = "<group>"; };
+		E7B37FDE777DEBB75595BADA /* eyes_makeup_eye_shadow_11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_11.png; sourceTree = "<group>"; };
+		E81B0CA6C041A9D2EC20EEDA /* light_baixi.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = light_baixi.png; sourceTree = "<group>"; };
+		E8532AE26C0AB7C8D7FC93D0 /* eyes_makeup_eye_shadow_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_shadow_6.png; sourceTree = "<group>"; };
+		E8CC49A31CE0492CF4619B16 /* eyes_makeup_eye_shadow_9-swan.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_9-swan.png"; sourceTree = "<group>"; };
+		E9B0615DC09C90DC94F4FA56 /* eyes_makeup_eye_wocan_tiansang_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eye_wocan_tiansang_icon.png; sourceTree = "<group>"; };
+		EAF4F01BDA5C3C33B440269F /* beauty_eye_lighten.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eye_lighten.png; sourceTree = "<group>"; };
+		EF5CFFE8463E9404DEA24BB9 /* RegisterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewController.swift; sourceTree = "<group>"; };
+		EFB44E0380121A61A15C6A25 /* beauty_mouth_height.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_mouth_height.png; sourceTree = "<group>"; };
+		F1ABB7709DD52F7CF2C48000 /* MeetPageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetPageViewController.swift; sourceTree = "<group>"; };
+		F1E23239FC79581D438DC17C /* motion_gesture.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = motion_gesture.json; sourceTree = "<group>"; };
+		F2256DA54B39CD6661AE8C4E /* beauty_black_wheat.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_black_wheat.png; sourceTree = "<group>"; };
+		F3291436B845AD9A4A54D351 /* gloddess.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = gloddess.png; sourceTree = "<group>"; };
+		F42C02B61F1ECEE08305CC4C /* greenscreen_similarity.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = greenscreen_similarity.png; sourceTree = "<group>"; };
+		F4983FF0A349F5E3F4C581DE /* beauty_wrinkle_smooth.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_wrinkle_smooth.png; sourceTree = "<group>"; };
+		F6A167158C12786F8EFC6517 /* beauty_whiten_liangbai.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_whiten_liangbai.png; sourceTree = "<group>"; };
+		F83A3D5411EFE8A5E0E5121A /* segmentation.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = segmentation.json; sourceTree = "<group>"; };
+		F8A0E8A6D020A585C44A691F /* fuguhong.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fuguhong.png; sourceTree = "<group>"; };
+		FA86AF6E1D91B762A3E78C32 /* eyes_makeup_eye_shadow_11-blossom.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_11-blossom.png"; sourceTree = "<group>"; };
+		FBA7737D5061BBEEA762CB9B /* nature.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = nature.png; sourceTree = "<group>"; };
+		FBB8C0B4DD39B8E961FA08B3 /* eyes_makeup_eye_shadow_3-hawk.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eyes_makeup_eye_shadow_3-hawk.png"; sourceTree = "<group>"; };
+		FDBEC281045D45500049949F /* beauty_eyebrow_angle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = beauty_eyebrow_angle.png; sourceTree = "<group>"; };
+		FE6268CBD2859188FB90B545 /* eyes_makeup_eyelash_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eyes_makeup_eyelash_5.png; sourceTree = "<group>"; };
+		FF597AACE5DFFE50975A139F /* xindong_lf.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = xindong_lf.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2DF6DC8992B5860E13C6664E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA2C59066E5675CB0F811D76 /* Pods_App.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		075C756683EDE34BA6648C80 /* beauty_body */ = {
+			isa = PBXGroup;
+			children = (
+				3C0037711400B150678E6147 /* body_autohtin_body_strength.png */,
+				06B261A470A3B675CC27B728 /* body_beauty_chest.png */,
+				CCA8575299B3479B2B51B4D1 /* body_leg_stretch.png */,
+				C77B17C9D7B41A6C77979D10 /* body_slim_arm_strength.png */,
+				11FDC02E25B85D15445A3825 /* body_slim_head_strength.png */,
+				B9F77A181F4BAEC4873E85DE /* body_slim_leg_strength.png */,
+				107CBEE6BA59FB97D4119397 /* body_thin_shoulder_strength.png */,
+				79F71BA6536D0482A85CC27F /* body_waish_strength.png */,
+			);
+			path = beauty_body;
+			sourceTree = "<group>";
+		};
+		0ED59DA096D598CB1E96E7F4 /* light_makeup_icon */ = {
+			isa = PBXGroup;
+			children = (
+				E81B0CA6C041A9D2EC20EEDA /* light_baixi.png */,
+				B7547CDA55080A7C9C7ACAC0 /* light_danyan.png */,
+			);
+			path = light_makeup_icon;
+			sourceTree = "<group>";
+		};
+		4102E3E068508DD683953C7D = {
+			isa = PBXGroup;
+			children = (
+				443E9F32F0EC65EEBF466F3B /* App */,
+				E9C3DB3EC6D7655028A9C0D3 /* Products */,
+				41D4EBFFD7F8B1435DA43B8B /* Pods */,
+				9C0625F8BB983A6E79E664EE /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		41D4EBFFD7F8B1435DA43B8B /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				00BF83CCF0C611F0679054D0 /* Pods-App.debug.xcconfig */,
+				C567C1F4145F080A2406D102 /* Pods-App.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		443E9F32F0EC65EEBF466F3B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				70D53FD426C4E8D0511FD089 /* Beauty */,
+				5CA86F7E12DD7A7483C0ECA7 /* Common */,
+				EF7E8F63FDF2ADBD7F9FFC76 /* Debug */,
+				8B090030B5B6DEF85746E66C /* Login */,
+				D73CD5F026FF8238CC670B79 /* Main */,
+				EB68A8D9ED4025B0068203F7 /* Manager */,
+				81A9015A09F2EED13FD7A9C0 /* Meet */,
+				55F4046C58AE9110B852D9DA /* Message */,
+				5438ECE16E3FD636790C3F8A /* Register */,
+				7048270597C4F01ABA7ABF44 /* Resources */,
+				63D2F2487266F8E6252D0E7E /* TopUp */,
+				9420949282AB92AA28A975D3 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		46964ECBB6339C5BE5A7273D /* beauty_smooth */ = {
+			isa = PBXGroup;
+			children = (
+				6E17C0CC0718A6B6933C1022 /* beauty_smooth_1.png */,
+				5E1A97D79DC23893DEE45758 /* beauty_smooth_2.png */,
+				75F7615CF8E7FFAA611D2EDA /* beauty_smooth_3.png */,
+				92630875B44023A7743857C8 /* beauty_smooth_4.png */,
+			);
+			path = beauty_smooth;
+			sourceTree = "<group>";
+		};
+		4ED12D68BBF36E6BF697B1BE /* beauty */ = {
+			isa = PBXGroup;
+			children = (
+				46964ECBB6339C5BE5A7273D /* beauty_smooth */,
+				55D28F598F469326EE1C098A /* eyes_makeup */,
+				7C73A2A9502273201E3BC6D3 /* kouhong */,
+				A5C6D395628029EEADA7483F /* liti */,
+				80AB1B25721AE1324B63D07E /* saihong */,
+				D7FD35B036FC80A514261F29 /* beauty_basic_face.png */,
+				CDA3EDBE4EAE91519513FC12 /* beauty_black_01.png */,
+				F2256DA54B39CD6661AE8C4E /* beauty_black_wheat.png */,
+				072CE0BA08BA1E5BB220EE7A /* beauty_black.png */,
+				AE807300DF9DB526A3D0EBE1 /* beauty_chin.png */,
+				8E8A9E811993447FD5A18DC1 /* beauty_contrast.png */,
+				338CBED2C46AD7A38D1009CE /* beauty_denoise.png */,
+				BEEF0CBDDF26675C58983BDC /* beauty_enlarge_eye.png */,
+				54F9974AC521BF604D476818 /* beauty_eye_angle.png */,
+				D56D8A6311044B36658F78C8 /* beauty_eye_distance.png */,
+				0E8E9B46FEE2C42AA6296229 /* beauty_eye_height.png */,
+				EAF4F01BDA5C3C33B440269F /* beauty_eye_lighten.png */,
+				70B7ADE5208B0A61E3FCB08F /* beauty_eye_out_angle.png */,
+				2D2DD997BF6C92EB049EA95F /* beauty_eye_position.png */,
+				3E16F7E30E72CFF4FA7B757C /* beauty_eye_width.png */,
+				056F46BD41712891D59FFBFE /* beauty_eye.png */,
+				8F53F70A24214AD5871DDAFD /* beauty_eyeball.png */,
+				FDBEC281045D45500049949F /* beauty_eyebrow_angle.png */,
+				A9206184B2F88313313E8477 /* beauty_eyebrow_distance.png */,
+				A3E789D2A77B84BAC768B164 /* beauty_eyebrow_length.png */,
+				D9B7D5734DCC99467805A077 /* beauty_eyebrow_position.png */,
+				0FF8258BA1D5FB7FDF7ACB47 /* beauty_eyebrow_ridge.png */,
+				C388B9A71E16C3955A9924C6 /* beauty_eyebrow_thickness.png */,
+				B7F2441BE97D3F46F5B7EDA4 /* beauty_eyebrow.png */,
+				4BD8711FF48A652588DE92C1 /* beauty_face_jaw.png */,
+				1604B0FA272A25952CEACF36 /* beauty_forehead.png */,
+				C217976599B03524FDDC216D /* beauty_image_brightness.png */,
+				5C94FA684A571445539710AD /* beauty_image_contrast.png */,
+				15541FC659BCE43007A790A4 /* beauty_image_saturation.png */,
+				3271606880C1762290C1F6E2 /* beauty_image_sharpen.png */,
+				B1D76847F52D5DB82CC06A63 /* beauty_image_tint.png */,
+				3FF888B57ECD5CE01F2415CE /* beauty_image_warmth.png */,
+				A0E7BE85645E0732A8393C58 /* beauty_lips.png */,
+				BF5529DA7CA8A8D65AA33FB7 /* beauty_liti.png */,
+				EFB44E0380121A61A15C6A25 /* beauty_mouth_height.png */,
+				2C80DE19092F5A0C8E42DBA4 /* beauty_mouth_position.png */,
+				4BC47368DA9226FFAA8F231A /* beauty_mouth_size.png */,
+				B294DEA9CA89806830B11F77 /* beauty_mouth_smile.png */,
+				2AD2AE7E6DE4A9068EE90446 /* beauty_mouth_width.png */,
+				BFB13B0E38E4665E33FBD480 /* beauty_mouth.png */,
+				240BC2A4C227F0698F1B4E6C /* beauty_narrow_face.png */,
+				2A73620BB9A9A8B549B6C9BE /* beauty_nose_position.png */,
+				861E7F81CE6EF6037D717F13 /* beauty_nose_wing.png */,
+				41515CF682B5CA68CBE01016 /* beauty_nose.png */,
+				AB159AE603C07B8A87EBF273 /* beauty_redcheeks.png */,
+				2A6543D49D404140A254E1D7 /* beauty_remove_eye_pouch.png */,
+				8C3463C6EC20EB9E26C0A091 /* beauty_remove_pounch.png */,
+				5A0D2B99B6490BF0AD402CE4 /* beauty_ruddy.png */,
+				27BEFE0C1BEB060941D00217 /* beauty_saturation.png */,
+				31D279EDF43A30CBC3FAC845 /* beauty_sharpen.png */,
+				413713159251D3D8EFE99694 /* beauty_short_face.png */,
+				DB230E43BFE946048F26340F /* beauty_skin_highlight.png */,
+				BFFAFE343FCD3AD7BE10F18D /* beauty_smooth_gan.png */,
+				8B8686F0534C4AEED9483ACB /* beauty_smooth.png */,
+				28A56C96DDA12B60C8EBE797 /* beauty_thin_cheek.png */,
+				5F4881D2CDBC3A95710DCB47 /* beauty_thin_face.png */,
+				0E4475EC28D611480B71B11C /* beauty_thin_face1.png */,
+				ACBB405FFFEB200BC667058B /* beauty_thin_face2.png */,
+				AF47FE6618C9C0EE3B4036C6 /* beauty_thin_face3.png */,
+				28B8032165C9A5F0B7B0AE73 /* beauty_thin_nose.png */,
+				E74C833923C218CF5E0AAA3E /* beauty_tooth_beauty.png */,
+				83F36265F8DB5AF59871C6FD /* beauty_v_face.png */,
+				E038BD78F44160A9F9F92EC7 /* beauty_whiten_cool.png */,
+				F6A167158C12786F8EFC6517 /* beauty_whiten_liangbai.png */,
+				6A8AF726F55A2696BE252FFC /* beauty_whiten_nature.png */,
+				DC055A6C8BCDED71C717E5D9 /* beauty_whiten_pink.png */,
+				A2141040B449C1F045CCEC81 /* beauty_whiten.png */,
+				F4983FF0A349F5E3F4C581DE /* beauty_wrinkle_smooth.png */,
+				9C8CBABD537BE7F541D21BC7 /* hair_color_blue.png */,
+				B0E5B732669AB14FA2C78A55 /* hair_color_gray.png */,
+				2F10871566C72E1E292C8727 /* hair_color_green.png */,
+				0C3A452B7C929AB2F81CB864 /* hair_color_purple.png */,
+				4D6A72810D0FA0764D85BD05 /* hair_color_red.png */,
+				C40F2307141423D57F192840 /* hair_color_yellow.png */,
+				0AD1277576A29EDFCEA98647 /* hair_color.png */,
+				5B4E706D49B85CDFDC0FC621 /* nasion.png */,
+				BC10F933943598AD565CE5E5 /* none.png */,
+				E348222A86F7CC8254288606 /* nose_bridge_width.png */,
+			);
+			path = beauty;
+			sourceTree = "<group>";
+		};
+		5438ECE16E3FD636790C3F8A /* Register */ = {
+			isa = PBXGroup;
+			children = (
+				0685884E0D470F38AEB2454F /* RegisterView.swift */,
+				EF5CFFE8463E9404DEA24BB9 /* RegisterViewController.swift */,
+			);
+			path = Register;
+			sourceTree = "<group>";
+		};
+		55D28F598F469326EE1C098A /* eyes_makeup */ = {
+			isa = PBXGroup;
+			children = (
+				D7C2A34D8758ABB95036F649 /* eye_liner.png */,
+				8ED5CBEE3DB3676B9A91B127 /* eye_sequins.png */,
+				DFCE67F28CDF3F36F061A240 /* eye_shadow.png */,
+				C0A7A099F2B758E519162A3C /* eyelash.png */,
+				1A076F083CF3505BDEB19D63 /* eyelids.png */,
+				55ECAFD6EE12D1A3E5B8A06F /* eyes_makeup_eye_liner_0.png */,
+				6910DFBF563AC5F5D62F38F6 /* eyes_makeup_eye_liner_1.png */,
+				2EC875C0332A755600270E7B /* eyes_makeup_eye_liner_2.png */,
+				CA128D3375D83D2FB401DB57 /* eyes_makeup_eye_sequins_0.png */,
+				266B47077F2BFBDAC781FC5D /* eyes_makeup_eye_sequins_1.png */,
+				7C38C155DC174B0C4EE78235 /* eyes_makeup_eye_sequins_2.png */,
+				C3A18C940167A7E487449B64 /* eyes_makeup_eye_shadow_0-albatross.png */,
+				D8927C32B7F9FB7130D2A94B /* eyes_makeup_eye_shadow_0.png */,
+				25186B0B48CF6798F22A9F87 /* eyes_makeup_eye_shadow_1-falcon.png */,
+				2354FB2FD05FDF80496F83B2 /* eyes_makeup_eye_shadow_1.png */,
+				5ECCCA0D691A57778A97E67D /* eyes_makeup_eye_shadow_2-flamingo.png */,
+				C2AA6313D2C36384B3EB39C9 /* eyes_makeup_eye_shadow_2.png */,
+				FBB8C0B4DD39B8E961FA08B3 /* eyes_makeup_eye_shadow_3-hawk.png */,
+				919B5A935EE71E089DE5045B /* eyes_makeup_eye_shadow_3.png */,
+				7E9FA59EB8B7851969BCF312 /* eyes_makeup_eye_shadow_4-kingfisher.png */,
+				9261C829C45E1CFBF56E97FF /* eyes_makeup_eye_shadow_4.png */,
+				69453BF15119E4F509674D5F /* eyes_makeup_eye_shadow_5-owl.png */,
+				249DA0473528988493AE1EFE /* eyes_makeup_eye_shadow_5.png */,
+				4B9CF8393AEB7FB841313011 /* eyes_makeup_eye_shadow_6-parrot.png */,
+				E8532AE26C0AB7C8D7FC93D0 /* eyes_makeup_eye_shadow_6.png */,
+				E65E4F6BA5C7EDE535E5A1E9 /* eyes_makeup_eye_shadow_7-peacock.png */,
+				687D4290FD606A16E6A98D96 /* eyes_makeup_eye_shadow_7.png */,
+				B55C8F96AE9CEB144A2019C4 /* eyes_makeup_eye_shadow_8-robin.png */,
+				B92AD35AB209FBE9196B3BEB /* eyes_makeup_eye_shadow_8.png */,
+				E8CC49A31CE0492CF4619B16 /* eyes_makeup_eye_shadow_9-swan.png */,
+				7A9C685FC74C9B74FDB57787 /* eyes_makeup_eye_shadow_9.png */,
+				303D69EC7A98819F97CA7182 /* eyes_makeup_eye_shadow_10-grapes.png */,
+				B2E430C7024D0DD7BD6A45FF /* eyes_makeup_eye_shadow_10.png */,
+				FA86AF6E1D91B762A3E78C32 /* eyes_makeup_eye_shadow_11-blossom.png */,
+				E7B37FDE777DEBB75595BADA /* eyes_makeup_eye_shadow_11.png */,
+				43E85399B92C07F25EA34D45 /* eyes_makeup_eye_shadow_12-raised.png */,
+				DC816CFD4324BC5967478153 /* eyes_makeup_eye_shadow_12.png */,
+				B8F8DC79D1DF70E78D89B6E5 /* eyes_makeup_eye_shadow_13-sunset.png */,
+				770FD6362E0A33B352BD20E0 /* eyes_makeup_eye_shadow_14-smudging.png */,
+				32C3D56CC79877BDD00B9B06 /* eyes_makeup_eye_shadow_15-tipsy.png */,
+				8BB10843CEDB4F8B6D5A44A1 /* eyes_makeup_eye_wocan_keai_icon.png */,
+				E271FDBBB6128D24A62356D8 /* eyes_makeup_eye_wocan_suyan_icon.png */,
+				E9B0615DC09C90DC94F4FA56 /* eyes_makeup_eye_wocan_tiansang_icon.png */,
+				3887DA6533AA9897FC3CFEA7 /* eyes_makeup_eye_wocan_ziran_icon.png */,
+				940C2D522DB10A52B8BB623F /* eyes_makeup_eyeball_0.png */,
+				C5F30B40EE276ABB62EA2079 /* eyes_makeup_eyeball_1.png */,
+				60C1131AC4A487ED9C97D942 /* eyes_makeup_eyeball_2.png */,
+				678AB9E49933615A9CAC8A97 /* eyes_makeup_eyeball_3.png */,
+				8A4E1518E2BC21BDA993DD13 /* eyes_makeup_eyeball_4.png */,
+				0238A7FAE7B46CC9342EC085 /* eyes_makeup_eyeball_5.png */,
+				71AF8232997EE242447694BB /* eyes_makeup_eyeball_6.png */,
+				86FCEE3014A1619D7523528B /* eyes_makeup_eyeball_7.png */,
+				DB15A77F44DE8E0FE6AD4D2B /* eyes_makeup_eyeball_8.png */,
+				D994486657B2A7AD34AD4B13 /* eyes_makeup_eyeball_9.png */,
+				BE663887F5F6A7AECFACDFCE /* eyes_makeup_eyebrow_0.png */,
+				33635ADB8576655BD4C3E326 /* eyes_makeup_eyebrow_1.png */,
+				CEBCD183BB77E4D5491EE107 /* eyes_makeup_eyebrow_2.png */,
+				E1C350B0C801AEF3B4E6B5B4 /* eyes_makeup_eyebrow_3.png */,
+				59B8A2B65D3B53A9B163C227 /* eyes_makeup_eyelash_0.png */,
+				A7056295BF20170E7EE159DA /* eyes_makeup_eyelash_1.png */,
+				41583A171C5FF19989135D21 /* eyes_makeup_eyelash_2.png */,
+				7535BC50A8606EF0F878F091 /* eyes_makeup_eyelash_3.png */,
+				CB3D918B2BDDD73CA8F6FBDD /* eyes_makeup_eyelash_4.png */,
+				FE6268CBD2859188FB90B545 /* eyes_makeup_eyelash_5.png */,
+				A2A2CB753D50A1ADA6EA3BF1 /* eyes_makeup_eyelash_6.png */,
+				D59159C73888F97CA129551C /* eyes_makeup_eyelash_7.png */,
+				C206757FC967D33247487249 /* eyes_makeup_eyelash_8.png */,
+				45E50E2B645F7976415E974F /* eyes_makeup_eyelash_9.png */,
+				B61AB568FCAE960D0265F3AB /* eyes_makeup_eyelash_10.png */,
+				C2AA9F0F6A21C539BFEE7754 /* eyes_makeup_eyelids_kaishan_icon.png */,
+				C8674A6451753EF32E008BDE /* eyes_makeup_eyelids_oushi_icon.png */,
+				D6FEB4753FFFC4A2DC1D8189 /* eyes_makeup_eyelids_pingshan_icon.png */,
+				2F9499F0C703D1E1CC170885 /* eyes_makeup_eyelids_xinyue_icon.png */,
+				310CE2886AB74969775C0DDD /* wocan.png */,
+			);
+			path = eyes_makeup;
+			sourceTree = "<group>";
+		};
+		55F4046C58AE9110B852D9DA /* Message */ = {
+			isa = PBXGroup;
+			children = (
+				4423433A0470CBC85A86FD85 /* MessageViewController.swift */,
+			);
+			path = Message;
+			sourceTree = "<group>";
+		};
+		5CA86F7E12DD7A7483C0ECA7 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				E204635B5906FC1223496744 /* AppLocalized.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		63D2F2487266F8E6252D0E7E /* TopUp */ = {
+			isa = PBXGroup;
+			children = (
+				CE0DB6AA6D6128A3215D093B /* CoinOption.swift */,
+				0F76DB689C32533F3CA503A9 /* CoinOptionCell.swift */,
+				584665F0E93812120A9B7B2F /* TopUpSheetView.swift */,
+			);
+			path = TopUp;
+			sourceTree = "<group>";
+		};
+		7048270597C4F01ABA7ABF44 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4F2FD27D3032F1CD0094405A /* LaunchScreen.storyboard */,
+				4F2FD27F3032F6880094405A /* LaunchImage@2x.png */,
+				4F2FD2803032F6880094405A /* LaunchImage@3x.png */,
+				1953BF5F88F1CC718FF8A771 /* Localizable.strings */,
+				2E8DF767916AE2AFA4B5FD7D /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		70D53FD426C4E8D0511FD089 /* Beauty */ = {
+			isa = PBXGroup;
+			children = (
+				97365A4C5A04BB4538A274BC /* beauty_panel */,
+				BDFD82B982F6D70892F109B4 /* 2dMotionRes.bundle */,
+				6FA8C744198C33DE4C727AA7 /* 3dMotionRes.bundle */,
+				991D3D5558EC93C06E1C7AAE /* lightMakeupRes.bundle */,
+				431C260DABCBDBEFD69CF478 /* lut.bundle */,
+				9128589C54405AE158C6756B /* makeupMotionRes.bundle */,
+				03849B00D05D2F3A982CE3E9 /* segmentMotionRes.bundle */,
+			);
+			path = Beauty;
+			sourceTree = "<group>";
+		};
+		7C73A2A9502273201E3BC6D3 /* kouhong */ = {
+			isa = PBXGroup;
+			children = (
+				F8A0E8A6D020A585C44A691F /* fuguhong.png */,
+				2B360D53B0EA3CE4765BB15F /* huolicheng.png */,
+				87E331E27C19EBCE20053D6D /* mitaose.png */,
+				71096F3BD56A27FF8044378B /* shanhuju.png */,
+				1C0EE7FE8F534CE15B906895 /* wenrufen.png */,
+			);
+			path = kouhong;
+			sourceTree = "<group>";
+		};
+		80AB1B25721AE1324B63D07E /* saihong */ = {
+			isa = PBXGroup;
+			children = (
+				18DCF03F59AA3CD50073EDAE /* saihong_caomei.png */,
+				9ADA5F0D8AD212509444174D /* saihong_chengshu.png */,
+				36C35CC4E3B0A4008E245477 /* saihong_haixiu.png */,
+				8527310CC6D85360040A50B8 /* saihong_jianyue.png */,
+				6C9033F21F1C14309DBD9445 /* saihong_judiao.png */,
+				39E997DF4BFD69DA2A7C9742 /* saihong_meigui.png */,
+				353A19917CF9AA32BDBDDA23 /* saihong_mitao.png */,
+				4E30FF36BE8F4F9DD7234CB9 /* saihong_naiju.png */,
+				11E5FE6B095DDBFDDB890A1D /* saihong_queban.png */,
+				535B2F1790BA6F6B04CFE729 /* saihong_shengxia.png */,
+				8C600DC5DA3CD76A42AA1D54 /* saihong_tianmei.png */,
+				6E7D019E8CAA0F9956D1BA31 /* saihong_xingzi.png */,
+			);
+			path = saihong;
+			sourceTree = "<group>";
+		};
+		81A9015A09F2EED13FD7A9C0 /* Meet */ = {
+			isa = PBXGroup;
+			children = (
+				F1ABB7709DD52F7CF2C48000 /* MeetPageViewController.swift */,
+			);
+			path = Meet;
+			sourceTree = "<group>";
+		};
+		8B090030B5B6DEF85746E66C /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				4A0C8B97470DAA0B4D507337 /* LoginView.swift */,
+				5732E2C2FCC68E7CFF2092C7 /* LoginViewController.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		97365A4C5A04BB4538A274BC /* beauty_panel */ = {
+			isa = PBXGroup;
+			children = (
+				DB207B2EB282CDC25F9BB622 /* panel_icon */,
+				CF803AF9FE0D1D6B5B9A4D1C /* beauty_base_shape.json */,
+				9DF68970928054A13C450ADF /* beauty_body.json */,
+				876982D4B31805E4F6082718 /* beauty_general_shape.json */,
+				1ADD45FECC92979CF6EE05D8 /* beauty_image.json */,
+				C77F5FDF08C6C718771B61B0 /* beauty_makeup.json */,
+				E4AFD79882B7CFD7C4AE96AD /* beauty_shape.json */,
+				E4E07D64B8FDD3C49B729758 /* beauty_template_ios.json */,
+				13BBCD5D80E3B7240B4E290E /* beauty_template.json */,
+				82A72F7617D97411A74AB028 /* beauty.json */,
+				6E98E248DF971A948171F955 /* light_makeup.json */,
+				E4A03E725ADE690006187484 /* lut.json */,
+				03EA07723FE372305E4EDA03 /* makeup.json */,
+				C861888C854ED2F2D935F846 /* motion_2d.json */,
+				6A81EB7BB7AE06F6C1AEF948 /* motion_3d.json */,
+				F1E23239FC79581D438DC17C /* motion_gesture.json */,
+				F83A3D5411EFE8A5E0E5121A /* segmentation.json */,
+			);
+			path = beauty_panel;
+			sourceTree = "<group>";
+		};
+		9C0625F8BB983A6E79E664EE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6C4C515597EB3A627E55EA70 /* Pods_App.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A344C2C6AD1C197AFAC5C63C /* makeup_icon */ = {
+			isa = PBXGroup;
+			children = (
+				5B4567108520A4AE6F047EB6 /* video_makeup_xuemei.png */,
+			);
+			path = makeup_icon;
+			sourceTree = "<group>";
+		};
+		A5C6D395628029EEADA7483F /* liti */ = {
+			isa = PBXGroup;
+			children = (
+				55CD3F70179C7A996ECAE475 /* liti_guangmang.png */,
+				43E2793858408D3113DBB868 /* liti_junlang.png */,
+				69551A96C9147F350AFEC6BE /* liti_qingxin.png */,
+				5F0C02456C98CE3010DB1DD4 /* liti_ziran.png */,
+			);
+			path = liti;
+			sourceTree = "<group>";
+		};
+		BA88D8690A46E9FA39E556F5 /* motions_icon */ = {
+			isa = PBXGroup;
+			children = (
+				3D03E6E45A58AB2EEAC45D19 /* add.png */,
+				73D91AA0490822206A922E44 /* greenscreen_corrosion.png */,
+				82EF0D7DCCF6B9F8AFEF972F /* greenscreen_deshadow.png */,
+				495C08B7F21EB0ABC367FC30 /* greenscreen_despill.png */,
+				F42C02B61F1ECEE08305CC4C /* greenscreen_similarity.png */,
+				BC1EABD1E577A817D590433E /* greenscreen_smooth.png */,
+				3FF5AFA3AFF73E6061BD06EF /* greenscreen.png */,
+				0049F21BE556AE2D8E193DCD /* video_boys.png */,
+				D17499D8FCF0355B7D71E4F1 /* video_guifeiface.png */,
+				1DC6067985149E5CCDAD55D6 /* video_kaixueqianhou.png */,
+				D8351405706D8BA8BFC5C968 /* video_keaituya.png */,
+				9FA1D167188A5D70EAAB695E /* video_sakuragirl.png */,
+				D52BAAAE816666D27B121333 /* video_segmentation_blur_45.png */,
+				64D67D1FAC31BDB045F3F4C0 /* video_segmentation_blur_75.png */,
+				558996ED098C7171A165AF15 /* video_segmentation_transparent_bg.png */,
+				3096EAE17C52F4ED416B8DD3 /* video_xuanmeizhuang.png */,
+				482F098404ABCBC3CAACD45E /* video_zhixingmeigui.png */,
+			);
+			path = motions_icon;
+			sourceTree = "<group>";
+		};
+		D73CD5F026FF8238CC670B79 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				5CB7AB29875CE40B6437BE05 /* RootNavigationController.swift */,
+				6CA4F3896F6E6BF7386C6ADA /* SocialMainViewController.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		DB207B2EB282CDC25F9BB622 /* panel_icon */ = {
+			isa = PBXGroup;
+			children = (
+				4ED12D68BBF36E6BF697B1BE /* beauty */,
+				075C756683EDE34BA6648C80 /* beauty_body */,
+				EC35D7DFABD1BBE3496F1447 /* beauty_template */,
+				0ED59DA096D598CB1E96E7F4 /* light_makeup_icon */,
+				E425161D171C66E9AEE057E8 /* lut_icon */,
+				A344C2C6AD1C197AFAC5C63C /* makeup_icon */,
+				BA88D8690A46E9FA39E556F5 /* motions_icon */,
+			);
+			path = panel_icon;
+			sourceTree = "<group>";
+		};
+		E425161D171C66E9AEE057E8 /* lut_icon */ = {
+			isa = PBXGroup;
+			children = (
+				E174DEA0ADE038C6237B3BE6 /* baixi_lf.png */,
+				20AF985590727253FAAFC9EA /* dongjing_lf.png */,
+				E57C72A6537AD69A166BEBFE /* moren_lf.png */,
+				FF597AACE5DFFE50975A139F /* xindong_lf.png */,
+				D1B9046C2AD2E6BA4F9E46B1 /* ziran_lf.png */,
+			);
+			path = lut_icon;
+			sourceTree = "<group>";
+		};
+		E9C3DB3EC6D7655028A9C0D3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				49D88A349FD70A9153DD2C03 /* VideoChatDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EB68A8D9ED4025B0068203F7 /* Manager */ = {
+			isa = PBXGroup;
+			children = (
+				36D4DF2A02CECFC487414792 /* SocialManager.swift */,
+			);
+			path = Manager;
+			sourceTree = "<group>";
+		};
+		EC35D7DFABD1BBE3496F1447 /* beauty_template */ = {
+			isa = PBXGroup;
+			children = (
+				469A75612FA7FCAA5B9D2247 /* energetic.png */,
+				F3291436B845AD9A4A54D351 /* gloddess.png */,
+				96AC99B3942FA84EC9490A8A /* handsome.png */,
+				FBA7737D5061BBEEA762CB9B /* nature.png */,
+			);
+			path = beauty_template;
+			sourceTree = "<group>";
+		};
+		EF7E8F63FDF2ADBD7F9FFC76 /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+				5A5E9456C994002A2021AF5F /* GenerateTestUserSig.swift */,
+			);
+			path = Debug;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		93E9E330FC2CE7458D9C925F /* App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FFC1863BD4026D2C17CBE82B /* Build configuration list for PBXNativeTarget "App" */;
+			buildPhases = (
+				174F80A8553576A8476CE346 /* [CP] Check Pods Manifest.lock */,
+				B77F0AF073564580D75A2CF1 /* Sources */,
+				37BFF6A8CB5CC7FA21AD3FA3 /* Resources */,
+				2DF6DC8992B5860E13C6664E /* Frameworks */,
+				5E76C4550AE5C25FEE2B1400 /* [CP] Embed Pods Frameworks */,
+				A943471432421E209D02CA9F /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = App;
+			productName = App;
+			productReference = 49D88A349FD70A9153DD2C03 /* VideoChatDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6B590BF25178DC7D824D09CE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = B3FD05C59F197F398A0B04AB /* Build configuration list for PBXProject "App" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 4102E3E068508DD683953C7D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E9C3DB3EC6D7655028A9C0D3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				93E9E330FC2CE7458D9C925F /* App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		37BFF6A8CB5CC7FA21AD3FA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10F241BD10E891A3A2510FCC /* 2dMotionRes.bundle in Resources */,
+				B122C3E01E5A0B4279973747 /* 3dMotionRes.bundle in Resources */,
+				6674FAD422BF558DFA9CF340 /* Assets.xcassets in Resources */,
+				E6C247044B1A6AD3F461257E /* Localizable.strings in Resources */,
+				C49E386789984EA40633296B /* add.png in Resources */,
+				D8C8C3D0183AF0BF8A35273E /* baixi_lf.png in Resources */,
+				08DFB4B9CD860D97AE467FDF /* beauty.json in Resources */,
+				BB8990BB3A0A65ABD504CD99 /* beauty_base_shape.json in Resources */,
+				7038D4A1BD94D0D810B56B03 /* beauty_basic_face.png in Resources */,
+				A81E35C207552BD20F25370D /* beauty_black.png in Resources */,
+				A2A69C0AD894841A2D9D32C8 /* beauty_black_01.png in Resources */,
+				D144A8003E28B8D7971AE885 /* beauty_black_wheat.png in Resources */,
+				94CB2D772B26962F29BD118C /* beauty_body.json in Resources */,
+				3817AEE7693C0DD54AF6224B /* beauty_chin.png in Resources */,
+				944790E1AC3DA317CEFDDFF1 /* beauty_contrast.png in Resources */,
+				F6A8A44ADE77FD8F20AEFFFD /* beauty_denoise.png in Resources */,
+				4534A5829C1EED71CE38CACB /* beauty_enlarge_eye.png in Resources */,
+				890C77A21ED4F4917B0DA454 /* beauty_eye.png in Resources */,
+				5052FBC83354A14353616BC0 /* beauty_eye_angle.png in Resources */,
+				D55374B7EA8856152833FEC6 /* beauty_eye_distance.png in Resources */,
+				F1FA4D5F7233597B86796A3E /* beauty_eye_height.png in Resources */,
+				EF6DA6B9106025451A99B449 /* beauty_eye_lighten.png in Resources */,
+				6FD012AA8DD8022C30C923AE /* beauty_eye_out_angle.png in Resources */,
+				5B198B27B74B2BD8EFE68ACA /* beauty_eye_position.png in Resources */,
+				F2460AB35EC536873B32E9B4 /* beauty_eye_width.png in Resources */,
+				A35B09DE206E3BC256046BDB /* beauty_eyeball.png in Resources */,
+				4319E316307AB5E37165A3ED /* beauty_eyebrow.png in Resources */,
+				4F2FD2813032F6880094405A /* LaunchImage@3x.png in Resources */,
+				4F2FD2823032F6880094405A /* LaunchImage@2x.png in Resources */,
+				919837DA4EFC95F3B7790773 /* beauty_eyebrow_angle.png in Resources */,
+				5DCC6B382C22ADFF791C1FC2 /* beauty_eyebrow_distance.png in Resources */,
+				9BBEE6FAD1019BE54CF0504F /* beauty_eyebrow_length.png in Resources */,
+				66C07D2FF375940EF0F00B4A /* beauty_eyebrow_position.png in Resources */,
+				79F1EA4383F44581CA5B98CC /* beauty_eyebrow_ridge.png in Resources */,
+				A679843B8AEB8527BEE9FB31 /* beauty_eyebrow_thickness.png in Resources */,
+				EE31268157A7E8AB47646D31 /* beauty_face_jaw.png in Resources */,
+				783B0223CF72A285DDC004F8 /* beauty_forehead.png in Resources */,
+				5EDDC52EB9949C26B8E5CFF1 /* beauty_general_shape.json in Resources */,
+				46018972AD0AEB2AEA02ECA5 /* beauty_image.json in Resources */,
+				86DFEB99A18EFBDA43D2C048 /* beauty_image_brightness.png in Resources */,
+				754CD433D7A8170C6A6A36F4 /* beauty_image_contrast.png in Resources */,
+				25AA5C07735E78BF79ABF8E3 /* beauty_image_saturation.png in Resources */,
+				ED38A9E3768414407951FACC /* beauty_image_sharpen.png in Resources */,
+				E4041E683E65BFA1DFFA677C /* beauty_image_tint.png in Resources */,
+				7FECF1E79F87E4048ED71C23 /* beauty_image_warmth.png in Resources */,
+				6C54F01FABF06FF12403D0A4 /* beauty_lips.png in Resources */,
+				AC22FFA92B408F4BB317CD51 /* beauty_liti.png in Resources */,
+				87B0CF1B3942CAA2DC8C1CA4 /* beauty_makeup.json in Resources */,
+				02CCF51FE35E704B057A9578 /* beauty_mouth.png in Resources */,
+				664AB2110C2EAD1AA0E7D2BC /* beauty_mouth_height.png in Resources */,
+				5D12DAA6574A2FDFCD574A45 /* beauty_mouth_position.png in Resources */,
+				D335504D7AE8E0781B923B64 /* beauty_mouth_size.png in Resources */,
+				28C5329184F2CACA8C71B6D9 /* beauty_mouth_smile.png in Resources */,
+				BC41486EE350AD424B7F5C6E /* beauty_mouth_width.png in Resources */,
+				99B171A94BF46A0942BB6A8B /* beauty_narrow_face.png in Resources */,
+				F3C7D0F941D6011B5584BB4B /* beauty_nose.png in Resources */,
+				AEF7566EB2173B38F70AD61A /* beauty_nose_position.png in Resources */,
+				11F8B4393BFE52549C73FE54 /* beauty_nose_wing.png in Resources */,
+				E4C81CC9D24EA4BD0ACA0328 /* beauty_redcheeks.png in Resources */,
+				5DC2858DC7E20AF5CDE0F51F /* beauty_remove_eye_pouch.png in Resources */,
+				DC39207C08CE11C7CDE8A10B /* beauty_remove_pounch.png in Resources */,
+				949DF57C7C41860066689E64 /* beauty_ruddy.png in Resources */,
+				9F0AAE5B5D1A2685FB262E3E /* beauty_saturation.png in Resources */,
+				53AF47C388260421BE849141 /* beauty_shape.json in Resources */,
+				BFD8D9C90D4B039A6071946F /* beauty_sharpen.png in Resources */,
+				9542B9EF70C0266D3F16DDAD /* beauty_short_face.png in Resources */,
+				B2F948492894AAB3A58C0C8E /* beauty_skin_highlight.png in Resources */,
+				1D298CA57A4584B9FDD06D41 /* beauty_smooth.png in Resources */,
+				2C013BD14AD6776EDF7797F7 /* beauty_smooth_1.png in Resources */,
+				B003D3B24BA55A9C535D218E /* beauty_smooth_2.png in Resources */,
+				D247DCDC345C327FDB4ED69D /* beauty_smooth_3.png in Resources */,
+				ABF8181731AD4EA89A038DCB /* beauty_smooth_4.png in Resources */,
+				B782BD8F5AB1B266A487BB81 /* beauty_smooth_gan.png in Resources */,
+				1FBB3141E5EA84026F465602 /* beauty_template.json in Resources */,
+				D790F2E1FD5F31D28413344D /* beauty_template_ios.json in Resources */,
+				666C95C5DC28FB9F21267904 /* beauty_thin_cheek.png in Resources */,
+				C0430F1FB512302C3230F7C9 /* beauty_thin_face.png in Resources */,
+				072A12E6F876AD3F8E96A972 /* beauty_thin_face1.png in Resources */,
+				016DAC91595AE8364CF984F3 /* beauty_thin_face2.png in Resources */,
+				34A6B4C833801474A15E9A15 /* beauty_thin_face3.png in Resources */,
+				08950A17E87F0770E9330FBC /* beauty_thin_nose.png in Resources */,
+				7D938D5ACBBF769F7209595C /* beauty_tooth_beauty.png in Resources */,
+				5660BEAE00F8D5BEBF8220D0 /* beauty_v_face.png in Resources */,
+				5568946AF178806E7B6A4653 /* beauty_whiten.png in Resources */,
+				4E9A867C83EDD82243588013 /* beauty_whiten_cool.png in Resources */,
+				9F60AF6A688A033CF9C3C99E /* beauty_whiten_liangbai.png in Resources */,
+				315EFCC2940379E9E184B476 /* beauty_whiten_nature.png in Resources */,
+				9AED52FFC6A3A42A02AE35D1 /* beauty_whiten_pink.png in Resources */,
+				2FC953665F49F2B0489B60C8 /* beauty_wrinkle_smooth.png in Resources */,
+				146B0C9DCF5593D1A8D35B76 /* body_autohtin_body_strength.png in Resources */,
+				6F8DC7E1F7D97FBDC305FAE5 /* body_beauty_chest.png in Resources */,
+				157EA0F2E5F57EAF4B78A7E4 /* body_leg_stretch.png in Resources */,
+				86A4C0BA8D7FD0B66F77B466 /* body_slim_arm_strength.png in Resources */,
+				086AB1C51DF78DAD274EEE07 /* body_slim_head_strength.png in Resources */,
+				135E1FF05844BABA49BD52C0 /* body_slim_leg_strength.png in Resources */,
+				772C8C9C00FEFD0FF2DA80B3 /* body_thin_shoulder_strength.png in Resources */,
+				A9292285EECEF4D96B3CF1F5 /* body_waish_strength.png in Resources */,
+				BA3BBEED4E054D29BFCB42DA /* dongjing_lf.png in Resources */,
+				6C2F0A1D599840CF6DB84610 /* energetic.png in Resources */,
+				2BDD7B8B8960C60BEB54C143 /* eye_liner.png in Resources */,
+				E82D75F1F00E197A87AD412B /* eye_sequins.png in Resources */,
+				EA80261B92F454D87801EBF8 /* eye_shadow.png in Resources */,
+				64676822F6BBB707091DC6E8 /* eyelash.png in Resources */,
+				96A4D80EE50078D53BF2D375 /* eyelids.png in Resources */,
+				286B5D5C994CABFCC3858CFD /* eyes_makeup_eye_liner_0.png in Resources */,
+				9B6365583AFE725F4DC8C4ED /* eyes_makeup_eye_liner_1.png in Resources */,
+				CC3F44B75BFDF7392317979B /* eyes_makeup_eye_liner_2.png in Resources */,
+				6E5C6ECCA4F4C95F70E9CE81 /* eyes_makeup_eye_sequins_0.png in Resources */,
+				4D5B67FF612F56CF25FC7CDD /* eyes_makeup_eye_sequins_1.png in Resources */,
+				256B95B4774C6E102C17C054 /* eyes_makeup_eye_sequins_2.png in Resources */,
+				5A73D31638C2F4E3DA87C16E /* eyes_makeup_eye_shadow_0-albatross.png in Resources */,
+				62B415C47BB1C00F7673B8A5 /* eyes_makeup_eye_shadow_0.png in Resources */,
+				83408A1D36C06D3D7DB99843 /* eyes_makeup_eye_shadow_1-falcon.png in Resources */,
+				5294DA6B6CC6AA4048050442 /* eyes_makeup_eye_shadow_1.png in Resources */,
+				6F31416DD794CB37DC68EB3B /* eyes_makeup_eye_shadow_10-grapes.png in Resources */,
+				F112D8EA3961B77208425ECC /* eyes_makeup_eye_shadow_10.png in Resources */,
+				859AAD731A5C50FDBB1F75F5 /* eyes_makeup_eye_shadow_11-blossom.png in Resources */,
+				1FD4FF55737122180A863394 /* eyes_makeup_eye_shadow_11.png in Resources */,
+				513ABD2B9C28823BCE52D568 /* eyes_makeup_eye_shadow_12-raised.png in Resources */,
+				C39EEBFBA0AFC236BC8A88E8 /* eyes_makeup_eye_shadow_12.png in Resources */,
+				7B1C16D3A5F0BA635F146D1E /* eyes_makeup_eye_shadow_13-sunset.png in Resources */,
+				59211D296A486711B64FFF02 /* eyes_makeup_eye_shadow_14-smudging.png in Resources */,
+				785D3297E7EF7E3D23B31D00 /* eyes_makeup_eye_shadow_15-tipsy.png in Resources */,
+				11C283114EA3607F0F88E325 /* eyes_makeup_eye_shadow_2-flamingo.png in Resources */,
+				286548E4A93D5264E7F33B3A /* eyes_makeup_eye_shadow_2.png in Resources */,
+				20BB1B9BD3D837A96C276BD9 /* eyes_makeup_eye_shadow_3-hawk.png in Resources */,
+				0B23EAF9E196B3B6DB583351 /* eyes_makeup_eye_shadow_3.png in Resources */,
+				EC0A5581F8A314B110DC28D0 /* eyes_makeup_eye_shadow_4-kingfisher.png in Resources */,
+				99712048142D01573CD52C64 /* eyes_makeup_eye_shadow_4.png in Resources */,
+				12EC1D5BF0F4A32DB2D06011 /* eyes_makeup_eye_shadow_5-owl.png in Resources */,
+				87EBC48ED191AB296E222072 /* eyes_makeup_eye_shadow_5.png in Resources */,
+				B72A958918812004891F3043 /* eyes_makeup_eye_shadow_6-parrot.png in Resources */,
+				63113C3E0C7D95D4DF07B0A0 /* eyes_makeup_eye_shadow_6.png in Resources */,
+				B4E68DFF4B32F2059D3EFB59 /* eyes_makeup_eye_shadow_7-peacock.png in Resources */,
+				27C307E21180AFB83CBDBB09 /* eyes_makeup_eye_shadow_7.png in Resources */,
+				C97A9736F96314C9BCABAF46 /* eyes_makeup_eye_shadow_8-robin.png in Resources */,
+				C1C93267E31CB5EDD9512E6F /* eyes_makeup_eye_shadow_8.png in Resources */,
+				19C2728DDCF690379FB35179 /* eyes_makeup_eye_shadow_9-swan.png in Resources */,
+				7DADBB3432A2B703652BB93F /* eyes_makeup_eye_shadow_9.png in Resources */,
+				6EA368314D53D1E0D84BA437 /* eyes_makeup_eye_wocan_keai_icon.png in Resources */,
+				8D9FA8DBC21CD67181DAA3CD /* eyes_makeup_eye_wocan_suyan_icon.png in Resources */,
+				F157719754820DDF42EA1BE5 /* eyes_makeup_eye_wocan_tiansang_icon.png in Resources */,
+				755C474F047F8AB54157DE32 /* eyes_makeup_eye_wocan_ziran_icon.png in Resources */,
+				BDF1B78B74F259FAF13DFDBD /* eyes_makeup_eyeball_0.png in Resources */,
+				0558D737774C3FB15913B04D /* eyes_makeup_eyeball_1.png in Resources */,
+				4874DA94E5196CE25B03DBBE /* eyes_makeup_eyeball_2.png in Resources */,
+				B60FD3A8782DFDBC809571DD /* eyes_makeup_eyeball_3.png in Resources */,
+				8B6B5D1A331AC7DEC2708A32 /* eyes_makeup_eyeball_4.png in Resources */,
+				25A6812EE19F87E814E36389 /* eyes_makeup_eyeball_5.png in Resources */,
+				E89F90A2E4D4DF708441C1EC /* eyes_makeup_eyeball_6.png in Resources */,
+				01E9D76B1469880B0006532C /* eyes_makeup_eyeball_7.png in Resources */,
+				E139CF06D376388723C52A03 /* eyes_makeup_eyeball_8.png in Resources */,
+				0C8A67974CBC2418616077B0 /* eyes_makeup_eyeball_9.png in Resources */,
+				54BB419ADD020CDFD9C6E7BE /* eyes_makeup_eyebrow_0.png in Resources */,
+				CA78A462F15319AC0A6C214B /* eyes_makeup_eyebrow_1.png in Resources */,
+				C7ED5DAA762EA2DABFF8F0B2 /* eyes_makeup_eyebrow_2.png in Resources */,
+				FADC3667659F6C350A24CB8B /* eyes_makeup_eyebrow_3.png in Resources */,
+				527CFE8EEA1F5645E426CA5F /* eyes_makeup_eyelash_0.png in Resources */,
+				EAF0BDE760FEA3AE22CF1F0F /* eyes_makeup_eyelash_1.png in Resources */,
+				9E883522B9980F268AC50A5A /* eyes_makeup_eyelash_10.png in Resources */,
+				66FD2F3C01E7F348DAE8714F /* eyes_makeup_eyelash_2.png in Resources */,
+				F97C6DEBED08A2F621FB50FB /* eyes_makeup_eyelash_3.png in Resources */,
+				BCE8426954DE4B90F8474CB1 /* eyes_makeup_eyelash_4.png in Resources */,
+				2E314DF56E74AC05D9BFACC8 /* eyes_makeup_eyelash_5.png in Resources */,
+				B73A313479CDAC72A44DD8FB /* eyes_makeup_eyelash_6.png in Resources */,
+				77E750E7B582F9FC04CAD5D0 /* eyes_makeup_eyelash_7.png in Resources */,
+				C6E54D47F7A00B73A4A733FF /* eyes_makeup_eyelash_8.png in Resources */,
+				CB91B98B66385B8AEC7ECC53 /* eyes_makeup_eyelash_9.png in Resources */,
+				5FA2F2AE12943C950F7CB29C /* eyes_makeup_eyelids_kaishan_icon.png in Resources */,
+				BD9C5945797F54143CAFCDE6 /* eyes_makeup_eyelids_oushi_icon.png in Resources */,
+				BB2EE69679D33D29E916E1FF /* eyes_makeup_eyelids_pingshan_icon.png in Resources */,
+				3242701BDF17B582A987B55F /* eyes_makeup_eyelids_xinyue_icon.png in Resources */,
+				9B52AFE2907596170A11F218 /* fuguhong.png in Resources */,
+				D5A31343EB39C3EE837D81FD /* gloddess.png in Resources */,
+				D90EFB27F783D3B30503FAD8 /* greenscreen.png in Resources */,
+				FD004D4BAF7BFBBA899CE92A /* greenscreen_corrosion.png in Resources */,
+				B8CC299C4A53E94D464E510F /* greenscreen_deshadow.png in Resources */,
+				F158B7218C0656D4454F89C9 /* greenscreen_despill.png in Resources */,
+				FC7FECE49B87296C7153490F /* greenscreen_similarity.png in Resources */,
+				2C35F4202897C4E8373ED090 /* greenscreen_smooth.png in Resources */,
+				8CA50A5766EBC15E99B49D51 /* hair_color.png in Resources */,
+				CC2F23EB9692DB07C210CB5B /* hair_color_blue.png in Resources */,
+				E4C3E65731CE8557EC51B92B /* hair_color_gray.png in Resources */,
+				2E83A4FAA0417BC89E6823E0 /* hair_color_green.png in Resources */,
+				A191235B8C3B52CDAC533797 /* hair_color_purple.png in Resources */,
+				1D07C30F2D9DF44CAE74A269 /* hair_color_red.png in Resources */,
+				C8B950A653AEAA8D608005F2 /* hair_color_yellow.png in Resources */,
+				C50E8486DCE0489451EB56E7 /* handsome.png in Resources */,
+				80BE640EA2E6E14DEDA5DAF5 /* huolicheng.png in Resources */,
+				55107D0AA65A0ED0BC9E0F46 /* lightMakeupRes.bundle in Resources */,
+				D1B9FCEE664CA8993616519C /* light_baixi.png in Resources */,
+				0EEA76BAE6ACAF094AB9659A /* light_danyan.png in Resources */,
+				33533A943290B86DD9C93022 /* light_makeup.json in Resources */,
+				A954FC3C17E5EF83567E3043 /* liti_guangmang.png in Resources */,
+				57741E6134487EB2D3C66510 /* liti_junlang.png in Resources */,
+				4F2FD27E3032F1CD0094405A /* LaunchScreen.storyboard in Resources */,
+				A72A1396D70323B54E27D587 /* liti_qingxin.png in Resources */,
+				589ACB42638F11B7A0C101D6 /* liti_ziran.png in Resources */,
+				8241DFCACB075376DEBC712A /* lut.bundle in Resources */,
+				9855CE69B174B95C21333897 /* lut.json in Resources */,
+				909EC56B8E559B4F7F59B6A3 /* makeup.json in Resources */,
+				6CA2185B197A918F0574BBDF /* makeupMotionRes.bundle in Resources */,
+				621CDF1CAC49B8B0A07BAB63 /* mitaose.png in Resources */,
+				10E1C21282A316013800202D /* moren_lf.png in Resources */,
+				E6B4DA6843C95168386A8197 /* motion_2d.json in Resources */,
+				67C20563BBD50184B5833616 /* motion_3d.json in Resources */,
+				58E1C9B9BEB6135681E7CB3E /* motion_gesture.json in Resources */,
+				36C9FFE2610F3B0230C05044 /* nasion.png in Resources */,
+				37F6D3A70A6C041F833D8154 /* nature.png in Resources */,
+				93C72094C539155F337A7F58 /* none.png in Resources */,
+				17FCB82C3A3681F7C48D6139 /* nose_bridge_width.png in Resources */,
+				1849B9BDD2D05FAF1C61EA3B /* saihong_caomei.png in Resources */,
+				E19B24252B97BFA2414DE943 /* saihong_chengshu.png in Resources */,
+				A24A614687E86B58261010ED /* saihong_haixiu.png in Resources */,
+				EBD96DB165ABE043A301117A /* saihong_jianyue.png in Resources */,
+				D98B15E5334410606FAC274B /* saihong_judiao.png in Resources */,
+				FB57E3ECCEFB312E69509DAC /* saihong_meigui.png in Resources */,
+				AA4F8F8214081D8DAD353E7E /* saihong_mitao.png in Resources */,
+				F725CA8BC41DCBA0783043E2 /* saihong_naiju.png in Resources */,
+				80E0F1ED98E13E98042D2563 /* saihong_queban.png in Resources */,
+				D4521BC75B605F0AEEC69754 /* saihong_shengxia.png in Resources */,
+				E9D31A4FAD980E311CF48FE8 /* saihong_tianmei.png in Resources */,
+				F9C63DB2C6B6DEDA8C4107EA /* saihong_xingzi.png in Resources */,
+				74048D9375534FDDF029801C /* segmentMotionRes.bundle in Resources */,
+				21548B263671D823167E8987 /* segmentation.json in Resources */,
+				4A6449056E4BC28274F6CECF /* shanhuju.png in Resources */,
+				1862B829F67F8A4F89951680 /* video_boys.png in Resources */,
+				B9C0B9A2F1D101A00A3958A9 /* video_guifeiface.png in Resources */,
+				EDEEC081A878538F3E21769D /* video_kaixueqianhou.png in Resources */,
+				2C7CA265ABE835F9F1B38534 /* video_keaituya.png in Resources */,
+				6D5D37DD4AF23A54CCE113A4 /* video_makeup_xuemei.png in Resources */,
+				B6255129E99054AC072320FF /* video_sakuragirl.png in Resources */,
+				0ADC1A3A4A2263232D81C3D4 /* video_segmentation_blur_45.png in Resources */,
+				0AC383D76C818523A5DC3A75 /* video_segmentation_blur_75.png in Resources */,
+				4CAB5F277EE8682430CAF985 /* video_segmentation_transparent_bg.png in Resources */,
+				6ACAA3F62AE5204F5AD6FF55 /* video_xuanmeizhuang.png in Resources */,
+				1AC04B37D57E7BA7CC85A3D6 /* video_zhixingmeigui.png in Resources */,
+				2360948C3022FDA848701260 /* wenrufen.png in Resources */,
+				6B7D69151A0C99CAECAB0AFC /* wocan.png in Resources */,
+				17D343CD7CB57D63D8260F92 /* xindong_lf.png in Resources */,
+				A7CC1A1D6A0175655BC41BC7 /* ziran_lf.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		174F80A8553576A8476CE346 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-App-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5E76C4550AE5C25FEE2B1400 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-App/Pods-App-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-App/Pods-App-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-App/Pods-App-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A943471432421E209D02CA9F /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-App/Pods-App-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-App/Pods-App-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-App/Pods-App-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B77F0AF073564580D75A2CF1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8E03F4FB1BE61A377693A7C /* AppDelegate.swift in Sources */,
+				E888FF42DD4A476FE20E6C10 /* AppLocalized.swift in Sources */,
+				6089C1E2C4D3E5F3B9B3F1AF /* CoinOption.swift in Sources */,
+				E22971BBC61644F8230F2191 /* CoinOptionCell.swift in Sources */,
+				BB3A17387380E967BAED5093 /* GenerateTestUserSig.swift in Sources */,
+				A947B425124B802F75370DFB /* LoginView.swift in Sources */,
+				3B12CBFF38AF62A244545BC9 /* LoginViewController.swift in Sources */,
+				2FF3FDCB4A5823538C2425F3 /* MeetPageViewController.swift in Sources */,
+				EBD0C953711DCC0F60A00FD2 /* MessageViewController.swift in Sources */,
+				15324E4FAF36764850F53F90 /* RegisterView.swift in Sources */,
+				E7849BD8CF51AAF950E3EF56 /* RegisterViewController.swift in Sources */,
+				C84E07943253CCE2F3C059D4 /* RootNavigationController.swift in Sources */,
+				25775B52A01B456C5C06CE15 /* SocialMainViewController.swift in Sources */,
+				3C0DC9BB0EC5B02B61123A97 /* SocialManager.swift in Sources */,
+				2D1F0F2FA75057D45BA555D1 /* TopUpSheetView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		1953BF5F88F1CC718FF8A771 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2E72F4BB45D0211FEE7563EA /* en */,
+				C0EE9B3C1EFA0B07D0C4A262 /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		4A0C935808978B5A7673E412 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00BF83CCF0C611F0679054D0 /* Pods-App.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = F8A3GH6Q4W;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -D DEV_MODE";
+				PRODUCT_NAME = VideoChatDemo;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5C9EF0E6AF4F9491454DE177 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		EB1CC3A930E09FEBECF9195D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C567C1F4145F080A2406D102 /* Pods-App.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -D DEV_MODE";
+				PRODUCT_NAME = VideoChatDemo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F61063B78755D98B1B9C3697 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B3FD05C59F197F398A0B04AB /* Build configuration list for PBXProject "App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F61063B78755D98B1B9C3697 /* Debug */,
+				5C9EF0E6AF4F9491454DE177 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FFC1863BD4026D2C17CBE82B /* Build configuration list for PBXNativeTarget "App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A0C935808978B5A7673E412 /* Debug */,
+				EB1CC3A930E09FEBECF9195D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6B590BF25178DC7D824D09CE /* Project object */;
+}
